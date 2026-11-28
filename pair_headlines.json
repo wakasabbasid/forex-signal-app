@@ -3,10 +3,18 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - FOREX.com",
+        "title": "EUR/USD - CME Group",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
+      }
+    ],
+    "USD/JPY": [
+      {
+        "title": "Gold weekly outlook: XAU/USD finally finds support but overhead resistance looms - FOREX.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.5594
       }
     ]
   }
