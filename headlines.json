@@ -1,6 +1,13 @@
 {
   "headlines": [
     {
+      "title": "Forex Market \u2014 Live Currency Charts, News, Ideas - TradingView",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Dollar lingers near 22-month peak as AI worries simmer - CNBC",
       "source": "Google News",
       "label": "bearish",
@@ -8,36 +15,27 @@
       "currencies": []
     },
     {
-      "title": "EUR/USD - CME Group",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "China to raise FX reserve requirement to slow yuan's rally - Reuters",
+      "title": "Official exchange rates on selected date | Bank of Russia - \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u0411\u0430\u043d\u043a \u0420\u043e\u0441\u0441\u0438\u0438",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Gold weekly outlook: XAU/USD finally finds support but overhead resistance looms - FOREX.com",
+      "title": "EUR/USD Recovers as Markets Fully Price in Fed Hike - FOREX.com",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.5594,
+      "label": "bullish",
+      "score": 0.4879,
       "currencies": [
+        "EUR",
         "USD"
       ]
     },
     {
-      "title": "Naira Gains Against Dollar, Euro, Pound As FX Demand Eases - MarketForces Africa",
+      "title": "Currency Trading Guide: Master Forex Markets with Confidence - Investopedia",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.5121,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -55,13 +53,6 @@
       "currencies": []
     },
     {
-      "title": "Top 10 Strongest Currencies in the World in 2026 - LiteFinance",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "Aussie Gains vs Kiwi as Copper Surge Lifts Commodity FX - TradingPedia",
       "source": "Google News",
       "label": "bullish",
@@ -69,80 +60,87 @@
       "currencies": []
     },
     {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
+      "title": "Nepal Rastra Bank Sets Foreign Currency Exchange Rates - Ratopati",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Triennial Central Bank Survey of foreign exchange and Over-the-counter (OTC) derivatives markets in 2025 - Bank for International Settlements",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Ringgit opens higher vs major currencies, flat against US$ - The Star",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.8977,
+      "score": 0.9353,
       "currencies": []
     },
     {
-      "title": "Crypto Outlook: Is Uncertainty Still Holding Back the Market? - FOREX.com",
+      "title": "Dollar Holds Firm: Can the Stock Market Rebound Last? - DailyForex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Forex Today: Major currencies hold steady amid thin Thanksgiving Day liquidity - www.tmgm.com",
-      "source": "Google News",
+      "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Definium Therapeutics CEO sells $721,732 in common stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Enovis CEO buys $249,620 in company stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Enovis officer buys $150,000 in company stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "NMI Holdings CEO sells $7.7M in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "China\u2019s factory sector stays in reverse, contracts for fourth time in five months",
+      "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8275,
+      "score": -0.5729,
       "currencies": []
     },
     {
-      "title": "Muncy Columbia Financial director Robert J. Glunk buys $2,312 in stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Iridex CFO buys $1,530 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.6021,
-      "currencies": []
-    },
-    {
-      "title": "Beeline Holdings CEO purchases $152,318 in common stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9603,
-      "currencies": []
-    },
-    {
-      "title": "Donegal Group CFO sells $403,746 in class A shares",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Taiwan\u2019s ruling party gains ground in local elections watched by China",
+      "title": "Gold extends recovery as investors await U.S. jobs data and Fed rate clues",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.8059,
+      "score": 0.4236,
       "currencies": []
     },
     {
-      "title": "Donegal Group CEO Kevin Burke sells $461,424 in common stock",
+      "title": "Asia shares build a bounce, Nvidia in focus",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.8959,
       "currencies": []
     }
   ],
