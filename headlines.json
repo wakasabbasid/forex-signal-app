@@ -1,17 +1,10 @@
 {
   "headlines": [
     {
-      "title": "Forex Market \u2014 Live Currency Charts, News, Ideas - TradingView",
+      "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - CNBC",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Dollar lingers near 22-month peak as AI worries simmer - CNBC",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.4245,
       "currencies": []
     },
     {
@@ -22,14 +15,38 @@
       "currencies": []
     },
     {
-      "title": "EUR/USD Recovers as Markets Fully Price in Fed Hike - FOREX.com",
+      "title": "USD/JPY Price Forecast: Trades flat, but both currencies outperform their peers - www.tmgm.com",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.4879,
+      "score": 0.6105,
       "currencies": [
-        "EUR",
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "Forex Today: Euro retreats ahead of Lagarde speech, US Dollar looks to post strong monthly gains - FXStreet",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.6399,
+      "currencies": []
+    },
+    {
+      "title": "AUD/USD outlook: Aussie dollar bears face a Wall Street roadblock - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "AUD",
         "USD"
       ]
+    },
+    {
+      "title": "Euro Dips Near 1.0900 as Traders Eye German CPI Data - TradingPedia",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.839,
+      "currencies": []
     },
     {
       "title": "Currency Trading Guide: Master Forex Markets with Confidence - Investopedia",
@@ -39,108 +56,102 @@
       "currencies": []
     },
     {
-      "title": "Forex Today: Can Japan CPI unsettle the Yen as the US Dollar steadies? - www.tmgm.com",
+      "title": "Iran\u2019s currency collapses as US sanctions, inflation bite - Forex Factory",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9353,
+      "currencies": []
+    },
+    {
+      "title": "GBP/USD Forex Signal 30/11: Sterling Tests 1.3073 Support - DailyForex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
+      "currencies": [
+        "GBP",
+        "USD"
+      ]
     },
     {
-      "title": "Forex Today: US Dollar finds footing as Japan CPI can rock the Yen - FXStreet",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.9179,
-      "currencies": []
-    },
-    {
-      "title": "Aussie Gains vs Kiwi as Copper Surge Lifts Commodity FX - TradingPedia",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8577,
-      "currencies": []
-    },
-    {
-      "title": "Nepal Rastra Bank Sets Foreign Currency Exchange Rates - Ratopati",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Triennial Central Bank Survey of foreign exchange and Over-the-counter (OTC) derivatives markets in 2025 - Bank for International Settlements",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Ringgit opens higher vs major currencies, flat against US$ - The Star",
+      "title": "US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip - FXEmpire",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.9353,
+      "score": 0.5833,
+      "currencies": [
+        "EUR",
+        "USD",
+        "GBP",
+        "USD"
+      ]
+    },
+    {
+      "title": "Japanese Yen: Tight range against US Dollar retains a downward bias \u2013 UOB - www.tmgm.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.5016,
       "currencies": []
     },
     {
-      "title": "Dollar Holds Firm: Can the Stock Market Rebound Last? - DailyForex",
+      "title": "How FX Majors Stack Up Against US Dollar Weakness in December - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Definium Therapeutics CEO sells $721,732 in common stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Enovis CEO buys $249,620 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Enovis officer buys $150,000 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "NMI Holdings CEO sells $7.7M in stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "China\u2019s factory sector stays in reverse, contracts for fourth time in five months",
+      "title": "DBV Technologies shares plunge as FDA sets standard review for allergy patch",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.5729,
+      "score": -0.9657,
       "currencies": []
     },
     {
-      "title": "Gold extends recovery as investors await U.S. jobs data and Fed rate clues",
+      "title": "Futures rise amid renewed AI optimism; Huang saga in focus - what\u2019s moving markets",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.4236,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Asia shares build a bounce, Nvidia in focus",
+      "title": "German bunds eye second monthly rally as hawkish ECB bets pressure front end",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.5987,
+      "currencies": []
+    },
+    {
+      "title": "4iG Q3 2026 slides: revenue jumps 15%, defence drives growth",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.8959,
+      "score": 0.9441,
+      "currencies": []
+    },
+    {
+      "title": "Why is Nokia stock rallying today?",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Why is Vistry stock collapsing today?",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8374,
+      "currencies": []
+    },
+    {
+      "title": "CYBER MONDAY SALE: Don\u2019t miss 60% off InvestingPro before time runs out",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "OrthoPediatrics director sells $6.35 million in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],
