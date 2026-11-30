@@ -1,42 +1,32 @@
 {
   "run_id": 1,
   "pairs": {
+    "GBP/USD": [
+      {
+        "title": "GBP/JPY Holds Support as Rate Gap, BoJ Bets Shape Trade - TradingPedia",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.5758
+      }
+    ],
     "USD/JPY": [
+      {
+        "title": "GBP/JPY Holds Support as Rate Gap, BoJ Bets Shape Trade - TradingPedia",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.5758
+      },
       {
         "title": "USD/JPY Price Forecast: Trades flat, but both currencies outperform their peers - www.tmgm.com",
         "source": "Google News",
         "label": "bullish",
         "score": 0.6105
-      }
-    ],
-    "AUD/USD": [
-      {
-        "title": "AUD/USD outlook: Aussie dollar bears face a Wall Street roadblock - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "GBP/USD": [
-      {
-        "title": "GBP/USD Forex Signal 30/11: Sterling Tests 1.3073 Support - DailyForex",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
       },
       {
-        "title": "US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip - FXEmpire",
+        "title": "FX chart of the day: USD/JPY knocks on the door of 160 again, but at what risk? - investingLive",
         "source": "Google News",
-        "label": "bullish",
-        "score": 0.5833
-      }
-    ],
-    "EUR/USD": [
-      {
-        "title": "US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip - FXEmpire",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.5833
+        "label": "neutral",
+        "score": 0.0
       }
     ]
   }
