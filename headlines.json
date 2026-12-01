@@ -1,152 +1,152 @@
 {
   "headlines": [
     {
-      "title": "Forex Market \u2014 Live Currency Charts, News, Ideas - TradingView",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Official exchange rates on selected date | Bank of Russia - \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u0411\u0430\u043d\u043a \u0420\u043e\u0441\u0441\u0438\u0438",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - CNBC",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "US dollar forecast: JOLTS, ISM and NFP set the tone for January hike - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "GBP/JPY Holds Support as Rate Gap, BoJ Bets Shape Trade - TradingPedia",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.5758,
-      "currencies": [
-        "GBP",
-        "JPY"
-      ]
-    },
-    {
-      "title": "Currency Trading Guide: Master Forex Markets with Confidence - Investopedia",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Retreats As Dollar Tests Yearly Highs - FXEmpire",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8125,
-      "currencies": []
-    },
-    {
-      "title": "US dollar outlook: Fed hike priced | FOREX Friday - StoneX",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7491,
-      "currencies": []
-    },
-    {
-      "title": "USD/JPY Price Forecast: Trades flat, but both currencies outperform their peers - www.tmgm.com",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.6105,
-      "currencies": [
-        "USD",
-        "JPY"
-      ]
-    },
-    {
-      "title": "Forex Today: Euro retreats ahead of Lagarde speech, US Dollar looks to post strong monthly gains - FXStreet",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.6399,
-      "currencies": []
-    },
-    {
-      "title": "Bangladesh Bank mandates BARTA for foreign currency inland LC transactions - Traders Union",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "FX chart of the day: USD/JPY knocks on the door of 160 again, but at what risk? - investingLive",
+      "title": "AUD/USD outlook: Aussie dollar bears face a Wall Street roadblock - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "USD",
-        "JPY"
+        "AUD",
+        "USD"
       ]
     },
     {
-      "title": "VinFast stock rises on $370M deal to buy Mexico plant",
+      "title": "Dollar set for strongest month since July 2025 with U.S. data, AI trade in focus - CNBC",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "US Dollar: Is the curve signalling growth risks? \u2013 BBH - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "COT: Dollar longs trimmed as eleven weeks of commodity selling slash net longs by 81% - Saxo",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8749,
+      "currencies": []
+    },
+    {
+      "title": "EM currency weakness puts foreign currency debt back in focus - Forex Factory",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9289,
+      "currencies": []
+    },
+    {
+      "title": "The yuan's quiet march higher continues as PBOC sets strongest fixing since July 2022 - investingLive",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.5304,
+      "currencies": []
+    },
+    {
+      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8977,
+      "currencies": []
+    },
+    {
+      "title": "Dollar retreats from 20-month high before U.S. labor data - CNBC",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9477,
+      "currencies": []
+    },
+    {
+      "title": "Tokyo Forex: Yen Little Changed in Mid-159 Range as BOJ December Rate Hike Bets, Intervention Jitters Collide - BigGo Finance",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.3983,
+      "currencies": []
+    },
+    {
+      "title": "Tech Leading Equities as Huang Heads to Capitol Hill - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "EUR/USD Price Forecast: Extends recovery despite soft Eurozone HICP data - www.tmgm.com",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8853,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "EUR/USD Near 20-Month Lows as Fed Hike Bets Rise - FOREX.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.6325,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "Ollie\u2019s Bargain Outlet options imply 8.4% move on earnings",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "MiniMed at evercore healthconx: growth bets after medtronic split",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "AutoZone options imply 4.5% move around Dec. 8 earnings",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "InterGroup raises annual salary for president and COO David C. Gonzalez",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Sunbelt Rentals options signal 5.2% move ahead of earnings",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.7133,
+      "score": 0.6523,
       "currencies": []
     },
     {
-      "title": "Earnings call transcript: Cybeats posts higher Q3 2026 revenue, narrows loss",
+      "title": "Academy Sports options signal 7.6% move around Dec. 8 earnings",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Synopsys options imply 7.5% move around Dec. 8 earnings",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Guardant Health at Piper Sandler conference: shield gains momentum",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9422,
-      "currencies": []
-    },
-    {
-      "title": "BriaCell Therapeutics files BriaPro subsidiary\u2019s annual financials and MD&A",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Bombardier Montreal-area workers to vote Thursday on new company offer",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Exclusive-Anthropic plans announcement around the security of post-quantum encryption, sources say",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "AI trade\u2019s wild November ride batters Nasdaq",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.5772,
-      "currencies": []
-    },
-    {
-      "title": "Gold Reserve bids $12.1B for CITGO, seeks to void Elliott sale",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.6316,
-      "currencies": []
-    },
-    {
-      "title": "Robinhood director Meyer Malka purchases $15M in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "score": 0.9007,
       "currencies": []
     }
   ],

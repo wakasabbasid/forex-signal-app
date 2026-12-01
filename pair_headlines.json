@@ -1,32 +1,26 @@
 {
   "run_id": 1,
   "pairs": {
-    "GBP/USD": [
+    "AUD/USD": [
       {
-        "title": "GBP/JPY Holds Support as Rate Gap, BoJ Bets Shape Trade - TradingPedia",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.5758
-      }
-    ],
-    "USD/JPY": [
-      {
-        "title": "GBP/JPY Holds Support as Rate Gap, BoJ Bets Shape Trade - TradingPedia",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.5758
-      },
-      {
-        "title": "USD/JPY Price Forecast: Trades flat, but both currencies outperform their peers - www.tmgm.com",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.6105
-      },
-      {
-        "title": "FX chart of the day: USD/JPY knocks on the door of 160 again, but at what risk? - investingLive",
+        "title": "AUD/USD outlook: Aussie dollar bears face a Wall Street roadblock - FOREX.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
+      }
+    ],
+    "EUR/USD": [
+      {
+        "title": "EUR/USD Price Forecast: Extends recovery despite soft Eurozone HICP data - www.tmgm.com",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.8853
+      },
+      {
+        "title": "EUR/USD Near 20-Month Lows as Fed Hike Bets Rise - FOREX.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.6325
       }
     ]
   }
