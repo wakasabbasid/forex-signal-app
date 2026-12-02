@@ -1,34 +1,55 @@
 {
   "headlines": [
     {
-      "title": "AUD/USD outlook: Aussie dollar bears face a Wall Street roadblock - FOREX.com",
+      "title": "Official exchange rates on selected date | Bank of Russia - \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u0411\u0430\u043d\u043a \u0420\u043e\u0441\u0441\u0438\u0438",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "GBP/USD Support Collapse Ends the Pound's Long Resilience - FOREX.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8457,
       "currencies": [
-        "AUD",
+        "GBP",
         "USD"
       ]
     },
     {
-      "title": "Dollar set for strongest month since July 2025 with U.S. data, AI trade in focus - CNBC",
+      "title": "Dollar rises for fourth day on economic data and as oil prices jump - CNBC",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.6852,
+      "currencies": []
+    },
+    {
+      "title": "Currency Trading Guide: Master Forex Markets with Confidence - Investopedia",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "US Dollar: Is the curve signalling growth risks? \u2013 BBH - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "COT: Dollar longs trimmed as eleven weeks of commodity selling slash net longs by 81% - Saxo",
+      "title": "Forex Today: US Dollar steadies near 21-month high, US ADP jobs report looms - FXStreet",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.8749,
+      "score": -0.5856,
+      "currencies": []
+    },
+    {
+      "title": "Japan is ready to take decisive action on forex if needed, finance minister says - investingLive",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Euro: Softer inflation limits recovery against US Dollar - ING - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -39,115 +60,95 @@
       "currencies": []
     },
     {
-      "title": "The yuan's quiet march higher continues as PBOC sets strongest fixing since July 2022 - investingLive",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.5304,
-      "currencies": []
-    },
-    {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8977,
-      "currencies": []
-    },
-    {
-      "title": "Dollar retreats from 20-month high before U.S. labor data - CNBC",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9477,
-      "currencies": []
-    },
-    {
-      "title": "Tokyo Forex: Yen Little Changed in Mid-159 Range as BOJ December Rate Hike Bets, Intervention Jitters Collide - BigGo Finance",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.3983,
-      "currencies": []
-    },
-    {
-      "title": "Tech Leading Equities as Huang Heads to Capitol Hill - FXEmpire",
+      "title": "USD/IDR Record Breakout Near 18,400: Next Technical Targets - EBC Financial Group",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": [
+        "USD"
+      ]
+    },
+    {
+      "title": "Japanese Yen: Weakness against US Dollar raises intervention risk - MUFG - www.tmgm.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.6774,
       "currencies": []
     },
     {
-      "title": "EUR/USD Price Forecast: Extends recovery despite soft Eurozone HICP data - www.tmgm.com",
+      "title": "EUR/USD outlook remains tilted lower amid strengthening US dollar, oil rebound - FOREX.com",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.8853,
+      "label": "bearish",
+      "score": -0.9023,
       "currencies": [
         "EUR",
         "USD"
       ]
     },
     {
-      "title": "EUR/USD Near 20-Month Lows as Fed Hike Bets Rise - FOREX.com",
+      "title": "Australian Dollar: Likely to range-trade against US Dollar \u2013 UOB - www.tmgm.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.6325,
+      "score": -0.4885,
+      "currencies": []
+    },
+    {
+      "title": "Allogene at piper sandler healthcare conference: pipeline gains",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Kroger earnings on deck: Can new CEO restore grocery momentum?",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "NIO stock rating downgraded by HSBC on weaker volume, margin outlook",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9645,
+      "currencies": []
+    },
+    {
+      "title": "ProMIS Neurosciences at Evercore ISI HealthCONx: a key Alzheimer\u2019s test",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "StrongPoint at ABGSC Investor Days: growth plan faces near-term drag",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.5991,
+      "currencies": []
+    },
+    {
+      "title": "Sprinklr Q3 FY27 slides: revenue misses, AI momentum builds",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9124,
+      "currencies": []
+    },
+    {
+      "title": "Why is SanDisk stock sliding today?",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.81,
+      "currencies": []
+    },
+    {
+      "title": "Glaukos Corp stock hits all-time high at 270.98 USD",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.6778,
       "currencies": [
-        "EUR",
         "USD"
       ]
-    },
-    {
-      "title": "Ollie\u2019s Bargain Outlet options imply 8.4% move on earnings",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "MiniMed at evercore healthconx: growth bets after medtronic split",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "AutoZone options imply 4.5% move around Dec. 8 earnings",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "InterGroup raises annual salary for president and COO David C. Gonzalez",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Sunbelt Rentals options signal 5.2% move ahead of earnings",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.6523,
-      "currencies": []
-    },
-    {
-      "title": "Academy Sports options signal 7.6% move around Dec. 8 earnings",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Synopsys options imply 7.5% move around Dec. 8 earnings",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Guardant Health at Piper Sandler conference: shield gains momentum",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9007,
-      "currencies": []
     }
   ],
   "run_id": 1
