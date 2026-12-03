@@ -1,34 +1,54 @@
 {
   "run_id": 1,
   "pairs": {
+    "EUR/USD": [
+      {
+        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.6629
+      }
+    ],
     "GBP/USD": [
       {
-        "title": "GBP/USD Support Collapse Ends the Pound's Long Resilience - FOREX.com",
+        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.6629
+      },
+      {
+        "title": "British Pound Technical Outlook: GBP/USD Breaks Below 1.30\u2014Bears Face Critical Support Test - FOREX.com",
         "source": "Google News",
         "label": "bearish",
-        "score": -0.8457
+        "score": -0.4738
       }
     ],
     "USD/JPY": [
       {
-        "title": "USD/IDR Record Breakout Near 18,400: Next Technical Targets - EBC Financial Group",
+        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
         "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
+        "label": "bullish",
+        "score": 0.6629
       },
       {
-        "title": "Glaukos Corp stock hits all-time high at 270.98 USD",
-        "source": "Investing.com",
-        "label": "bullish",
-        "score": 0.6778
-      }
-    ],
-    "EUR/USD": [
-      {
-        "title": "EUR/USD outlook remains tilted lower amid strengthening US dollar, oil rebound - FOREX.com",
+        "title": "JPY Rebounds Off Multi-Month Low on Intervention Risks - TradingPedia",
         "source": "Google News",
         "label": "bearish",
-        "score": -0.9023
+        "score": -0.7059
+      },
+      {
+        "title": "The USD/JPY currency pair experiences a decline, reversing its gains with a 0.1% drop to 160.67, reaching a day low at 160.59 - Forex Factory",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.9755
+      }
+    ],
+    "USD/CAD": [
+      {
+        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.6629
       }
     ]
   }

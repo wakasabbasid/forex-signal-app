@@ -1,27 +1,24 @@
 {
   "headlines": [
     {
-      "title": "Official exchange rates on selected date | Bank of Russia - \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u0411\u0430\u043d\u043a \u0420\u043e\u0441\u0441\u0438\u0438",
+      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8767,
+      "currencies": []
+    },
+    {
+      "title": "JMarkets Highlights Pro Account Pricing Structure and Variable Trading Costs - Yahoo Finance",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "GBP/USD Support Collapse Ends the Pound's Long Resilience - FOREX.com",
+      "title": "India cenbank drops $2 million threshold for forex risk reserve, exempts small firms - Reuters",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.8457,
-      "currencies": [
-        "GBP",
-        "USD"
-      ]
-    },
-    {
-      "title": "Dollar rises for fourth day on economic data and as oil prices jump - CNBC",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.6852,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -32,123 +29,133 @@
       "currencies": []
     },
     {
-      "title": "Forex Today: US Dollar steadies near 21-month high, US ADP jobs report looms - FXStreet",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.5856,
-      "currencies": []
-    },
-    {
-      "title": "Japan is ready to take decisive action on forex if needed, finance minister says - investingLive",
+      "title": "US Dollar in Beast Mode as Kiwi Cracks Historical Support - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Euro: Softer inflation limits recovery against US Dollar - ING - www.tmgm.com",
+      "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "EM currency weakness puts foreign currency debt back in focus - Forex Factory",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9289,
-      "currencies": []
-    },
-    {
-      "title": "USD/IDR Record Breakout Near 18,400: Next Technical Targets - EBC Financial Group",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
-      "title": "Japanese Yen: Weakness against US Dollar raises intervention risk - MUFG - www.tmgm.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6774,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD outlook remains tilted lower amid strengthening US dollar, oil rebound - FOREX.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9023,
+      "label": "bullish",
+      "score": 0.6629,
       "currencies": [
         "EUR",
-        "USD"
+        "USD",
+        "GBP",
+        "USD",
+        "USD",
+        "CAD",
+        "USD",
+        "JPY"
       ]
     },
     {
-      "title": "Australian Dollar: Likely to range-trade against US Dollar \u2013 UOB - www.tmgm.com",
+      "title": "JPY Rebounds Off Multi-Month Low on Intervention Risks - TradingPedia",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.4885,
-      "currencies": []
-    },
-    {
-      "title": "Allogene at piper sandler healthcare conference: pipeline gains",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Kroger earnings on deck: Can new CEO restore grocery momentum?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "NIO stock rating downgraded by HSBC on weaker volume, margin outlook",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9645,
-      "currencies": []
-    },
-    {
-      "title": "ProMIS Neurosciences at Evercore ISI HealthCONx: a key Alzheimer\u2019s test",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "StrongPoint at ABGSC Investor Days: growth plan faces near-term drag",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.5991,
-      "currencies": []
-    },
-    {
-      "title": "Sprinklr Q3 FY27 slides: revenue misses, AI momentum builds",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9124,
-      "currencies": []
-    },
-    {
-      "title": "Why is SanDisk stock sliding today?",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.81,
-      "currencies": []
-    },
-    {
-      "title": "Glaukos Corp stock hits all-time high at 270.98 USD",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.6778,
+      "score": -0.7059,
       "currencies": [
+        "JPY"
+      ]
+    },
+    {
+      "title": "The USD/JPY currency pair experiences a decline, reversing its gains with a 0.1% drop to 160.67, reaching a day low at 160.59 - Forex Factory",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9755,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "How much trouble could French election risks spell for the euro in 2027? - investingLive",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Ukraine to switch reference currency to euro, central bank says - Reuters",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Market Explained: History, Mechanics, Pros & Cons - Investopedia",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "British Pound Technical Outlook: GBP/USD Breaks Below 1.30\u2014Bears Face Critical Support Test - FOREX.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.4738,
+      "currencies": [
+        "GBP",
         "USD"
       ]
+    },
+    {
+      "title": "Ciena options signal 13% move ahead of Dec. 10 earnings",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.5418,
+      "currencies": []
+    },
+    {
+      "title": "Planet Labs stock may move 12% when earnings drop Dec. 10",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8818,
+      "currencies": []
+    },
+    {
+      "title": "US senators grill Nvidia CEO over affair with alleged Chinese spy, national security risks",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8907,
+      "currencies": []
+    },
+    {
+      "title": "Granite Ridge Resources director buys $11,740 in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Brown-Forman sticks to forecast, warns of weak US spirits demand",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9396,
+      "currencies": []
+    },
+    {
+      "title": "Sweden stocks higher at close of trade; OMX Stockholm 30 up 0.81%",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9401,
+      "currencies": []
+    },
+    {
+      "title": "Hormel Foods warns of retail segment pressure and fuel hit in 2027, shares tumble",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9575,
+      "currencies": []
+    },
+    {
+      "title": "Finland stocks higher at close of trade; OMX Helsinki 25 up 0.86%",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9428,
+      "currencies": []
     }
   ],
   "run_id": 1
