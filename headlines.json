@@ -1,17 +1,17 @@
 {
   "headlines": [
     {
-      "title": "Official exchange rates on selected date | Bank of Russia - \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u0411\u0430\u043d\u043a \u0420\u043e\u0441\u0441\u0438\u0438",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
       "source": "Google News",
       "label": "bearish",
       "score": -0.8767,
+      "currencies": []
+    },
+    {
+      "title": "Chinese Yuan Strengthens to Highest Versus US Dollar in 4.5 Years - Yicai Global",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.9371,
       "currencies": []
     },
     {
@@ -22,7 +22,7 @@
       "currencies": []
     },
     {
-      "title": "Currency Trading Guide: Master Forex Markets with Confidence - Investopedia",
+      "title": "Japan Isn\u2019t Desperate Yet, and That Matters for Gold - FXEmpire",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -36,14 +36,18 @@
       "currencies": []
     },
     {
-      "title": "Can USD/JPY resume its rally near 161.50 amid Japan intervention risks? - www.tmgm.com",
+      "title": "Japan\u2019s Kihara declines to comment on forex movements - www.tmgm.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": [
-        "USD",
-        "JPY"
-      ]
+      "currencies": []
+    },
+    {
+      "title": "EM currency weakness puts foreign currency debt back in focus - Forex Factory",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9289,
+      "currencies": []
     },
     {
       "title": "India cenbank drops $2 million threshold for forex risk reserve, exempts small firms - Reuters",
@@ -60,27 +64,20 @@
       "currencies": []
     },
     {
-      "title": "What Japan\u2019s Yen Interventions Did to Gold and the Miners - FXEmpire",
+      "title": "US Dollar Rally Faces NFP Reality Check as USD/JPY Eyes 162 - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD Forecast: Euro Weakness Persists Ahead of NFP - FOREX.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9047,
       "currencies": [
-        "EUR",
-        "USD"
+        "USD",
+        "JPY"
       ]
     },
     {
-      "title": "US NFP payrolls and three ECB speakers await a Euro on a six-day slide - www.tmgm.com",
+      "title": "Silver Holds Support as Dollar Retreats After Weak Jobs Data - FXEmpire",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9183,
       "currencies": []
     },
     {
@@ -91,59 +88,59 @@
       "currencies": []
     },
     {
-      "title": "Kioxia files draft registration to list shares in US",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Earnings call transcript: Innovative Food Holdings sinks on weak Q3 2026 sales",
+      "title": "US suffers surprise job losses in November, but labor market not unraveling",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9733,
+      "score": -0.9501,
       "currencies": []
     },
     {
-      "title": "ACM Research at UBS tech conference: growth plan leans on China and abroad",
+      "title": "Fed rate hike seen next week, with two on tap in 2027",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Ofgem eyes early curtailment rules for Scottish wind farms - report",
+      "title": "Integrated Quantum Technologies Comments on Recent Developments in Post-Quantum Security",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Ovid Therapeutics at Piper Sandler conference: two CNS bets advance",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Derichebourg shares jump to 11-week high after EBITDA rises 27%",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.94,
-      "currencies": []
-    },
-    {
-      "title": "Oil extends decline as rising US supply offsets Middle East disruptions",
+      "title": "Why is Applied Materials stock sliding today?",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9517,
+      "score": -0.8637,
       "currencies": []
     },
     {
-      "title": "German bunds rally toward 3rd weekly gain on AI selloff, payrolls caution",
+      "title": "Retractable Technologies CEO buys $1,579 in company stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Blackstone\u2019s $75 billion private credit fund sees redemption requests dip; new sales lag",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.501,
+      "score": -0.9718,
+      "currencies": []
+    },
+    {
+      "title": "Why is Credo Technology stock sliding today?",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9315,
+      "currencies": []
+    },
+    {
+      "title": "Why is Terawulf stock sliding today?",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9291,
       "currencies": []
     }
   ],
