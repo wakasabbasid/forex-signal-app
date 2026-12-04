@@ -1,6 +1,13 @@
 {
   "headlines": [
     {
+      "title": "Official exchange rates on selected date | Bank of Russia - \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u0411\u0430\u043d\u043a \u0420\u043e\u0441\u0441\u0438\u0438",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
       "source": "Google News",
       "label": "bearish",
@@ -8,14 +15,7 @@
       "currencies": []
     },
     {
-      "title": "JMarkets Highlights Pro Account Pricing Structure and Variable Trading Costs - Yahoo Finance",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "India cenbank drops $2 million threshold for forex risk reserve, exempts small firms - Reuters",
+      "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -29,49 +29,55 @@
       "currencies": []
     },
     {
-      "title": "US Dollar in Beast Mode as Kiwi Cracks Historical Support - FOREX.com",
+      "title": "JMarkets Highlights Pro Account Pricing Structure and Variable Trading Costs - Yahoo Finance",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+      "title": "Can USD/JPY resume its rally near 161.50 amid Japan intervention risks? - www.tmgm.com",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.6629,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "India cenbank drops $2 million threshold for forex risk reserve, exempts small firms - Reuters",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Tokyo Forex: Dollar Stays Soft in Upper 160s as Nikkei Plunge Exhausts Selling - finance.biggo.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7867,
+      "currencies": []
+    },
+    {
+      "title": "What Japan\u2019s Yen Interventions Did to Gold and the Miners - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "EUR/USD Forecast: Euro Weakness Persists Ahead of NFP - FOREX.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9047,
       "currencies": [
         "EUR",
-        "USD",
-        "GBP",
-        "USD",
-        "USD",
-        "CAD",
-        "USD",
-        "JPY"
+        "USD"
       ]
     },
     {
-      "title": "JPY Rebounds Off Multi-Month Low on Intervention Risks - TradingPedia",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7059,
-      "currencies": [
-        "JPY"
-      ]
-    },
-    {
-      "title": "The USD/JPY currency pair experiences a decline, reversing its gains with a 0.1% drop to 160.67, reaching a day low at 160.59 - Forex Factory",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9755,
-      "currencies": [
-        "USD",
-        "JPY"
-      ]
-    },
-    {
-      "title": "How much trouble could French election risks spell for the euro in 2027? - investingLive",
+      "title": "US NFP payrolls and three ECB speakers await a Euro on a six-day slide - www.tmgm.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -85,76 +91,59 @@
       "currencies": []
     },
     {
-      "title": "Forex Market Explained: History, Mechanics, Pros & Cons - Investopedia",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "British Pound Technical Outlook: GBP/USD Breaks Below 1.30\u2014Bears Face Critical Support Test - FOREX.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.4738,
-      "currencies": [
-        "GBP",
-        "USD"
-      ]
-    },
-    {
-      "title": "Ciena options signal 13% move ahead of Dec. 10 earnings",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.5418,
-      "currencies": []
-    },
-    {
-      "title": "Planet Labs stock may move 12% when earnings drop Dec. 10",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8818,
-      "currencies": []
-    },
-    {
-      "title": "US senators grill Nvidia CEO over affair with alleged Chinese spy, national security risks",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8907,
-      "currencies": []
-    },
-    {
-      "title": "Granite Ridge Resources director buys $11,740 in stock",
+      "title": "Kioxia files draft registration to list shares in US",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Brown-Forman sticks to forecast, warns of weak US spirits demand",
+      "title": "Earnings call transcript: Innovative Food Holdings sinks on weak Q3 2026 sales",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9396,
+      "score": -0.9733,
       "currencies": []
     },
     {
-      "title": "Sweden stocks higher at close of trade; OMX Stockholm 30 up 0.81%",
+      "title": "ACM Research at UBS tech conference: growth plan leans on China and abroad",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Ofgem eyes early curtailment rules for Scottish wind farms - report",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Ovid Therapeutics at Piper Sandler conference: two CNS bets advance",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Derichebourg shares jump to 11-week high after EBITDA rises 27%",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9401,
+      "score": 0.94,
       "currencies": []
     },
     {
-      "title": "Hormel Foods warns of retail segment pressure and fuel hit in 2027, shares tumble",
+      "title": "Oil extends decline as rising US supply offsets Middle East disruptions",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9575,
+      "score": -0.9517,
       "currencies": []
     },
     {
-      "title": "Finland stocks higher at close of trade; OMX Helsinki 25 up 0.86%",
+      "title": "German bunds rally toward 3rd weekly gain on AI selloff, payrolls caution",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9428,
+      "label": "bearish",
+      "score": -0.501,
       "currencies": []
     }
   ],

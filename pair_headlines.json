@@ -1,54 +1,20 @@
 {
   "run_id": 1,
   "pairs": {
-    "EUR/USD": [
-      {
-        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.6629
-      }
-    ],
-    "GBP/USD": [
-      {
-        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.6629
-      },
-      {
-        "title": "British Pound Technical Outlook: GBP/USD Breaks Below 1.30\u2014Bears Face Critical Support Test - FOREX.com",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.4738
-      }
-    ],
     "USD/JPY": [
       {
-        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "title": "Can USD/JPY resume its rally near 161.50 amid Japan intervention risks? - www.tmgm.com",
         "source": "Google News",
-        "label": "bullish",
-        "score": 0.6629
-      },
-      {
-        "title": "JPY Rebounds Off Multi-Month Low on Intervention Risks - TradingPedia",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.7059
-      },
-      {
-        "title": "The USD/JPY currency pair experiences a decline, reversing its gains with a 0.1% drop to 160.67, reaching a day low at 160.59 - Forex Factory",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.9755
+        "label": "neutral",
+        "score": 0.0
       }
     ],
-    "USD/CAD": [
+    "EUR/USD": [
       {
-        "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "title": "EUR/USD Forecast: Euro Weakness Persists Ahead of NFP - FOREX.com",
         "source": "Google News",
-        "label": "bullish",
-        "score": 0.6629
+        "label": "bearish",
+        "score": -0.9047
       }
     ]
   }
