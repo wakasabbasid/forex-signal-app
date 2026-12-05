@@ -1,13 +1,23 @@
 {
   "run_id": 1,
   "pairs": {
-    "USD/JPY": [
+    "AUD/USD": [
       {
-        "title": "US Dollar Rally Faces NFP Reality Check as USD/JPY Eyes 162 - FOREX.com",
+        "title": "Australian Dollar Short-term Outlook: AUD/USD Bears Hammer Critical Support\u2014RBA, Fed Decisions Loom - FOREX.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      },
+      }
+    ],
+    "EUR/USD": [
+      {
+        "title": "EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday - FOREX.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.5457
+      }
+    ],
+    "USD/JPY": [
       {
         "title": "The USD moves lower after the weaker jobs report but not down enough to hurt the greenbacks bullish bias",
         "source": "ForexLive",

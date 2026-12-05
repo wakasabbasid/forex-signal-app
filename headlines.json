@@ -15,28 +15,31 @@
       "currencies": []
     },
     {
-      "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down - FOREX.com",
+      "title": "Australian Dollar Short-term Outlook: AUD/USD Bears Hammer Critical Support\u2014RBA, Fed Decisions Loom - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
+      "currencies": [
+        "AUD",
+        "USD"
+      ]
     },
     {
-      "title": "Japan Isn\u2019t Desperate Yet, and That Matters for Gold - FXEmpire",
+      "title": "Silver Holds Support as Dollar Retreats After Weak Jobs Data - FXEmpire",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9183,
       "currencies": []
     },
     {
-      "title": "JMarkets Highlights Pro Account Pricing Structure and Variable Trading Costs - Yahoo Finance",
+      "title": "2% weekly sell-off: Swiss Franc has been crushed by monetary policy divergence - www.tmgm.com",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9488,
       "currencies": []
     },
     {
-      "title": "Japan\u2019s Kihara declines to comment on forex movements - www.tmgm.com",
+      "title": "India cenbank drops $2 million threshold for forex risk reserve, exempts small firms - Reuters",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -50,34 +53,27 @@
       "currencies": []
     },
     {
-      "title": "India cenbank drops $2 million threshold for forex risk reserve, exempts small firms - Reuters",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Tokyo Forex: Dollar Stays Soft in Upper 160s as Nikkei Plunge Exhausts Selling - finance.biggo.com",
+      "title": "EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday - FOREX.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.7867,
-      "currencies": []
-    },
-    {
-      "title": "US Dollar Rally Faces NFP Reality Check as USD/JPY Eyes 162 - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "score": -0.5457,
       "currencies": [
-        "USD",
-        "JPY"
+        "EUR",
+        "USD"
       ]
     },
     {
-      "title": "Silver Holds Support as Dollar Retreats After Weak Jobs Data - FXEmpire",
+      "title": "Japan Isn\u2019t Desperate Yet, and That Matters for Gold - FXEmpire",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.9183,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Japan\u2019s Kihara declines to comment on forex movements - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -88,59 +84,66 @@
       "currencies": []
     },
     {
-      "title": "US suffers surprise job losses in November, but labor market not unraveling",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9501,
+      "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Fed rate hike seen next week, with two on tap in 2027",
+      "title": "Ares Management general counsel sells $5.5 million in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Integrated Quantum Technologies Comments on Recent Developments in Post-Quantum Security",
+      "title": "Opus Genetics holder sells $2.3 million in common stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Why is Applied Materials stock sliding today?",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8637,
-      "currencies": []
-    },
-    {
-      "title": "Retractable Technologies CEO buys $1,579 in company stock",
+      "title": "Spire Global director Stephen Messer sells $99k in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Blackstone\u2019s $75 billion private credit fund sees redemption requests dip; new sales lag",
+      "title": "Cathie Wood\u2019s ARK sells Amazon and Shopify stock, buys Beam Therapeutics",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9718,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Why is Credo Technology stock sliding today?",
+      "title": "China-linked hackers used AI to breach US agencies, NYT reports",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9315,
+      "score": -0.6497,
       "currencies": []
     },
     {
-      "title": "Why is Terawulf stock sliding today?",
+      "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9291,
+      "score": -0.9644,
+      "currencies": []
+    },
+    {
+      "title": "Gossan Resources plans $1.1M flow-through share offering",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],
