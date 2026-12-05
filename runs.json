@@ -5,7 +5,7 @@
       "engine": "finbert",
       "headline_count": 46,
       "source_count": 4,
-      "created_at": "2026-12-05T17:54:39.586437+00:00",
+      "created_at": "2026-12-05T23:58:25.605287+00:00",
       "signals": [
         {
           "pair": "USD/JPY",
@@ -20,7 +20,7 @@
           "headline_count": 1
         },
         {
-          "pair": "AUD/USD",
+          "pair": "GBP/USD",
           "signal": "HOLD",
           "avg_score": 0.0,
           "headline_count": 1

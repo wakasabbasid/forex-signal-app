@@ -9,6 +9,14 @@
         "score": 0.0
       }
     ],
+    "GBP/USD": [
+      {
+        "title": "British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
     "USD/JPY": [
       {
         "title": "USD Freight Train Rolls into the Fed - FOREX.com",
@@ -21,14 +29,6 @@
         "source": "ForexLive",
         "label": "bearish",
         "score": -0.9504
-      }
-    ],
-    "AUD/USD": [
-      {
-        "title": "Australian Dollar Short-term Outlook: AUD/USD Bears Hammer Critical Support\u2014RBA, Fed Decisions Loom - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
       }
     ]
   }

@@ -1,6 +1,13 @@
 {
   "headlines": [
     {
+      "title": "The Week Ahead Currency Focus Shifts to Australia and New Zealand - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
       "source": "Google News",
       "label": "bearish",
@@ -25,16 +32,24 @@
       "currencies": []
     },
     {
-      "title": "USD Freight Train Rolls into the Fed - FOREX.com",
+      "title": "Regulator may discard currency swap to manage forex market volatility - The Financial Express",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
+        "GBP",
         "USD"
       ]
     },
     {
-      "title": "Regulator may discard currency swap to manage forex market volatility - The Financial Express",
+      "title": "Japan\u2019s Kihara declines to comment on forex movements - www.tmgm.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -48,13 +63,6 @@
       "currencies": []
     },
     {
-      "title": "Japan\u2019s Kihara declines to comment on forex movements - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "India cenbank drops $2 million threshold for forex risk reserve, exempts small firms - Reuters",
       "source": "Google News",
       "label": "neutral",
@@ -62,7 +70,7 @@
       "currencies": []
     },
     {
-      "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down - FOREX.com",
+      "title": "US Dollar Index Price Forecast: Further movement hinges on US NFP data - www.tmgm.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -76,73 +84,65 @@
       "currencies": []
     },
     {
-      "title": "Australian Dollar Short-term Outlook: AUD/USD Bears Hammer Critical Support\u2014RBA, Fed Decisions Loom - FOREX.com",
+      "title": "USD Freight Train Rolls into the Fed - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "AUD",
         "USD"
       ]
     },
     {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8977,
-      "currencies": []
-    },
-    {
-      "title": "An2 Therapeutics officer sells $1,454 in stock",
+      "title": "BV Financial director sells $20,800 in common stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Three foreigners, five Pakistani civilians killed after militants attack Barrick\u2019s gold mine",
+      "title": "Cerus chief legal officer sells $63,315 in common stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Downed U.S. F-16 believed hit by American jet, magazine says; Iran denies role",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8945,
+      "score": -0.4843,
       "currencies": []
     },
     {
-      "title": "Mercedes-Benz seals \u20ac7 bln German investment deal with unions",
+      "title": "Australian, South African nationals among eight killed in Pakistan\u2019s Barrick\u2019s gold mine attack",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7928,
+      "label": "bearish",
+      "score": -0.7561,
       "currencies": []
     },
     {
-      "title": "Cavco Industries officer sells $23,364 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Yelp chief people officer sells $9,680 in company stock",
+      "title": "Vaxcyte officer Jim Wassil sells $112,835 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "American Well officer sells $1,217 in company stock",
+      "title": "Bitcoin trims losses to trade 5% lower after quantum computing fears spark selloff",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9593,
+      "currencies": []
+    },
+    {
+      "title": "airo group holdings COO sells $25,784 in stock to cover taxes",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Pedevco interim CEO buys $18,900 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Royal Gold at virtual gold royalty conference: growth, cash and scale",
+      "title": "Teladoc Health officer sells $2,118 in stock to cover taxes",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
