@@ -1,6 +1,14 @@
 {
   "run_id": 1,
   "pairs": {
+    "EUR/USD": [
+      {
+        "title": "EUR/USD - CME Group",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
     "USD/JPY": [
       {
         "title": "USD Freight Train Rolls into the Fed - FOREX.com",
@@ -21,14 +29,6 @@
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      }
-    ],
-    "EUR/USD": [
-      {
-        "title": "EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday - FOREX.com",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.5457
       }
     ]
   }

@@ -8,10 +8,20 @@
       "currencies": []
     },
     {
-      "title": "Regulator may discard currency swap to manage forex market volatility - The Financial Express",
+      "title": "EUR/USD - CME Group",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "Chinese Yuan Strengthens to Highest Versus US Dollar in 4.5 Years - Yicai Global",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.9371,
       "currencies": []
     },
     {
@@ -24,10 +34,10 @@
       ]
     },
     {
-      "title": "Chinese Yuan Strengthens to Highest Versus US Dollar in 4.5 Years - Yicai Global",
+      "title": "Regulator may discard currency swap to manage forex market volatility - The Financial Express",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.9371,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -45,14 +55,21 @@
       "currencies": []
     },
     {
-      "title": "Japan Isn\u2019t Desperate Yet, and That Matters for Gold - FXEmpire",
+      "title": "India cenbank drops $2 million threshold for forex risk reserve, exempts small firms - Reuters",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "India cenbank drops $2 million threshold for forex risk reserve, exempts small firms - Reuters",
+      "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Ukraine to switch reference currency to euro, central bank says - Reuters",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -69,23 +86,6 @@
       ]
     },
     {
-      "title": "Ukraine to switch reference currency to euro, central bank says - Reuters",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday - FOREX.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.5457,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
       "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
       "source": "Google News",
       "label": "bullish",
@@ -93,56 +93,56 @@
       "currencies": []
     },
     {
-      "title": "Nvidia reviews Taiwan chip shipments amid U.S. export compliance concerns",
+      "title": "An2 Therapeutics officer sells $1,454 in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Three foreigners, five Pakistani civilians killed after militants attack Barrick\u2019s gold mine",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9527,
+      "score": -0.8945,
       "currencies": []
     },
     {
-      "title": "Host Hotels & Resorts controller sells $393,272 in common stock",
+      "title": "Mercedes-Benz seals \u20ac7 bln German investment deal with unions",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7928,
+      "currencies": []
+    },
+    {
+      "title": "Cavco Industries officer sells $23,364 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Nextpower CFO sells $349,965 in company stock",
+      "title": "Yelp chief people officer sells $9,680 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Eton Pharmaceuticals COO sells $6.66M in common stock",
+      "title": "American Well officer sells $1,217 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Molina Healthcare accounting chief sells $125,100 in stock",
+      "title": "Pedevco interim CEO buys $18,900 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Rocket Lab officer sells $37,408 in common stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Aura Minerals director buys $67,530 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Match Group director Ann McDaniel sells $133,932 in stock",
+      "title": "Royal Gold at virtual gold royalty conference: growth, cash and scale",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
