@@ -8,13 +8,6 @@
       "currencies": []
     },
     {
-      "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
       "source": "Google News",
       "label": "bearish",
@@ -22,17 +15,52 @@
       "currencies": []
     },
     {
-      "title": "United States Dollar Index corrects as weak NFP pushes economic strength under scrutiny - www.tmgm.com",
+      "title": "Euro: Could EU gridlock put pressure on the currency against the US Dollar? - Commerzbank - www.tmgm.com",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.8525,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Forex Today: US Dollar holds steady to start critical Fed week - FXStreet",
+      "title": "India\u2019s forex surges by $8.663 billion to reach all-time high of $725.727 billion - DD News",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.698,
+      "score": 0.9189,
+      "currencies": []
+    },
+    {
+      "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US Dollar Retreats as AI rattles markets ahead of RBA\u2019s meeting - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9643,
+      "currencies": []
+    },
+    {
+      "title": "Top 10 Strongest Currencies in the World in 2026 - LiteFinance",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "The Dollar Finally Turns Lower, but Gold Lags - FXEmpire",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8783,
+      "currencies": []
+    },
+    {
+      "title": "COT Commodity buying resumes metals positioning remains defensive and dollar appetite fades - Saxo",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.6594,
       "currencies": []
     },
     {
@@ -43,107 +71,73 @@
       "currencies": []
     },
     {
-      "title": "Chinese Yuan Strengthens to Highest Versus US Dollar in 4.5 Years - Yicai Global",
+      "title": "Why is the United States Dollar Index correcting as weak NFP raises questions about economic strength? - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.9371,
+      "score": 0.8977,
       "currencies": []
     },
     {
-      "title": "Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions - Investing.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6564,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD - CME Group",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "India cenbank drops $2 million threshold for forex risk reserve, exempts small firms - Reuters",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "CEE FX: Local inflation and rate differentials drive currencies \u2013 ING - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "GBP",
-        "USD"
-      ]
-    },
-    {
-      "title": "OMV stock rating upgraded by JPMorgan on refining strength, gas growth",
+      "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7719,
+      "label": "bearish",
+      "score": -0.704,
       "currencies": []
     },
     {
-      "title": "Israel\u2019s Eisenkot announces new government, set to unseat Netanyahu",
+      "title": "Copart shareholders approve board nominees and executive compensation at annual meeting",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "OMV jumps as J.P. Morgan backs diesel exposure, strong cash generation",
+      "title": "Standard Nuclear appoints John Berger as chief operating officer, announces executive transition",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9213,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Deutsche Bank cuts Hermes, LVMH ratings as luxury outlook darkens",
+      "title": "Primis Financial director buys $6,560 in common stock",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.963,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Nvidia falls after DOJ investigates Alice Huang over alleged foreign agent ties",
+      "title": "Virtu Financial director Virginia Gambale sells $206,500 in stock",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9396,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Oil rises almost 2% on supply concerns, tanker attacks",
+      "title": "Progyny CEO sells nearly $190,000 in common stock",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.8033,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Why is Vestas Wind stock plunging today?",
+      "title": "Progyny general counsel Allison Swartz sells $50,251 in company stock",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.889,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown",
+      "title": "VS Trust amends governance structure for SVIX and UVIX ETFs",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9597,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],
