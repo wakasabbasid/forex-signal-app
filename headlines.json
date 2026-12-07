@@ -1,14 +1,14 @@
 {
   "headlines": [
     {
-      "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
+      "title": "Japanese Yen - CME Group",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Japanese Yen - CME Group",
+      "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -22,6 +22,27 @@
       "currencies": []
     },
     {
+      "title": "United States Dollar Index corrects as weak NFP pushes economic strength under scrutiny - www.tmgm.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8525,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US Dollar holds steady to start critical Fed week - FXStreet",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.698,
+      "currencies": []
+    },
+    {
+      "title": "HK forex reserves dip to US$437 bln in November - The Standard (HK)",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9707,
+      "currencies": []
+    },
+    {
       "title": "Chinese Yuan Strengthens to Highest Versus US Dollar in 4.5 Years - Yicai Global",
       "source": "Google News",
       "label": "bullish",
@@ -29,17 +50,10 @@
       "currencies": []
     },
     {
-      "title": "Tokyo Forex: Dollar-yen holds firm in upper 160s, supported by stock gains and rising U.S. yields - BigGo Finance",
+      "title": "Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions - Investing.com",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.9237,
-      "currencies": []
-    },
-    {
-      "title": "Forex Today: US Dollar Consolidates Gains as Crucial Employment Data Looms - www.tmgm.com",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.705,
+      "label": "bearish",
+      "score": -0.6564,
       "currencies": []
     },
     {
@@ -53,13 +67,6 @@
       ]
     },
     {
-      "title": "RBI Extends Forex Hedge Reserve to Smaller Contracts but Exempts Micro and Small Firms - The Policy Edge",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "India cenbank drops $2 million threshold for forex risk reserve, exempts small firms - Reuters",
       "source": "Google News",
       "label": "neutral",
@@ -67,62 +74,27 @@
       "currencies": []
     },
     {
-      "title": "USD/CAD Forecast: Loonie Recovers After NFP - FOREX.com",
+      "title": "CEE FX: Local inflation and rate differentials drive currencies \u2013 ING - www.tmgm.com",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.7115,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": [
-        "USD",
-        "CAD"
+        "GBP",
+        "USD"
       ]
     },
     {
-      "title": "Japan\u2019s Kihara declines to comment on forex movements - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8977,
-      "currencies": []
-    },
-    {
-      "title": "US lawmakers agree on farm bill text, urge legislation to be advanced by year-end",
+      "title": "OMV stock rating upgraded by JPMorgan on refining strength, gas growth",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.6184,
-      "currencies": []
-    },
-    {
-      "title": "RBA preview Dec: hold expected amid signs of cooling economic growth",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9563,
-      "currencies": []
-    },
-    {
-      "title": "Exclusive-US NSA weighing restrictions on AI-powered cryptography work",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Bank of Singapore targets Taiwanese wealth boom with banker hires",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "US stocks begin 23-hour trading in new era for Wall Street",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "score": 0.7719,
       "currencies": []
     },
     {
@@ -133,17 +105,45 @@
       "currencies": []
     },
     {
-      "title": "Revenue at China military firms turns the corner after graft crackdown",
+      "title": "OMV jumps as J.P. Morgan backs diesel exposure, strong cash generation",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9193,
+      "label": "bullish",
+      "score": 0.9213,
       "currencies": []
     },
     {
-      "title": "Coca-Cola executive Henrique Braun sells $9.1M in company stock",
+      "title": "Deutsche Bank cuts Hermes, LVMH ratings as luxury outlook darkens",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.963,
+      "currencies": []
+    },
+    {
+      "title": "Nvidia falls after DOJ investigates Alice Huang over alleged foreign agent ties",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9396,
+      "currencies": []
+    },
+    {
+      "title": "Oil rises almost 2% on supply concerns, tanker attacks",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.8033,
+      "currencies": []
+    },
+    {
+      "title": "Why is Vestas Wind stock plunging today?",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.889,
+      "currencies": []
+    },
+    {
+      "title": "Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9597,
       "currencies": []
     }
   ],
