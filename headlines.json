@@ -1,7 +1,14 @@
 {
   "headlines": [
     {
-      "title": "The Week Ahead Currency Focus Shifts to Australia and New Zealand - FOREX.com",
+      "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Japanese Yen - CME Group",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -15,6 +22,27 @@
       "currencies": []
     },
     {
+      "title": "Chinese Yuan Strengthens to Highest Versus US Dollar in 4.5 Years - Yicai Global",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.9371,
+      "currencies": []
+    },
+    {
+      "title": "Tokyo Forex: Dollar-yen holds firm in upper 160s, supported by stock gains and rising U.S. yields - BigGo Finance",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.9237,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US Dollar Consolidates Gains as Crucial Employment Data Looms - www.tmgm.com",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.705,
+      "currencies": []
+    },
+    {
       "title": "EUR/USD - CME Group",
       "source": "Google News",
       "label": "neutral",
@@ -25,41 +53,10 @@
       ]
     },
     {
-      "title": "Chinese Yuan Strengthens to Highest Versus US Dollar in 4.5 Years - Yicai Global",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.9371,
-      "currencies": []
-    },
-    {
-      "title": "Regulator may discard currency swap to manage forex market volatility - The Financial Express",
+      "title": "RBI Extends Forex Hedge Reserve to Smaller Contracts but Exempts Micro and Small Firms - The Policy Edge",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "GBP",
-        "USD"
-      ]
-    },
-    {
-      "title": "Japan\u2019s Kihara declines to comment on forex movements - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "India\u2019s forex surges by $8.663 billion to reach all-time high of $725.727 billion - DD News",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.9189,
       "currencies": []
     },
     {
@@ -70,79 +67,80 @@
       "currencies": []
     },
     {
-      "title": "US Dollar Index Price Forecast: Further movement hinges on US NFP data - www.tmgm.com",
+      "title": "USD/CAD Forecast: Loonie Recovers After NFP - FOREX.com",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Ukraine to switch reference currency to euro, central bank says - Reuters",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "USD Freight Train Rolls into the Fed - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.7115,
       "currencies": [
-        "USD"
+        "USD",
+        "CAD"
       ]
     },
     {
-      "title": "BV Financial director sells $20,800 in common stock",
-      "source": "Investing.com",
+      "title": "Japan\u2019s Kihara declines to comment on forex movements - www.tmgm.com",
+      "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Cerus chief legal officer sells $63,315 in common stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8977,
       "currencies": []
     },
     {
-      "title": "Downed U.S. F-16 believed hit by American jet, magazine says; Iran denies role",
+      "title": "US lawmakers agree on farm bill text, urge legislation to be advanced by year-end",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.6184,
+      "currencies": []
+    },
+    {
+      "title": "RBA preview Dec: hold expected amid signs of cooling economic growth",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.4843,
+      "score": -0.9563,
       "currencies": []
     },
     {
-      "title": "Australian, South African nationals among eight killed in Pakistan\u2019s Barrick\u2019s gold mine attack",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7561,
-      "currencies": []
-    },
-    {
-      "title": "Vaxcyte officer Jim Wassil sells $112,835 in company stock",
+      "title": "Exclusive-US NSA weighing restrictions on AI-powered cryptography work",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Bitcoin trims losses to trade 5% lower after quantum computing fears spark selloff",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9593,
-      "currencies": []
-    },
-    {
-      "title": "airo group holdings COO sells $25,784 in stock to cover taxes",
+      "title": "Bank of Singapore targets Taiwanese wealth boom with banker hires",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Teladoc Health officer sells $2,118 in stock to cover taxes",
+      "title": "US stocks begin 23-hour trading in new era for Wall Street",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Israel\u2019s Eisenkot announces new government, set to unseat Netanyahu",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Revenue at China military firms turns the corner after graft crackdown",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9193,
+      "currencies": []
+    },
+    {
+      "title": "Coca-Cola executive Henrique Braun sells $9.1M in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
