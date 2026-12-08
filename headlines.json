@@ -1,6 +1,16 @@
 {
   "headlines": [
     {
+      "title": "Euro Short-term Outlook: EUR/USD Defends Major Support\u2014Fed to Test the Turnaround - FOREX.com",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.6652,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
       "title": "Japanese Yen - CME Group",
       "source": "Google News",
       "label": "neutral",
@@ -8,17 +18,10 @@
       "currencies": []
     },
     {
-      "title": "Crypto Analysis: Is Selling Pressure Back in Control? - FOREX.com",
+      "title": "Foreign currency demand drops in the latest forex auction - Capital Newspaper",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9664,
       "currencies": []
     },
     {
@@ -27,6 +30,44 @@
       "label": "bearish",
       "score": -0.8767,
       "currencies": []
+    },
+    {
+      "title": "U.S. dollar holds near 21-month high as markets await Fed decision - CNBC",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Unclear Signals: SNB Suspected in Recent Franc Moves - TradingPedia",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US Dollar flat as Fed's 2027 rate path takes center stage - www.tmgm.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8688,
+      "currencies": []
+    },
+    {
+      "title": "6 Best AI Trading Platforms for 2026 - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "CHF"
+      ]
     },
     {
       "title": "NZD/USD Holds Near 0.5400 as Traders Await Fed Policy Signal - TradingPedia",
@@ -39,111 +80,70 @@
       ]
     },
     {
-      "title": "Gold consolidates below $3,800 amid pre-Fed caution, US Dollar rebound - www.tmgm.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6703,
-      "currencies": []
-    },
-    {
-      "title": "Top 10 Strongest Currencies in the World in 2026 - LiteFinance",
+      "title": "Euro: Could EU gridlock put pressure on the currency against the US Dollar? - Commerzbank - www.tmgm.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Forex Today: Major pairs hold steady as traders gear up for key central bank meetings - FXStreet",
+      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.5458,
+      "score": 0.8977,
       "currencies": []
     },
     {
-      "title": "The Dollar Slips Back as Platinum Tests a Crucial Breakout - FXEmpire",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.4859,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD Tries to Claw Back from Oversold on Daily, Weekly Charts - FOREX.com",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.6677,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "Silver Rebounds Toward $46 as Traders Brace for Fed Decision - TradingPedia",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.5123,
-      "currencies": []
-    },
-    {
-      "title": "EUR/GBP Price Forecast: Euro bulls struggle to extend gains beyond 0.8360 - www.tmgm.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6306,
-      "currencies": [
-        "EUR",
-        "GBP"
-      ]
-    },
-    {
-      "title": "Boliden shares fall 3% as Aitik copper grade upgrade delayed",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9651,
-      "currencies": []
-    },
-    {
-      "title": "IPM comments on AI cybersecurity threats and post-quantum warnings",
+      "title": "Hertz convertible holders tap Piper Sandler, Akin Gump - Bloomberg",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Merit Medical stock price target raised to $124 by Canaccord on BSX coil deal",
+      "title": "OpenWorld shareholders approve increase in authorized common stock",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.7705,
+      "score": 0.7363,
       "currencies": []
     },
     {
-      "title": "NeOnc Technologies CEO buys $79,000 in common stock",
+      "title": "Lululemon Q3 FY26 presentation: tariff boost masks revenue decline",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.5193,
       "currencies": []
     },
     {
-      "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
+      "title": "Nu Holdings stock rises on $2B share repurchase program launch",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9108,
+      "currencies": []
+    },
+    {
+      "title": "Bowen Acquisition Corp announces resignation of board member Lawrence Leighton",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9347,
+      "score": -0.8453,
       "currencies": []
     },
     {
-      "title": "J&J sees growth accelerating in 2029 on strength of recently launched drugs",
+      "title": "Pegasystems executive Leon Trefler sells $204,570 in stock",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9497,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Amazon, Microsoft ordered to comply with\u00a0EU\u2019s Big Tech gatekeeper rules",
+      "title": "Equinox Partners buys $462,390 of Silvercrest Asset stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "S&P Global at Goldman Sachs conference: weighs capiq split, AI growth",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,

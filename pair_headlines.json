@@ -1,34 +1,34 @@
 {
   "run_id": 1,
   "pairs": {
+    "EUR/USD": [
+      {
+        "title": "Euro Short-term Outlook: EUR/USD Defends Major Support\u2014Fed to Test the Turnaround - FOREX.com",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.6652
+      },
+      {
+        "title": "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/CHF": [
+      {
+        "title": "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
     "NZD/USD": [
       {
         "title": "NZD/USD Holds Near 0.5400 as Traders Await Fed Policy Signal - TradingPedia",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      }
-    ],
-    "EUR/USD": [
-      {
-        "title": "EUR/USD Tries to Claw Back from Oversold on Daily, Weekly Charts - FOREX.com",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.6677
-      },
-      {
-        "title": "EUR/GBP Price Forecast: Euro bulls struggle to extend gains beyond 0.8360 - www.tmgm.com",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.6306
-      }
-    ],
-    "GBP/USD": [
-      {
-        "title": "EUR/GBP Price Forecast: Euro bulls struggle to extend gains beyond 0.8360 - www.tmgm.com",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.6306
       }
     ]
   }
