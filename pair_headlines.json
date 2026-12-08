@@ -1,4 +1,35 @@
 {
   "run_id": 1,
-  "pairs": {}
+  "pairs": {
+    "NZD/USD": [
+      {
+        "title": "NZD/USD Holds Near 0.5400 as Traders Await Fed Policy Signal - TradingPedia",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "EUR/USD": [
+      {
+        "title": "EUR/USD Tries to Claw Back from Oversold on Daily, Weekly Charts - FOREX.com",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.6677
+      },
+      {
+        "title": "EUR/GBP Price Forecast: Euro bulls struggle to extend gains beyond 0.8360 - www.tmgm.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.6306
+      }
+    ],
+    "GBP/USD": [
+      {
+        "title": "EUR/GBP Price Forecast: Euro bulls struggle to extend gains beyond 0.8360 - www.tmgm.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.6306
+      }
+    ]
+  }
 }

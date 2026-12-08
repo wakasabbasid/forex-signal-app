@@ -8,6 +8,20 @@
       "currencies": []
     },
     {
+      "title": "Crypto Analysis: Is Selling Pressure Back in Control? - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
       "source": "Google News",
       "label": "bearish",
@@ -15,31 +29,20 @@
       "currencies": []
     },
     {
-      "title": "Euro: Could EU gridlock put pressure on the currency against the US Dollar? - Commerzbank - www.tmgm.com",
+      "title": "NZD/USD Holds Near 0.5400 as Traders Await Fed Policy Signal - TradingPedia",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
+      "currencies": [
+        "NZD",
+        "USD"
+      ]
     },
     {
-      "title": "India\u2019s forex surges by $8.663 billion to reach all-time high of $725.727 billion - DD News",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.9189,
-      "currencies": []
-    },
-    {
-      "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Forex Today: US Dollar Retreats as AI rattles markets ahead of RBA\u2019s meeting - FXStreet",
+      "title": "Gold consolidates below $3,800 amid pre-Fed caution, US Dollar rebound - www.tmgm.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.9643,
+      "score": -0.6703,
       "currencies": []
     },
     {
@@ -50,91 +53,97 @@
       "currencies": []
     },
     {
-      "title": "The Dollar Finally Turns Lower, but Gold Lags - FXEmpire",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8783,
-      "currencies": []
-    },
-    {
-      "title": "COT Commodity buying resumes metals positioning remains defensive and dollar appetite fades - Saxo",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6594,
-      "currencies": []
-    },
-    {
-      "title": "HK forex reserves dip to US$437 bln in November - The Standard (HK)",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9707,
-      "currencies": []
-    },
-    {
-      "title": "Why is the United States Dollar Index correcting as weak NFP raises questions about economic strength? - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
+      "title": "Forex Today: Major pairs hold steady as traders gear up for key central bank meetings - FXStreet",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.8977,
+      "score": 0.5458,
       "currencies": []
     },
     {
-      "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
+      "title": "The Dollar Slips Back as Platinum Tests a Crucial Breakout - FXEmpire",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.4859,
+      "currencies": []
+    },
+    {
+      "title": "EUR/USD Tries to Claw Back from Oversold on Daily, Weekly Charts - FOREX.com",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.6677,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "Silver Rebounds Toward $46 as Traders Brace for Fed Decision - TradingPedia",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.5123,
+      "currencies": []
+    },
+    {
+      "title": "EUR/GBP Price Forecast: Euro bulls struggle to extend gains beyond 0.8360 - www.tmgm.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.6306,
+      "currencies": [
+        "EUR",
+        "GBP"
+      ]
+    },
+    {
+      "title": "Boliden shares fall 3% as Aitik copper grade upgrade delayed",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.704,
+      "score": -0.9651,
       "currencies": []
     },
     {
-      "title": "Copart shareholders approve board nominees and executive compensation at annual meeting",
+      "title": "IPM comments on AI cybersecurity threats and post-quantum warnings",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Standard Nuclear appoints John Berger as chief operating officer, announces executive transition",
+      "title": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Primis Financial director buys $6,560 in common stock",
+      "title": "Merit Medical stock price target raised to $124 by Canaccord on BSX coil deal",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7705,
+      "currencies": []
+    },
+    {
+      "title": "NeOnc Technologies CEO buys $79,000 in common stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Virtu Financial director Virginia Gambale sells $206,500 in stock",
+      "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9347,
       "currencies": []
     },
     {
-      "title": "Progyny CEO sells nearly $190,000 in common stock",
+      "title": "J&J sees growth accelerating in 2029 on strength of recently launched drugs",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.9497,
       "currencies": []
     },
     {
-      "title": "Progyny general counsel Allison Swartz sells $50,251 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "VS Trust amends governance structure for SVIX and UVIX ETFs",
+      "title": "Amazon, Microsoft ordered to comply with\u00a0EU\u2019s Big Tech gatekeeper rules",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
