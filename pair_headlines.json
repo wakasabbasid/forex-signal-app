@@ -1,34 +1,48 @@
 {
   "run_id": 1,
   "pairs": {
-    "EUR/USD": [
+    "AUD/USD": [
       {
-        "title": "Euro Short-term Outlook: EUR/USD Defends Major Support\u2014Fed to Test the Turnaround - FOREX.com",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.6652
-      },
-      {
-        "title": "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday - FOREX.com",
+        "title": "AUD/USD Outlook: Two Fed Hikes the Pass Mark to Deter Dollar Downside - FOREX.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       }
     ],
-    "USD/CHF": [
+    "GBP/USD": [
       {
-        "title": "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday - FOREX.com",
+        "title": "GBP/JPY Surges as Rate Gap Drives Pair Toward Highs - TradingPedia",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.7867
+      }
+    ],
+    "USD/JPY": [
+      {
+        "title": "GBP/JPY Surges as Rate Gap Drives Pair Toward Highs - TradingPedia",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.7867
+      },
+      {
+        "title": "USD into FOMC: How Hawkish Will the Forecasts Go? - FOREX.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
+      },
+      {
+        "title": "Dollar holds steady ahead of the Fed but USD/JPY keeps pushing its luck",
+        "source": "ForexLive",
+        "label": "bullish",
+        "score": 0.6035
       }
     ],
     "NZD/USD": [
       {
-        "title": "NZD/USD Holds Near 0.5400 as Traders Await Fed Policy Signal - TradingPedia",
+        "title": "NZD Upswing Stalls as RBNZ Signals Cautious Hike Path - TradingPedia",
         "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
+        "label": "bearish",
+        "score": -0.9038
       }
     ]
   }

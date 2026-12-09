@@ -1,14 +1,11 @@
 {
   "headlines": [
     {
-      "title": "Euro Short-term Outlook: EUR/USD Defends Major Support\u2014Fed to Test the Turnaround - FOREX.com",
+      "title": "Dollar at 21-month peak before Fed, kiwi firms after RBNZ hike - CNBC",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.6652,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
     },
     {
       "title": "Japanese Yen - CME Group",
@@ -18,10 +15,27 @@
       "currencies": []
     },
     {
-      "title": "Foreign currency demand drops in the latest forex auction - Capital Newspaper",
+      "title": "AUD/USD Outlook: Two Fed Hikes the Pass Mark to Deter Dollar Downside - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "AUD",
+        "USD"
+      ]
+    },
+    {
+      "title": "Swiss Franc Holds Ground on Fed and SNB Rate Bets - TradingPedia",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Euro: ECB over-tightening fears weigh on outlook - BNY - www.tmgm.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.9664,
+      "score": -0.5393,
       "currencies": []
     },
     {
@@ -32,59 +46,30 @@
       "currencies": []
     },
     {
-      "title": "U.S. dollar holds near 21-month high as markets await Fed decision - CNBC",
+      "title": "GBP/JPY Surges as Rate Gap Drives Pair Toward Highs - TradingPedia",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
+      "label": "bullish",
+      "score": 0.7867,
+      "currencies": [
+        "GBP",
+        "JPY"
+      ]
     },
     {
-      "title": "Unclear Signals: SNB Suspected in Recent Franc Moves - TradingPedia",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Forex Today: US Dollar flat as Fed's 2027 rate path takes center stage - www.tmgm.com",
+      "title": "Euro stalls below 1.0880 with markets awaiting Fed\u2019s decision - www.tmgm.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.8688,
+      "score": -0.8607,
       "currencies": []
     },
     {
-      "title": "6 Best AI Trading Platforms for 2026 - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday - FOREX.com",
+      "title": "USD into FOMC: How Hawkish Will the Forecasts Go? - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "EUR",
-        "CHF"
-      ]
-    },
-    {
-      "title": "NZD/USD Holds Near 0.5400 as Traders Await Fed Policy Signal - TradingPedia",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "NZD",
         "USD"
       ]
-    },
-    {
-      "title": "Euro: Could EU gridlock put pressure on the currency against the US Dollar? - Commerzbank - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
     },
     {
       "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
@@ -94,59 +79,75 @@
       "currencies": []
     },
     {
-      "title": "Hertz convertible holders tap Piper Sandler, Akin Gump - Bloomberg",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
+      "title": "NZD Upswing Stalls as RBNZ Signals Cautious Hike Path - TradingPedia",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9038,
+      "currencies": [
+        "NZD"
+      ]
     },
     {
-      "title": "OpenWorld shareholders approve increase in authorized common stock",
-      "source": "Investing.com",
+      "title": "US Dollar Index Price Forecast: Rises to near 105.00 ahead of Fed policy decision - www.tmgm.com",
+      "source": "Google News",
       "label": "bullish",
-      "score": 0.7363,
+      "score": 0.5348,
       "currencies": []
     },
     {
-      "title": "Lululemon Q3 FY26 presentation: tariff boost masks revenue decline",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.5193,
-      "currencies": []
-    },
-    {
-      "title": "Nu Holdings stock rises on $2B share repurchase program launch",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9108,
-      "currencies": []
-    },
-    {
-      "title": "Bowen Acquisition Corp announces resignation of board member Lawrence Leighton",
+      "title": "Lululemon shares tumble as new CEO\u2019s warning stokes worries about lengthy turnaround",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8453,
+      "score": -0.9445,
       "currencies": []
     },
     {
-      "title": "Pegasystems executive Leon Trefler sells $204,570 in stock",
+      "title": "MBX Biosciences stock jumps 30% on positive obesity drug trial data",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9278,
+      "currencies": []
+    },
+    {
+      "title": "Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Equinox Partners buys $462,390 of Silvercrest Asset stock",
+      "title": "Motion outlines strategy and targets ahead of GPC spinoff",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "S&P Global at Goldman Sachs conference: weighs capiq split, AI growth",
+      "title": "BioStem reports positive trial results for wound closure product",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9506,
+      "currencies": []
+    },
+    {
+      "title": "Dios Exploration acquires interest in Abitibi zinc-silver property",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "BETA Technologies adds GE Aerospace executive to its board",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Electrovaya signs MOU with Kinetics for hybrid defense vehicles",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.6922,
       "currencies": []
     }
   ],
