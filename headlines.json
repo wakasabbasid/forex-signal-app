@@ -8,6 +8,20 @@
       "currencies": []
     },
     {
+      "title": "Clearstream Automates Currency Funding Ahead of Europe's One-Day Settlement - Finance Magnates",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.6663,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: Why the UK economy faces a reality check - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
       "source": "Google News",
       "label": "neutral",
@@ -20,55 +34,46 @@
       ]
     },
     {
-      "title": "UNIPAY FOREX LAUNCHES MOBILE APP TO MAKE FOREIGN CURRENCY EXCHANGE EASIER FOR INTERNATIONAL TRAVELLERS - Face2News",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.5845,
-      "currencies": []
-    },
-    {
-      "title": "India\u2019s forex surges by $8.663 billion to reach all-time high of $725.727 billion - DD News",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.9189,
-      "currencies": []
-    },
-    {
-      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
+      "title": "Swiss Franc Vulnerable as SNB Seen Sticking to Dovish Path - TradingPedia",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.8767,
+      "score": -0.8296,
       "currencies": []
     },
     {
-      "title": "EM FX: What do low carry positioning and Dollar pressure signal? - BNY - www.tmgm.com",
+      "title": "Japanese Firms\u2019 Foreign-Currency Bond Sales Reach $130 Billion - Bloomberg.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Swiss Franc Holds Ground on Fed and SNB Rate Bets - TradingPedia",
+      "title": "EUR/USD - CME Group",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Foreign currency demand drops in the latest forex auction - Capital Newspaper",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9664,
-      "currencies": []
-    },
-    {
-      "title": "GBP/USD Forex Signal 09/12: Pound Consolidates Before Fed - Daily Forex",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8256,
       "currencies": [
-        "GBP",
+        "EUR",
         "USD"
+      ]
+    },
+    {
+      "title": "Forex Today: US Dollar stabilizes after Fed decision, focus shifts to inflation data - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn - FOREX.com",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.5119,
+      "currencies": [
+        "AUD",
+        "USD",
+        "USD",
+        "CHF"
       ]
     },
     {
@@ -79,76 +84,73 @@
       "currencies": []
     },
     {
-      "title": "GBP/JPY Surges as Rate Gap Drives Pair Toward Highs - TradingPedia",
+      "title": "British Pound sinks below 1.3000 as US core inflation reaccelerates - www.tmgm.com",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.7867,
-      "currencies": [
-        "GBP",
-        "JPY"
-      ]
+      "label": "bearish",
+      "score": -0.7387,
+      "currencies": []
     },
     {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
+      "title": "Fed Forecasts Two Hikes for 2027, Cuts Thereafter - FOREX.com",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.8977,
-      "currencies": []
-    },
-    {
-      "title": "Asia stocks rise as tech shares rebound; Fed\u2019s hawkish outlook in focus",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.4745,
-      "currencies": []
-    },
-    {
-      "title": "IES Holdings director buys $468,474 in common stock",
-      "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Hong Kong Monetary Authority raises base rate to 4.50% following U.S. Fed hike",
+      "title": "Arista Networks at Barclays conference: growth stays strong, but eases",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.7411,
+      "score": 0.8315,
       "currencies": []
     },
     {
-      "title": "Consensus Cloud Solutions officer sells $191,980 in stock",
+      "title": "Klaviyo at Barclays tech conference: growth push meets margin pressure",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7422,
+      "currencies": []
+    },
+    {
+      "title": "Nvidia CEO to tell lawmakers he used \u2019poor judgment\u2019 with affair",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.6276,
+      "currencies": []
+    },
+    {
+      "title": "Why is iShares Russell 2000 ETF sliding today?",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.878,
+      "currencies": []
+    },
+    {
+      "title": "AMD, Yandex among market cap stock movers on Thursday",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "VeriSign evp sells $163,280 in company stock",
+      "title": "Senator Blumenthal questions Hertz\u2019s use of AI scanners to inspect rental cars",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.5128,
       "currencies": []
     },
     {
-      "title": "Kinder Morgan executive sells $897,440 in common stock",
+      "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.5437,
       "currencies": []
     },
     {
-      "title": "Why is Suzhou Ribo Life Science stock surging today?",
+      "title": "Why is Invesco QQQ Trust stock sliding today?",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "EU institutions agree on legal framework for digital euro",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9555,
       "currencies": []
     }
   ],

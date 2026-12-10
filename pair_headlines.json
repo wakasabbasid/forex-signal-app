@@ -7,24 +7,6 @@
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      },
-      {
-        "title": "GBP/JPY Surges as Rate Gap Drives Pair Toward Highs - TradingPedia",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.7867
-      },
-      {
-        "title": "PBOC sets USD/ CNY mid-point today at 6.7053 (vs. estimate at 6.6665)",
-        "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "PBOC is expected to set the USD/CNY reference rate at 6.6665 \u2013 Reuters estimate",
-        "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
       }
     ],
     "USD/CHF": [
@@ -33,20 +15,28 @@
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      }
-    ],
-    "GBP/USD": [
-      {
-        "title": "GBP/USD Forex Signal 09/12: Pound Consolidates Before Fed - Daily Forex",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.8256
       },
       {
-        "title": "GBP/JPY Surges as Rate Gap Drives Pair Toward Highs - TradingPedia",
+        "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn - FOREX.com",
         "source": "Google News",
         "label": "bullish",
-        "score": 0.7867
+        "score": 0.5119
+      }
+    ],
+    "EUR/USD": [
+      {
+        "title": "EUR/USD - CME Group",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "AUD/USD": [
+      {
+        "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn - FOREX.com",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.5119
       }
     ]
   }
