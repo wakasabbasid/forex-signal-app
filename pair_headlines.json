@@ -1,9 +1,35 @@
 {
   "run_id": 1,
   "pairs": {
-    "AUD/USD": [
+    "USD/JPY": [
       {
-        "title": "AUD/USD Outlook: Two Fed Hikes the Pass Mark to Deter Dollar Downside - FOREX.com",
+        "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "GBP/JPY Surges as Rate Gap Drives Pair Toward Highs - TradingPedia",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.7867
+      },
+      {
+        "title": "PBOC sets USD/ CNY mid-point today at 6.7053 (vs. estimate at 6.6665)",
+        "source": "ForexLive",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "PBOC is expected to set the USD/CNY reference rate at 6.6665 \u2013 Reuters estimate",
+        "source": "ForexLive",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/CHF": [
+      {
+        "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
@@ -11,38 +37,16 @@
     ],
     "GBP/USD": [
       {
-        "title": "GBP/JPY Surges as Rate Gap Drives Pair Toward Highs - TradingPedia",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.7867
-      }
-    ],
-    "USD/JPY": [
-      {
-        "title": "GBP/JPY Surges as Rate Gap Drives Pair Toward Highs - TradingPedia",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.7867
-      },
-      {
-        "title": "USD into FOMC: How Hawkish Will the Forecasts Go? - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "Dollar holds steady ahead of the Fed but USD/JPY keeps pushing its luck",
-        "source": "ForexLive",
-        "label": "bullish",
-        "score": 0.6035
-      }
-    ],
-    "NZD/USD": [
-      {
-        "title": "NZD Upswing Stalls as RBNZ Signals Cautious Hike Path - TradingPedia",
+        "title": "GBP/USD Forex Signal 09/12: Pound Consolidates Before Fed - Daily Forex",
         "source": "Google News",
         "label": "bearish",
-        "score": -0.9038
+        "score": -0.8256
+      },
+      {
+        "title": "GBP/JPY Surges as Rate Gap Drives Pair Toward Highs - TradingPedia",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.7867
       }
     ]
   }

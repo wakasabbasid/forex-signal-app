@@ -1,13 +1,6 @@
 {
   "headlines": [
     {
-      "title": "Dollar at 21-month peak before Fed, kiwi firms after RBNZ hike - CNBC",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "Japanese Yen - CME Group",
       "source": "Google News",
       "label": "neutral",
@@ -15,14 +8,44 @@
       "currencies": []
     },
     {
-      "title": "AUD/USD Outlook: Two Fed Hikes the Pass Mark to Deter Dollar Downside - FOREX.com",
+      "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "AUD",
-        "USD"
+        "USD",
+        "JPY",
+        "CHF",
+        "JPY"
       ]
+    },
+    {
+      "title": "UNIPAY FOREX LAUNCHES MOBILE APP TO MAKE FOREIGN CURRENCY EXCHANGE EASIER FOR INTERNATIONAL TRAVELLERS - Face2News",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.5845,
+      "currencies": []
+    },
+    {
+      "title": "India\u2019s forex surges by $8.663 billion to reach all-time high of $725.727 billion - DD News",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.9189,
+      "currencies": []
+    },
+    {
+      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8767,
+      "currencies": []
+    },
+    {
+      "title": "EM FX: What do low carry positioning and Dollar pressure signal? - BNY - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
     },
     {
       "title": "Swiss Franc Holds Ground on Fed and SNB Rate Bets - TradingPedia",
@@ -32,17 +55,27 @@
       "currencies": []
     },
     {
-      "title": "Euro: ECB over-tightening fears weigh on outlook - BNY - www.tmgm.com",
+      "title": "Foreign currency demand drops in the latest forex auction - Capital Newspaper",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.5393,
+      "score": -0.9664,
       "currencies": []
     },
     {
-      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
+      "title": "GBP/USD Forex Signal 09/12: Pound Consolidates Before Fed - Daily Forex",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.8767,
+      "score": -0.8256,
+      "currencies": [
+        "GBP",
+        "USD"
+      ]
+    },
+    {
+      "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -56,22 +89,6 @@
       ]
     },
     {
-      "title": "Euro stalls below 1.0880 with markets awaiting Fed\u2019s decision - www.tmgm.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8607,
-      "currencies": []
-    },
-    {
-      "title": "USD into FOMC: How Hawkish Will the Forecasts Go? - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
       "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
       "source": "Google News",
       "label": "bullish",
@@ -79,75 +96,59 @@
       "currencies": []
     },
     {
-      "title": "NZD Upswing Stalls as RBNZ Signals Cautious Hike Path - TradingPedia",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9038,
-      "currencies": [
-        "NZD"
-      ]
-    },
-    {
-      "title": "US Dollar Index Price Forecast: Rises to near 105.00 ahead of Fed policy decision - www.tmgm.com",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.5348,
-      "currencies": []
-    },
-    {
-      "title": "Lululemon shares tumble as new CEO\u2019s warning stokes worries about lengthy turnaround",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9445,
-      "currencies": []
-    },
-    {
-      "title": "MBX Biosciences stock jumps 30% on positive obesity drug trial data",
+      "title": "Asia stocks rise as tech shares rebound; Fed\u2019s hawkish outlook in focus",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9278,
+      "score": 0.4745,
       "currencies": []
     },
     {
-      "title": "Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal",
+      "title": "IES Holdings director buys $468,474 in common stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Motion outlines strategy and targets ahead of GPC spinoff",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "BioStem reports positive trial results for wound closure product",
+      "title": "Hong Kong Monetary Authority raises base rate to 4.50% following U.S. Fed hike",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9506,
+      "score": 0.7411,
       "currencies": []
     },
     {
-      "title": "Dios Exploration acquires interest in Abitibi zinc-silver property",
+      "title": "Consensus Cloud Solutions officer sells $191,980 in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "BETA Technologies adds GE Aerospace executive to its board",
+      "title": "VeriSign evp sells $163,280 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Electrovaya signs MOU with Kinetics for hybrid defense vehicles",
+      "title": "Kinder Morgan executive sells $897,440 in common stock",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.6922,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Why is Suzhou Ribo Life Science stock surging today?",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "EU institutions agree on legal framework for digital euro",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],
