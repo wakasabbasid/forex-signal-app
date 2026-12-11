@@ -1,156 +1,143 @@
 {
   "headlines": [
     {
-      "title": "Japanese Yen - CME Group",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Clearstream Automates Currency Funding Ahead of Europe's One-Day Settlement - Finance Magnates",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.6663,
-      "currencies": []
-    },
-    {
-      "title": "Forex Today: Why the UK economy faces a reality check - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD",
-        "JPY",
-        "CHF",
-        "JPY"
-      ]
-    },
-    {
-      "title": "Swiss Franc Vulnerable as SNB Seen Sticking to Dovish Path - TradingPedia",
-      "source": "Google News",
+      "title": "Tech stocks slip amid broad selloff as AI, rate jitters persist",
+      "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8296,
+      "score": -0.9358,
       "currencies": []
     },
     {
-      "title": "Japanese Firms\u2019 Foreign-Currency Bond Sales Reach $130 Billion - Bloomberg.com",
-      "source": "Google News",
+      "title": "Circio at ProHearings Shared Capital Market Day: cash-rich and early stage",
+      "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "EUR/USD - CME Group",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "Forex Today: US Dollar stabilizes after Fed decision, focus shifts to inflation data - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn - FOREX.com",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.5119,
-      "currencies": [
-        "AUD",
-        "USD",
-        "USD",
-        "CHF"
-      ]
-    },
-    {
-      "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "British Pound sinks below 1.3000 as US core inflation reaccelerates - www.tmgm.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7387,
-      "currencies": []
-    },
-    {
-      "title": "Fed Forecasts Two Hikes for 2027, Cuts Thereafter - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Arista Networks at Barclays conference: growth stays strong, but eases",
+      "title": "'Santa got hacked': Barclays flags more equity downside, defence bright spot",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.8315,
+      "score": 0.4852,
       "currencies": []
     },
     {
-      "title": "Klaviyo at Barclays tech conference: growth push meets margin pressure",
+      "title": "UK employers expect a bit less pressure on pay, BoE survey shows",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.824,
+      "currencies": []
+    },
+    {
+      "title": "UK public inflation expectations rise, BoE/Savanta survey shows",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.7422,
+      "score": 0.5744,
       "currencies": []
     },
     {
-      "title": "Nvidia CEO to tell lawmakers he used \u2019poor judgment\u2019 with affair",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.6276,
-      "currencies": []
-    },
-    {
-      "title": "Why is iShares Russell 2000 ETF sliding today?",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.878,
-      "currencies": []
-    },
-    {
-      "title": "AMD, Yandex among market cap stock movers on Thursday",
+      "title": "Why is Roblox stock climbing today?",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Senator Blumenthal questions Hertz\u2019s use of AI scanners to inspect rental cars",
+      "title": "Paycom CEO Chad Richison sells $2.94 million in company stock",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.5128,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
+      "title": "Labcorp officer Amy B. Summy sells $1.45M in company stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Bank of England sees modest UK growth, elevated inflation persists",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.5437,
+      "score": 0.6498,
       "currencies": []
     },
     {
-      "title": "Why is Invesco QQQ Trust stock sliding today?",
+      "title": "Japan not liable for accidents in US nuclear project it finances, trade minister says",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9555,
+      "score": -0.482,
+      "currencies": []
+    },
+    {
+      "title": "Gold hit by liquidation flows as equity selloff deepens, while Eisenkot raises hopes of Iran de-escalation",
+      "source": "ForexLive",
+      "label": "bearish",
+      "score": -0.8502,
+      "currencies": []
+    },
+    {
+      "title": "The market selloff deepens but there's a bit of a twist today",
+      "source": "ForexLive",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Nasdaq futures fell 4%. Where should prop traders look for the next trade?",
+      "source": "ForexLive",
+      "label": "bearish",
+      "score": -0.7001,
+      "currencies": []
+    },
+    {
+      "title": "European stock market open: The selloff deepens as risk aversion continues to grip markets",
+      "source": "ForexLive",
+      "label": "bearish",
+      "score": -0.9501,
+      "currencies": []
+    },
+    {
+      "title": "Anthropic's $1.5 trillion starting valuation: Trade ANT with Trading Sphere",
+      "source": "ForexLive",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "French inflation falls back below 3% in November",
+      "source": "ForexLive",
+      "label": "bearish",
+      "score": -0.9621,
+      "currencies": []
+    },
+    {
+      "title": "What are the main events for today?",
+      "source": "ForexLive",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "UK economy loses steam in October as growth falls short of estimates",
+      "source": "ForexLive",
+      "label": "bearish",
+      "score": -0.9665,
+      "currencies": []
+    },
+    {
+      "title": "FX option expiries for 11 December 10am New York cut",
+      "source": "ForexLive",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Market playbook: How prop traders can use FX option expiries to better time their trades",
+      "source": "ForexLive",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],

@@ -1,43 +1,4 @@
 {
   "run_id": 1,
-  "pairs": {
-    "USD/JPY": [
-      {
-        "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "USD/CHF": [
-      {
-        "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn - FOREX.com",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.5119
-      }
-    ],
-    "EUR/USD": [
-      {
-        "title": "EUR/USD - CME Group",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "AUD/USD": [
-      {
-        "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn - FOREX.com",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.5119
-      }
-    ]
-  }
+  "pairs": {}
 }
