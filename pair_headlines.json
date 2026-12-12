@@ -1,54 +1,34 @@
 {
   "run_id": 1,
   "pairs": {
-    "EUR/USD": [
+    "USD/JPY": [
       {
-        "title": "EUR/USD - CME Group",
+        "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       },
+      {
+        "title": "Japan says US agrees a weak yen is undesirable, but USD/JPY shrugs near 161.60 - investingLive",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.8449
+      }
+    ],
+    "USD/CHF": [
+      {
+        "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "EUR/USD": [
       {
         "title": "EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - FOREX.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      },
-      {
-        "title": "U.S. Dollar Pulls Back From Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.8191
-      },
-      {
-        "title": "EUR/USD forecast: oil slide offers the euro relief | FOREX Friday - FOREX.com",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.6497
-      }
-    ],
-    "GBP/USD": [
-      {
-        "title": "U.S. Dollar Pulls Back From Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.8191
-      }
-    ],
-    "USD/JPY": [
-      {
-        "title": "U.S. Dollar Pulls Back From Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.8191
-      }
-    ],
-    "USD/CAD": [
-      {
-        "title": "U.S. Dollar Pulls Back From Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.8191
       }
     ]
   }

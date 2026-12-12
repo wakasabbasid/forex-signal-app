@@ -1,17 +1,7 @@
 {
   "headlines": [
     {
-      "title": "EUR/USD - CME Group",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "US Dollar: Why do Fed decisions magnify currency moves? - BNY - www.tmgm.com",
+      "title": "Japanese Yen - CME Group",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -25,13 +15,36 @@
       "currencies": []
     },
     {
-      "title": "EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - FOREX.com",
+      "title": "US dollar set for eighth straight weekly gain against euro - CNBC",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8826,
+      "currencies": []
+    },
+    {
+      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8767,
+      "currencies": []
+    },
+    {
+      "title": "US Dollar: Why do Fed decisions magnify currency moves? - BNY - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "EUR",
-        "USD"
+        "USD",
+        "JPY",
+        "CHF",
+        "JPY"
       ]
     },
     {
@@ -49,51 +62,31 @@
       "currencies": []
     },
     {
-      "title": "Dollar set for seventh consecutive weekly rise as traders seek safety - CNBC",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
+      "title": "Japan says US agrees a weak yen is undesirable, but USD/JPY shrugs near 161.60 - investingLive",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.8767,
-      "currencies": []
-    },
-    {
-      "title": "U.S. Dollar Pulls Back From Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8191,
+      "score": -0.8449,
       "currencies": [
-        "EUR",
-        "USD",
-        "GBP",
-        "USD",
-        "USD",
-        "CAD",
         "USD",
         "JPY"
       ]
     },
     {
-      "title": "Japanese Yen - CME Group",
+      "title": "EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD forecast: oil slide offers the euro relief | FOREX Friday - FOREX.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6497,
       "currencies": [
         "EUR",
         "USD"
       ]
+    },
+    {
+      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8977,
+      "currencies": []
     },
     {
       "title": "Forex Today: Can the US Dollar Hold Near Its 21-Month High as Markets Await Fed Officials\u2019 Comments? - www.tmgm.com",
@@ -103,59 +96,59 @@
       "currencies": []
     },
     {
-      "title": "Public Policy Holding Company officer sells $37,860 in stock",
+      "title": "Trump to host Xi for\u00a0dinner at end of G20 summit",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "public policy holding company CEO sells $184,182 in stock",
+      "title": "Milstein Properties surrenders 2 luxury Manhattan apartment towers to UBS affilite",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Paysign executive sells $81,827 in common stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "US judge blocks Trump rule ending housing aid for mixed immigration status families",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.6969,
-      "currencies": []
-    },
-    {
-      "title": "StubHub director and officer Mark Streams sells $642,171 in stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Diameter, Redwood reap gains as Legoland operator\u2019s debt surges - Bloomberg",
+      "title": "Beam Therapeutics SCD therapy shows no severe crises in trial",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9506,
+      "score": 0.5821,
+      "currencies": []
+    },
+    {
+      "title": "Belgian government collapses, Premier De Wever quits amid budget spat",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9284,
+      "currencies": []
+    },
+    {
+      "title": "Belgian PM Bart De Wever resigns after coalition budget talks collapse",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9041,
+      "currencies": []
+    },
+    {
+      "title": "Urban One director sells $2,073 in class D shares",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Lattice Semiconductor SVP Erhaan Shaikh sells $214,127 in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],
