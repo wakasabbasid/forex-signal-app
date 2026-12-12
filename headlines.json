@@ -1,143 +1,161 @@
 {
   "headlines": [
     {
-      "title": "Tech stocks slip amid broad selloff as AI, rate jitters persist",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9358,
+      "title": "EUR/USD - CME Group",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "US Dollar: Why do Fed decisions magnify currency moves? - BNY - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Circio at ProHearings Shared Capital Market Day: cash-rich and early stage",
+      "title": "Japan's top currency diplomat says excessive forex moves likely to correct - TradingView",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9565,
+      "currencies": []
+    },
+    {
+      "title": "EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "Why Forex Apps Show Two Prices and What the Spread Costs - Techloy",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Kiwi Drops to Multi-Year Lows as Dollar Surge Grows - TradingPedia",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8932,
+      "currencies": []
+    },
+    {
+      "title": "Dollar set for seventh consecutive weekly rise as traders seek safety - CNBC",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8767,
+      "currencies": []
+    },
+    {
+      "title": "U.S. Dollar Pulls Back From Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8191,
+      "currencies": [
+        "EUR",
+        "USD",
+        "GBP",
+        "USD",
+        "USD",
+        "CAD",
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "Japanese Yen - CME Group",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "EUR/USD forecast: oil slide offers the euro relief | FOREX Friday - FOREX.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.6497,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "Forex Today: Can the US Dollar Hold Near Its 21-Month High as Markets Await Fed Officials\u2019 Comments? - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Public Policy Holding Company officer sells $37,860 in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "'Santa got hacked': Barclays flags more equity downside, defence bright spot",
+      "title": "public policy holding company CEO sells $184,182 in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Paysign executive sells $81,827 in common stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "US judge blocks Trump rule ending housing aid for mixed immigration status families",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.6969,
+      "currencies": []
+    },
+    {
+      "title": "StubHub director and officer Mark Streams sells $642,171 in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Diameter, Redwood reap gains as Legoland operator\u2019s debt surges - Bloomberg",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.4852,
-      "currencies": []
-    },
-    {
-      "title": "UK employers expect a bit less pressure on pay, BoE survey shows",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.824,
-      "currencies": []
-    },
-    {
-      "title": "UK public inflation expectations rise, BoE/Savanta survey shows",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.5744,
-      "currencies": []
-    },
-    {
-      "title": "Why is Roblox stock climbing today?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Paycom CEO Chad Richison sells $2.94 million in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Labcorp officer Amy B. Summy sells $1.45M in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Bank of England sees modest UK growth, elevated inflation persists",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.6498,
-      "currencies": []
-    },
-    {
-      "title": "Japan not liable for accidents in US nuclear project it finances, trade minister says",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.482,
-      "currencies": []
-    },
-    {
-      "title": "Gold hit by liquidation flows as equity selloff deepens, while Eisenkot raises hopes of Iran de-escalation",
-      "source": "ForexLive",
-      "label": "bearish",
-      "score": -0.8502,
-      "currencies": []
-    },
-    {
-      "title": "The market selloff deepens but there's a bit of a twist today",
-      "source": "ForexLive",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Nasdaq futures fell 4%. Where should prop traders look for the next trade?",
-      "source": "ForexLive",
-      "label": "bearish",
-      "score": -0.7001,
-      "currencies": []
-    },
-    {
-      "title": "European stock market open: The selloff deepens as risk aversion continues to grip markets",
-      "source": "ForexLive",
-      "label": "bearish",
-      "score": -0.9501,
-      "currencies": []
-    },
-    {
-      "title": "Anthropic's $1.5 trillion starting valuation: Trade ANT with Trading Sphere",
-      "source": "ForexLive",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "French inflation falls back below 3% in November",
-      "source": "ForexLive",
-      "label": "bearish",
-      "score": -0.9621,
-      "currencies": []
-    },
-    {
-      "title": "What are the main events for today?",
-      "source": "ForexLive",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "UK economy loses steam in October as growth falls short of estimates",
-      "source": "ForexLive",
-      "label": "bearish",
-      "score": -0.9665,
-      "currencies": []
-    },
-    {
-      "title": "FX option expiries for 11 December 10am New York cut",
-      "source": "ForexLive",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Market playbook: How prop traders can use FX option expiries to better time their trades",
-      "source": "ForexLive",
-      "label": "neutral",
-      "score": 0.0,
+      "score": 0.9506,
       "currencies": []
     }
   ],

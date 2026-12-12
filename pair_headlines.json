@@ -1,4 +1,55 @@
 {
   "run_id": 1,
-  "pairs": {}
+  "pairs": {
+    "EUR/USD": [
+      {
+        "title": "EUR/USD - CME Group",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "U.S. Dollar Pulls Back From Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.8191
+      },
+      {
+        "title": "EUR/USD forecast: oil slide offers the euro relief | FOREX Friday - FOREX.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.6497
+      }
+    ],
+    "GBP/USD": [
+      {
+        "title": "U.S. Dollar Pulls Back From Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.8191
+      }
+    ],
+    "USD/JPY": [
+      {
+        "title": "U.S. Dollar Pulls Back From Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.8191
+      }
+    ],
+    "USD/CAD": [
+      {
+        "title": "U.S. Dollar Pulls Back From Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.8191
+      }
+    ]
+  }
 }
