@@ -1,81 +1,34 @@
 {
   "headlines": [
     {
-      "title": "OANDA Review \u2013 Try Forex With Trades as Small as One Unit - Money Crashers",
+      "title": "Dollar edges higher as traders await slew of key central bank decisions - Reuters",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Dollar advances as traders await slew of key central bank decisions - Reuters",
+      "title": "COT: Commodity net longs hit 14-month low; steady dollar positioning masks significant currency rotation - Saxo",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8025,
+      "currencies": []
+    },
+    {
+      "title": "EUR/USD - CME Group",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
     },
     {
       "title": "Forex Today: Calm start to week ahead of key events and data releases - FXStreet",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "US Dollar Index Price Forecast: Rally looks extending beyond 106.00 - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "News by CNBC TV18 on TradingView, 2026-12-14 \u2014 cnbctv:8897f44e8094b:0 - TradingView",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "FX option expiries for 14 December 10am New York cut - investingLive",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Japanese Yen - CME Group",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD",
-        "JPY",
-        "CHF",
-        "JPY"
-      ]
-    },
-    {
-      "title": "GBP/USD Forex Signal 14/12: 1.2900 Support in Danger - Daily Forex",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "GBP",
-        "USD"
-      ]
-    },
-    {
-      "title": "Relief Rally in Asia as Central Banks Take Centre Stage This Week - FXEmpire",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.7669,
       "currencies": []
     },
     {
@@ -86,69 +39,113 @@
       "currencies": []
     },
     {
-      "title": "USD/CAD Price Forecast: Rebounds near 1.4400, 21-month highs - www.tmgm.com",
+      "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss - FOREX.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.5215,
+      "score": -0.7607,
       "currencies": [
-        "USD",
-        "CAD"
+        "EUR",
+        "USD"
       ]
     },
     {
-      "title": "Sherwin-Williams stock rating cut by BMO Capital on muted EPS growth outlook",
-      "source": "Investing.com",
+      "title": "India FX derivatives volumes shrink after RBI's rupee-support move - bfsi.economictimes.indiatimes.com",
+      "source": "Google News",
       "label": "bearish",
-      "score": -0.6932,
+      "score": -0.967,
       "currencies": []
     },
     {
-      "title": "Microsoft outage hits India\u2019s IndiGo, disrupting hundreds of flights",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9118,
+      "title": "Relief Rally in Asia as Central Banks Take Centre Stage This Week - FXEmpire",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7669,
       "currencies": []
     },
     {
-      "title": "German economy ministry sees only modest recovery at year-end",
+      "title": "US Dollar Index Price Forecast: Rally looks extending beyond 106.00 - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Ringgit ends higher against major currencies, eases marginally against greenback - The Star",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.9301,
+      "currencies": []
+    },
+    {
+      "title": "Japan Pauses Forex Intervention as Yen Strengthens - WSJ",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7106,
+      "currencies": []
+    },
+    {
+      "title": "News by CNBC TV18 on TradingView, 2026-12-14 \u2014 cnbctv:8897f44e8094b:0 - TradingView",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Why is Micron Technology stock surging today?",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Key tech stocks investors should add to their watchlist for 2027",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Lantheus sells $776,947 in Perspective Therapeutics stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Boeing shares slide as GE engine fix raises fresh 777X uncertainty",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9438,
+      "currencies": []
+    },
+    {
+      "title": "Belgian parties divided over way forward after government\u2019s collapse",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.7505,
+      "currencies": []
+    },
+    {
+      "title": "Diebold Nixdorf stock hits 52-week low at 49.74 USD",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.954,
+      "currencies": [
+        "USD"
+      ]
+    },
+    {
+      "title": "TSX opens slightly higher amid mixed commodity trading, better-than-expected CPI",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.8724,
+      "score": 0.9227,
       "currencies": []
     },
     {
-      "title": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.18%",
+      "title": "Why is SanDisk stock surging today?",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9685,
-      "currencies": []
-    },
-    {
-      "title": "Tronox shares downgraded by BMO Capital on debt concerns, price target cut to $1",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9415,
-      "currencies": []
-    },
-    {
-      "title": "Celanese stock rating upgraded by BMO Capital on long-term EPS growth targets",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9481,
-      "currencies": []
-    },
-    {
-      "title": "Avery Dennison stock rating downgraded by BMO Capital on FX, demand concerns",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8492,
-      "currencies": []
-    },
-    {
-      "title": "Hexcel stock rating upgraded by BMO Capital on EPS growth outlook",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.8967,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],

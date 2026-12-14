@@ -1,42 +1,26 @@
 {
   "run_id": 1,
   "pairs": {
-    "USD/JPY": [
+    "EUR/USD": [
       {
-        "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
+        "title": "EUR/USD - CME Group",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       },
       {
-        "title": "PBOC sets USD/ CNY reference rate for today at 6.7057 (vs. estimate at 6.6842)",
-        "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "USD/CHF": [
-      {
-        "title": "Forex Market Outlook: USD/JPY, CHF/JPY and Post-Fed FX Setups - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "GBP/USD": [
-      {
-        "title": "GBP/USD Forex Signal 14/12: 1.2900 Support in Danger - Daily Forex",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "USD/CAD": [
-      {
-        "title": "USD/CAD Price Forecast: Rebounds near 1.4400, 21-month highs - www.tmgm.com",
+        "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss - FOREX.com",
         "source": "Google News",
         "label": "bearish",
-        "score": -0.5215
+        "score": -0.7607
+      }
+    ],
+    "USD/JPY": [
+      {
+        "title": "Diebold Nixdorf stock hits 52-week low at 49.74 USD",
+        "source": "Investing.com",
+        "label": "bearish",
+        "score": -0.954
       }
     ]
   }
