@@ -9,10 +9,10 @@
         "score": 0.0
       },
       {
-        "title": "Japan says US agrees a weak yen is undesirable, but USD/JPY shrugs near 161.60 - investingLive",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.8449
+        "title": "PBOC sets USD/ CNY reference rate for today at 6.7057 (vs. estimate at 6.6842)",
+        "source": "ForexLive",
+        "label": "neutral",
+        "score": 0.0
       }
     ],
     "USD/CHF": [
@@ -23,20 +23,20 @@
         "score": 0.0
       }
     ],
-    "AUD/USD": [
+    "GBP/USD": [
       {
-        "title": "AUD/USD Outlook: Bears Face a Potential Fed Curveball - FOREX.com",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.8084
-      }
-    ],
-    "EUR/USD": [
-      {
-        "title": "EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - FOREX.com",
+        "title": "GBP/USD Forex Signal 14/12: 1.2900 Support in Danger - Daily Forex",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
+      }
+    ],
+    "USD/CAD": [
+      {
+        "title": "USD/CAD Price Forecast: Rebounds near 1.4400, 21-month highs - www.tmgm.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.5215
       }
     ]
   }

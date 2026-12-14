@@ -1,17 +1,52 @@
 {
   "headlines": [
     {
-      "title": "Japanese Yen - CME Group",
+      "title": "OANDA Review \u2013 Try Forex With Trades as Small as One Unit - Money Crashers",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Japan's top currency diplomat says excessive forex moves likely to correct - TradingView",
+      "title": "Dollar advances as traders await slew of key central bank decisions - Reuters",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.9565,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: Calm start to week ahead of key events and data releases - FXStreet",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "US Dollar Index Price Forecast: Rally looks extending beyond 106.00 - www.tmgm.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "News by CNBC TV18 on TradingView, 2026-12-14 \u2014 cnbctv:8897f44e8094b:0 - TradingView",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "FX option expiries for 14 December 10am New York cut - investingLive",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Japanese Yen - CME Group",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -27,131 +62,93 @@
       ]
     },
     {
-      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8767,
-      "currencies": []
-    },
-    {
-      "title": "US Dollar: Why do Fed decisions magnify currency moves? - BNY - www.tmgm.com",
+      "title": "GBP/USD Forex Signal 14/12: 1.2900 Support in Danger - Daily Forex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": [
+        "GBP",
+        "USD"
+      ]
+    },
+    {
+      "title": "Relief Rally in Asia as Central Banks Take Centre Stage This Week - FXEmpire",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7669,
       "currencies": []
     },
     {
-      "title": "Kiwi Drops to Multi-Year Lows as Dollar Surge Grows - TradingPedia",
+      "title": "Japan's top currency diplomat says excessive forex moves likely to correct - TradingView",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.8932,
+      "score": -0.9565,
       "currencies": []
     },
     {
-      "title": "Japan says US agrees a weak yen is undesirable, but USD/JPY shrugs near 161.60 - investingLive",
+      "title": "USD/CAD Price Forecast: Rebounds near 1.4400, 21-month highs - www.tmgm.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.8449,
+      "score": -0.5215,
       "currencies": [
         "USD",
-        "JPY"
+        "CAD"
       ]
     },
     {
-      "title": "AUD/USD Outlook: Bears Face a Potential Fed Curveball - FOREX.com",
-      "source": "Google News",
+      "title": "Sherwin-Williams stock rating cut by BMO Capital on muted EPS growth outlook",
+      "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8084,
-      "currencies": [
-        "AUD",
-        "USD"
-      ]
-    },
-    {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8977,
+      "score": -0.6932,
       "currencies": []
     },
     {
-      "title": "Forex Today: Can the US Dollar Hold Near Its 21-Month High as Markets Await Fed Officials\u2019 Comments? - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "South Korea conducts rare forex intervention alongside Japan, source says - Reuters",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Community West Bancshares director buys $46,070 in stock",
+      "title": "Microsoft outage hits India\u2019s IndiGo, disrupting hundreds of flights",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9118,
       "currencies": []
     },
     {
-      "title": "Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
+      "title": "German economy ministry sees only modest recovery at year-end",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9081,
+      "score": 0.8724,
       "currencies": []
     },
     {
-      "title": "Artivion executive Lance A. Berry sells $373,995 in stock",
+      "title": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.18%",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9685,
       "currencies": []
     },
     {
-      "title": "Comfort Systems USA CEO sells $5.66M in common stock",
+      "title": "Tronox shares downgraded by BMO Capital on debt concerns, price target cut to $1",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9415,
       "currencies": []
     },
     {
-      "title": "Essential Utilities executive sells $11,774 in common stock",
+      "title": "Celanese stock rating upgraded by BMO Capital on long-term EPS growth targets",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.9481,
       "currencies": []
     },
     {
-      "title": "WiseTech founder Richard White rules out near-term retirement",
+      "title": "Avery Dennison stock rating downgraded by BMO Capital on FX, demand concerns",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.8492,
       "currencies": []
     },
     {
-      "title": "Crexendo officer Jon Brinton buys $23,450 in common stock",
+      "title": "Hexcel stock rating upgraded by BMO Capital on EPS growth outlook",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Hasbro CFO Gina Goetter sells $325,535 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.8967,
       "currencies": []
     }
   ],
