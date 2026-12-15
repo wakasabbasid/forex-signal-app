@@ -1,17 +1,20 @@
 {
   "headlines": [
     {
-      "title": "Dollar edges higher as traders await slew of key central bank decisions - Reuters",
+      "title": "XAU USD Chart & Rate - XAU USD Trading - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
+      "currencies": [
+        "USD",
+        "USD"
+      ]
     },
     {
-      "title": "COT: Commodity net longs hit 14-month low; steady dollar positioning masks significant currency rotation - Saxo",
+      "title": "GTCFX Highlights Investor Education and Industry Engagement at Forex Traders Expo & Summit Dubai 2026 - Yahoo Finance",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.8025,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -25,10 +28,34 @@
       ]
     },
     {
-      "title": "Forex Today: Calm start to week ahead of key events and data releases - FXStreet",
+      "title": "Dollar edges higher as traders await spate of key central bank decisions - Reuters",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "USD/CAD Holds Near 21-Month Highs Despite Oil Bounce - TradingPedia",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.799,
+      "currencies": [
+        "USD",
+        "CAD"
+      ]
+    },
+    {
+      "title": "COT: Commodity net longs hit 14-month low; steady dollar positioning masks significant currency rotation - Saxo",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8025,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US Dollar extends rally to 21-month high ahead of producer inflation data - FXStreet",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.86,
       "currencies": []
     },
     {
@@ -39,113 +66,90 @@
       "currencies": []
     },
     {
-      "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss - FOREX.com",
+      "title": "India-US Trade Deal May Give Rupee Another Leg Up. Why This Currency Strategist Sees More Gains - NDTV Profit",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.7607,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Prepaid Card Market Size, Share & Forecast 2036 - Fact.MR",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "GBP/USD, Gold Forecast: Two trades to watch - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": [
-        "EUR",
+        "GBP",
         "USD"
       ]
     },
     {
-      "title": "India FX derivatives volumes shrink after RBI's rupee-support move - bfsi.economictimes.indiatimes.com",
+      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.967,
+      "score": -0.8767,
       "currencies": []
     },
     {
-      "title": "Relief Rally in Asia as Central Banks Take Centre Stage This Week - FXEmpire",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.7669,
-      "currencies": []
-    },
-    {
-      "title": "US Dollar Index Price Forecast: Rally looks extending beyond 106.00 - www.tmgm.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Ringgit ends higher against major currencies, eases marginally against greenback - The Star",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.9301,
-      "currencies": []
-    },
-    {
-      "title": "Japan Pauses Forex Intervention as Yen Strengthens - WSJ",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7106,
-      "currencies": []
-    },
-    {
-      "title": "News by CNBC TV18 on TradingView, 2026-12-14 \u2014 cnbctv:8897f44e8094b:0 - TradingView",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Why is Micron Technology stock surging today?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Key tech stocks investors should add to their watchlist for 2027",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Lantheus sells $776,947 in Perspective Therapeutics stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Boeing shares slide as GE engine fix raises fresh 777X uncertainty",
+      "title": "Pfizer forecasts downbeat 2027 on $5-billion patent expiry hit",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9438,
+      "score": -0.9637,
       "currencies": []
     },
     {
-      "title": "Belgian parties divided over way forward after government\u2019s collapse",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7505,
-      "currencies": []
-    },
-    {
-      "title": "Diebold Nixdorf stock hits 52-week low at 49.74 USD",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.954,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
-      "title": "TSX opens slightly higher amid mixed commodity trading, better-than-expected CPI",
+      "title": "Syria grants Musk\u2019s SpaceX licence to provide Starlink internet services, state media reports",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9227,
+      "score": 0.8664,
       "currencies": []
     },
     {
-      "title": "Why is SanDisk stock surging today?",
+      "title": "Oracle stock price target cut to $150 by Baird on valuation reset",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.7368,
+      "currencies": []
+    },
+    {
+      "title": "Baird raises Cloudflare stock price target to $425 on $8.6B AI deal",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "MKS Instruments stock price target cut to $255 by Needham after Investor Day",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8407,
+      "currencies": []
+    },
+    {
+      "title": "Baird reiterates Micron stock Outperform with $1,520 target on 2028 outlook",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9123,
+      "currencies": []
+    },
+    {
+      "title": "UBS 2027 precious metals outlook: Here are the targets for gold and silver prices",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Oracle gains as cloud revenue spike powers earnings beat",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9322,
       "currencies": []
     }
   ],

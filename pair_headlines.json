@@ -1,26 +1,44 @@
 {
   "run_id": 1,
   "pairs": {
+    "USD/JPY": [
+      {
+        "title": "XAU USD Chart & Rate - XAU USD Trading - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
     "EUR/USD": [
       {
         "title": "EUR/USD - CME Group",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      },
-      {
-        "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss - FOREX.com",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.7607
       }
     ],
-    "USD/JPY": [
+    "USD/CAD": [
       {
-        "title": "Diebold Nixdorf stock hits 52-week low at 49.74 USD",
-        "source": "Investing.com",
-        "label": "bearish",
-        "score": -0.954
+        "title": "USD/CAD Holds Near 21-Month Highs Despite Oil Bounce - TradingPedia",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.799
+      }
+    ],
+    "GBP/USD": [
+      {
+        "title": "GBP/USD, Gold Forecast: Two trades to watch - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "AUD/USD": [
+      {
+        "title": "FX chart of the day: AUD/USD staring down the abyss?",
+        "source": "ForexLive",
+        "label": "neutral",
+        "score": 0.0
       }
     ]
   }
