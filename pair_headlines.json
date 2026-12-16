@@ -1,16 +1,108 @@
 {
   "run_id": 1,
   "pairs": {
-    "USD/JPY": [
+    "EUR/USD": [
       {
-        "title": "USD/JPY Weekly Outlook: BOJ Hike No Guarantee of Yen Strength - Forex.com",
+        "title": "EUR/USD, FTSE 100 Forecast: Two trades to watch - FOREX.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       },
       {
-        "title": "PBOC sets USD/ CNY mid-point today at 6.7061 (vs. estimate at 6.6960)",
-        "source": "ForexLive",
+        "title": "EUR/USD - CME Group",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "EUR/USD Has No Bottom in Sight and Gold May Be Heading to $3,200 - FXEmpire",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.8535
+      },
+      {
+        "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.623
+      },
+      {
+        "title": "EUR/USD forecast: weak PMIs undermine euro | ECB Preview - FOREX.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.9079
+      },
+      {
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/JPY": [
+      {
+        "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.623
+      },
+      {
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "BancFirst stock hits 52-week low at 101.33 USD",
+        "source": "Investing.com",
+        "label": "bearish",
+        "score": -0.9504
+      }
+    ],
+    "GBP/USD": [
+      {
+        "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.623
+      },
+      {
+        "title": "BOE Preview: How a Hold or Even a 5-4 Vote Could Sink the GBP/USD After Softer UK CPI? - FOREX.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.6912
+      },
+      {
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/CAD": [
+      {
+        "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.623
+      },
+      {
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/CHF": [
+      {
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
+        "source": "Google News",
         "label": "neutral",
         "score": 0.0
       }

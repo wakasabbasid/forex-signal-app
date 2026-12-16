@@ -1,10 +1,20 @@
 {
   "headlines": [
     {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "title": "EUR/USD, FTSE 100 Forecast: Two trades to watch - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "Most Traded Currency Pairs: Best Forex Pairs to Trade - LiteFinance",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.6506,
       "currencies": []
     },
     {
@@ -15,21 +25,24 @@
       "currencies": []
     },
     {
-      "title": "USD/JPY Weekly Outlook: BOJ Hike No Guarantee of Yen Strength - Forex.com",
+      "title": "EUR/USD - CME Group",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "USD",
-        "JPY"
+        "EUR",
+        "USD"
       ]
     },
     {
-      "title": "India FX derivatives volumes shrink after RBI's rupee-support move - Reuters",
+      "title": "EUR/USD Has No Bottom in Sight and Gold May Be Heading to $3,200 - FXEmpire",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.9662,
-      "currencies": []
+      "score": -0.8535,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
     },
     {
       "title": "COT: Commodity net longs hit 14-month low; steady dollar positioning masks significant currency rotation - Saxo",
@@ -39,105 +52,125 @@
       "currencies": []
     },
     {
-      "title": "Japanese Yen - CME Group",
+      "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
     },
     {
-      "title": "What Followed When Gold Ignored the Dollar\u2019s New Highs - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "HKEX to Launch Hong Kong Dollar/Offshore Chinese Yuan Futures in March - Yicai Global",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Japan's top currency diplomat says excessive forex moves likely to correct - TradingView",
+      "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.9565,
-      "currencies": []
+      "score": -0.623,
+      "currencies": [
+        "EUR",
+        "USD",
+        "GBP",
+        "USD",
+        "USD",
+        "CAD",
+        "USD",
+        "JPY"
+      ]
     },
     {
-      "title": "Dollar Drive Highlights Fear Ahead as Fed Picks Bonds Over Stocks - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
+      "title": "BOE Preview: How a Hold or Even a 5-4 Vote Could Sink the GBP/USD After Softer UK CPI? - FOREX.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.8767,
+      "score": -0.6912,
+      "currencies": [
+        "GBP",
+        "USD"
+      ]
+    },
+    {
+      "title": "Silver Slides as Dollar Rebounds, Putting $40 in Focus - FXEmpire",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.6396,
       "currencies": []
     },
     {
-      "title": "If You Own Silver, Watch What Is Leaving New York\u2019s Vaults - FXEmpire",
+      "title": "EUR/USD forecast: weak PMIs undermine euro | ECB Preview - FOREX.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9079,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
+      "currencies": [
+        "EUR",
+        "JPY",
+        "EUR",
+        "CAD",
+        "GBP",
+        "CHF"
+      ]
     },
     {
-      "title": "Stanley Black & Decker director sells $3.11M in stock",
+      "title": "Kalshi asks US Supreme Court to intervene in prediction markets disputes",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Cartesian Therapeutics ten percent owner sells $18,405 in common stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Tigo Energy CFO buys $34,190 in stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "BlackRock MuniYield director sells $419,188 in fund shares",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.14%",
+      "title": "Dominica heads to polls as Skerrit looks to extend 22-year premiership",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9449,
+      "score": 0.7095,
       "currencies": []
     },
     {
-      "title": "Sharp shares rally on sale of idle display plant to Renesas",
+      "title": "Agilyx at Noble Capital Markets conference: Europe pivot gains pace",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9312,
+      "currencies": []
+    },
+    {
+      "title": "Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion after two rejections",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9218,
+      "currencies": []
+    },
+    {
+      "title": "BancFirst stock hits 52-week low at 101.33 USD",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8748,
-      "currencies": []
+      "score": -0.9504,
+      "currencies": [
+        "USD"
+      ]
     },
     {
-      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "title": "Kuya Silver at Noble Capital Markets conference: growth plan takes shape",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.4838,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Lifemd director Roberto Simon buys $37,000 in common stock",
+      "title": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.5978,
+      "currencies": []
+    },
+    {
+      "title": "Erdogan says Turkey talking to Indonesia and Russia about offloading defence systems",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
