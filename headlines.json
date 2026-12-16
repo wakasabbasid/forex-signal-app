@@ -1,48 +1,35 @@
 {
   "headlines": [
     {
-      "title": "XAU USD Chart & Rate - XAU USD Trading - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD",
-        "USD"
-      ]
-    },
-    {
-      "title": "GTCFX Highlights Investor Education and Industry Engagement at Forex Traders Expo & Summit Dubai 2026 - Yahoo Finance",
+      "title": "Forex Market Live Trading Charts - CoinCodex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "EUR/USD - CME Group",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "Dollar edges higher as traders await spate of key central bank decisions - Reuters",
+      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "USD/CAD Holds Near 21-Month Highs Despite Oil Bounce - TradingPedia",
+      "title": "USD/JPY Weekly Outlook: BOJ Hike No Guarantee of Yen Strength - Forex.com",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.799,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": [
         "USD",
-        "CAD"
+        "JPY"
       ]
+    },
+    {
+      "title": "India FX derivatives volumes shrink after RBI's rupee-support move - Reuters",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9662,
+      "currencies": []
     },
     {
       "title": "COT: Commodity net longs hit 14-month low; steady dollar positioning masks significant currency rotation - Saxo",
@@ -52,10 +39,24 @@
       "currencies": []
     },
     {
-      "title": "Forex Today: US Dollar extends rally to 21-month high ahead of producer inflation data - FXStreet",
+      "title": "Japanese Yen - CME Group",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.86,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "What Followed When Gold Ignored the Dollar\u2019s New Highs - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "HKEX to Launch Hong Kong Dollar/Offshore Chinese Yuan Futures in March - Yicai Global",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -66,28 +67,11 @@
       "currencies": []
     },
     {
-      "title": "India-US Trade Deal May Give Rupee Another Leg Up. Why This Currency Strategist Sees More Gains - NDTV Profit",
+      "title": "Dollar Drive Highlights Fear Ahead as Fed Picks Bonds Over Stocks - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
-    },
-    {
-      "title": "Forex Prepaid Card Market Size, Share & Forecast 2036 - Fact.MR",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "GBP/USD, Gold Forecast: Two trades to watch - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "GBP",
-        "USD"
-      ]
     },
     {
       "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
@@ -97,59 +81,66 @@
       "currencies": []
     },
     {
-      "title": "Pfizer forecasts downbeat 2027 on $5-billion patent expiry hit",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9637,
+      "title": "If You Own Silver, Watch What Is Leaving New York\u2019s Vaults - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Syria grants Musk\u2019s SpaceX licence to provide Starlink internet services, state media reports",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.8664,
-      "currencies": []
-    },
-    {
-      "title": "Oracle stock price target cut to $150 by Baird on valuation reset",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7368,
-      "currencies": []
-    },
-    {
-      "title": "Baird raises Cloudflare stock price target to $425 on $8.6B AI deal",
+      "title": "Stanley Black & Decker director sells $3.11M in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "MKS Instruments stock price target cut to $255 by Needham after Investor Day",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8407,
-      "currencies": []
-    },
-    {
-      "title": "Baird reiterates Micron stock Outperform with $1,520 target on 2028 outlook",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9123,
-      "currencies": []
-    },
-    {
-      "title": "UBS 2027 precious metals outlook: Here are the targets for gold and silver prices",
+      "title": "Cartesian Therapeutics ten percent owner sells $18,405 in common stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Oracle gains as cloud revenue spike powers earnings beat",
+      "title": "Tigo Energy CFO buys $34,190 in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "BlackRock MuniYield director sells $419,188 in fund shares",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.14%",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9322,
+      "score": 0.9449,
+      "currencies": []
+    },
+    {
+      "title": "Sharp shares rally on sale of idle display plant to Renesas",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8748,
+      "currencies": []
+    },
+    {
+      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.4838,
+      "currencies": []
+    },
+    {
+      "title": "Lifemd director Roberto Simon buys $37,000 in common stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],

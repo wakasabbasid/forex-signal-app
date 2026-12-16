@@ -3,39 +3,13 @@
   "pairs": {
     "USD/JPY": [
       {
-        "title": "XAU USD Chart & Rate - XAU USD Trading - FOREX.com",
+        "title": "USD/JPY Weekly Outlook: BOJ Hike No Guarantee of Yen Strength - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      }
-    ],
-    "EUR/USD": [
+      },
       {
-        "title": "EUR/USD - CME Group",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "USD/CAD": [
-      {
-        "title": "USD/CAD Holds Near 21-Month Highs Despite Oil Bounce - TradingPedia",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.799
-      }
-    ],
-    "GBP/USD": [
-      {
-        "title": "GBP/USD, Gold Forecast: Two trades to watch - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "AUD/USD": [
-      {
-        "title": "FX chart of the day: AUD/USD staring down the abyss?",
+        "title": "PBOC sets USD/ CNY mid-point today at 6.7061 (vs. estimate at 6.6960)",
         "source": "ForexLive",
         "label": "neutral",
         "score": 0.0
