@@ -27,12 +27,6 @@
         "score": -0.623
       },
       {
-        "title": "EUR/USD forecast: weak PMIs undermine euro | ECB Preview - FOREX.com",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.9079
-      },
-      {
         "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
         "source": "Google News",
         "label": "neutral",
@@ -57,12 +51,6 @@
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      },
-      {
-        "title": "BancFirst stock hits 52-week low at 101.33 USD",
-        "source": "Investing.com",
-        "label": "bearish",
-        "score": -0.9504
       }
     ],
     "GBP/USD": [
@@ -71,12 +59,6 @@
         "source": "Google News",
         "label": "bearish",
         "score": -0.623
-      },
-      {
-        "title": "BOE Preview: How a Hold or Even a 5-4 Vote Could Sink the GBP/USD After Softer UK CPI? - FOREX.com",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.6912
       },
       {
         "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
@@ -91,6 +73,12 @@
         "source": "Google News",
         "label": "bearish",
         "score": -0.623
+      },
+      {
+        "title": "Canadian Dollar Technical Outlook: USD/CAD Rally Hits 2024 High\u2014Breakout Test Ahead - FOREX.com",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.7304
       },
       {
         "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",

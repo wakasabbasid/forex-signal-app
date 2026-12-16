@@ -11,14 +11,14 @@
       ]
     },
     {
-      "title": "Most Traded Currency Pairs: Best Forex Pairs to Trade - LiteFinance",
+      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.6506,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
+      "title": "Most Traded Currency Pairs in Forex - LiteFinance",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -78,31 +78,28 @@
       ]
     },
     {
-      "title": "BOE Preview: How a Hold or Even a 5-4 Vote Could Sink the GBP/USD After Softer UK CPI? - FOREX.com",
+      "title": "Canadian Dollar Technical Outlook: USD/CAD Rally Hits 2024 High\u2014Breakout Test Ahead - FOREX.com",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.6912,
+      "label": "bullish",
+      "score": 0.7304,
       "currencies": [
-        "GBP",
-        "USD"
+        "USD",
+        "CAD"
       ]
     },
     {
-      "title": "Silver Slides as Dollar Rebounds, Putting $40 in Focus - FXEmpire",
+      "title": "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Retreats As Dollar Tests New Highs - FXEmpire",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.6396,
+      "score": -0.8379,
       "currencies": []
     },
     {
-      "title": "EUR/USD forecast: weak PMIs undermine euro | ECB Preview - FOREX.com",
+      "title": "US Dollar Outlook: Cheaper Energy, Stronger Greenback? - FOREX.com",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.9079,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
     },
     {
       "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
@@ -119,58 +116,56 @@
       ]
     },
     {
-      "title": "Kalshi asks US Supreme Court to intervene in prediction markets disputes",
+      "title": "Oruka Therapeutics general counsel sells $114,238 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Dominica heads to polls as Skerrit looks to extend 22-year premiership",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7095,
-      "currencies": []
-    },
-    {
-      "title": "Agilyx at Noble Capital Markets conference: Europe pivot gains pace",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9312,
-      "currencies": []
-    },
-    {
-      "title": "Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion after two rejections",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9218,
-      "currencies": []
-    },
-    {
-      "title": "BancFirst stock hits 52-week low at 101.33 USD",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9504,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
-      "title": "Kuya Silver at Noble Capital Markets conference: growth plan takes shape",
+      "title": "Costco executive Gary Millerchip sells $2.06M in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
+      "title": "US, Colombia tie up trade deal easing tariffs on key exports",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.5978,
+      "score": 0.9448,
       "currencies": []
     },
     {
-      "title": "Erdogan says Turkey talking to Indonesia and Russia about offloading defence systems",
+      "title": "TSMC confirms new $22.6 billion factory in Texas",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7609,
+      "currencies": []
+    },
+    {
+      "title": "Mosaic Minerals closes $806,550 private placement",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Revolution Medicines director sells $1.78M in common stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Ouster general counsel sells $307,384 in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Saba Capital buys $59,684 in BlackRock TCP Capital stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
