@@ -1,7 +1,14 @@
 {
   "headlines": [
     {
-      "title": "Hong Kong Tech Index (HTI) CFD - FOREX.com",
+      "title": "Dollar weakness enough is enough - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Most currencies expected to be stable as holiday season approaches - CNBC Africa",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -15,147 +22,125 @@
       "currencies": []
     },
     {
-      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
+      "title": "ECB and BoJ Hikes Didn\u2019t Weaken the Dollar This Year - FXEmpire",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.471,
+      "currencies": []
+    },
+    {
+      "title": "Dollar Index defends 100 as focus turns to US GDP - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "EUR/USD - CME Group",
+      "title": "EUR/JPY Stabilizes Near 173.22 Before ECB & BoJ Moves - TradingPedia",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
         "EUR",
-        "USD"
+        "JPY"
       ]
     },
     {
-      "title": "Most Traded Currency Pairs in Forex - LiteFinance",
+      "title": "ECB Raises Main Refinancing Rate to 2.90% as Lagarde Takes Focus - FXEmpire",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "EUR/USD Has No Bottom in Sight and Gold May Be Heading to $3,200 - FXEmpire",
+      "title": "USDJPY Short covering boost for dollar - FOREX.com",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.8535,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "COT: Commodity net longs hit 14-month low; steady dollar positioning masks significant currency rotation - Saxo",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8025,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "EUR/USD, FTSE 100 Forecast: Two trades to watch - FOREX.com",
+      "title": "DAX hits record as dovish ECB sinks euro - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "GBP/USD, DAX Forecasts: Two trades to watch - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.623,
-      "currencies": [
-        "EUR",
-        "USD",
         "GBP",
-        "USD",
-        "USD",
-        "CAD",
-        "USD",
-        "JPY"
+        "USD"
       ]
     },
     {
-      "title": "Japanese Yen - CME Group",
+      "title": "US Dollar Mocks Bearish Seasonality, Though Resistance Looms - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "US Dollar Outlook: Cheaper Energy, Stronger Greenback? - FOREX.com",
+      "title": "Hong Kong Tech Index (HTI) CFD - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD",
-        "JPY"
-      ]
-    },
-    {
-      "title": "Restaurant Brands International CEO sells $2.27M in shares",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Restaurant Brands executive sells $364,440 in common stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Restaurant Brands CFO sells over $1 million in common shares",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Oportun at noble capital markets conference: growth returns with discipline",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Gold edges higher, but stronger dollar and Fed hike bets limit upside",
+      "title": "Moderna and Merck say mid-stage bladder cancer vaccine trial results encouraging, shares jump",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.4935,
+      "score": 0.949,
       "currencies": []
     },
     {
-      "title": "Keurig Dr Pepper director buys $323,300 in company stock",
+      "title": "ECB raises rates for third time this year",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Restaurant Brands officer sells $194,610 in common shares",
+      "title": "Why is Watches Of Switzerland stock rallying today?",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Northrim BanCorp CEO Michael Huston buys $40,699 in stock",
+      "title": "GLJ Research upgrades First Solar stock rating to Buy on price decline",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Synopsys board authorizes $2.5 billion stock repurchase program",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Why is Swatch stock rallying today?",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "US weekly jobless claims lowest in more than 57 years",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.964,
+      "currencies": []
+    },
+    {
+      "title": "IREN stock rises as Mackenzie data center launches Kubernetes cluster",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,

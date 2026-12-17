@@ -3,64 +3,26 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "EUR/USD - CME Group",
+        "title": "EUR/JPY Stabilizes Near 173.22 Before ECB & BoJ Moves - TradingPedia",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      },
-      {
-        "title": "EUR/USD Has No Bottom in Sight and Gold May Be Heading to $3,200 - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.8535
-      },
-      {
-        "title": "EUR/USD, FTSE 100 Forecast: Two trades to watch - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.623
-      }
-    ],
-    "GBP/USD": [
-      {
-        "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.623
       }
     ],
     "USD/JPY": [
       {
-        "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "title": "EUR/JPY Stabilizes Near 173.22 Before ECB & BoJ Moves - TradingPedia",
         "source": "Google News",
-        "label": "bearish",
-        "score": -0.623
-      },
-      {
-        "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "PBOC sets USD/ CNY reference rate for today at 6.7087 (vs. estimate at 6.7241)",
-        "source": "ForexLive",
         "label": "neutral",
         "score": 0.0
       }
     ],
-    "USD/CAD": [
+    "GBP/USD": [
       {
-        "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "title": "GBP/USD, DAX Forecasts: Two trades to watch - FOREX.com",
         "source": "Google News",
-        "label": "bearish",
-        "score": -0.623
+        "label": "neutral",
+        "score": 0.0
       }
     ]
   }
