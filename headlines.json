@@ -1,7 +1,7 @@
 {
   "headlines": [
     {
-      "title": "Dollar weakness enough is enough - FOREX.com",
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -22,7 +22,23 @@
       "currencies": []
     },
     {
+      "title": "USD/MXN Analysis: Banxico's Outlook Keeps Peso Under Pressure - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD"
+      ]
+    },
+    {
       "title": "Why Silver Fell While Real Yields Eased - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Dollar weakness enough is enough - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -33,13 +49,6 @@
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "ECB and BoJ Hikes Didn\u2019t Weaken the Dollar This Year - FXEmpire",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.471,
       "currencies": []
     },
     {
@@ -57,14 +66,7 @@
       "currencies": []
     },
     {
-      "title": "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.4857,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD Analysis: What\u2019s Next for the Euro After the ECB Decision? - Forex.com",
+      "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -74,75 +76,80 @@
       ]
     },
     {
-      "title": "US Dollar Mocks Bearish Seasonality, Though Resistance Looms - FOREX.com",
+      "title": "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.4857,
+      "currencies": []
+    },
+    {
+      "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Hong Kong Tech Index (HTI) CFD - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Nvidia shares jump as\u00a0Lutnick defends China chip controls",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7825,
-      "currencies": []
-    },
-    {
-      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9695,
-      "currencies": []
-    },
-    {
-      "title": "Alphabet purchases reported by Grace Meng; L3Harris sold",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Dell, Intel among market cap stock movers on Thursday",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "BlackRock MuniYield Qual Closed III stock hits 52-week low at 9.36 USD",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.944,
       "currencies": [
-        "USD"
+        "EUR",
+        "JPY",
+        "EUR",
+        "CAD",
+        "GBP",
+        "CHF"
       ]
     },
     {
-      "title": "BCB Bancorp names Wilbur Ross to board, signs exec retention deals",
+      "title": "Brazilian airline Gol secures guarantee to unlock $470 million BNDES loan",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.8916,
+      "currencies": []
+    },
+    {
+      "title": "Behind China\u2019s renewed push to turn geopolitical turmoil into yuan gains",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "6K Inc. to go public via SPAC merger at $550M valuation",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Micron flags pressure on chip demand from export controls, China weakness",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9322,
+      "currencies": []
+    },
+    {
+      "title": "Earnings call transcript: Mission Produce tops Q4 2026 estimates, shares slip",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.8823,
+      "currencies": []
+    },
+    {
+      "title": "Earnings call transcript: Nike Q2 2027 misses estimates as sales fall 11%",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9742,
+      "currencies": []
+    },
+    {
+      "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.3598,
       "currencies": []
     }
   ],
