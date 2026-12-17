@@ -3,12 +3,6 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "EUR/USD, FTSE 100 Forecast: Two trades to watch - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
         "title": "EUR/USD - CME Group",
         "source": "Google News",
         "label": "neutral",
@@ -21,21 +15,7 @@
         "score": -0.8535
       },
       {
-        "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.623
-      },
-      {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "USD/JPY": [
-      {
-        "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - FOREX.com",
+        "title": "EUR/USD, FTSE 100 Forecast: Two trades to watch - FOREX.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
@@ -45,12 +25,6 @@
         "source": "Google News",
         "label": "bearish",
         "score": -0.623
-      },
-      {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
       }
     ],
     "GBP/USD": [
@@ -59,10 +33,24 @@
         "source": "Google News",
         "label": "bearish",
         "score": -0.623
+      }
+    ],
+    "USD/JPY": [
+      {
+        "title": "U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.623
       },
       {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
+        "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - FOREX.com",
         "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "PBOC sets USD/ CNY reference rate for today at 6.7087 (vs. estimate at 6.7241)",
+        "source": "ForexLive",
         "label": "neutral",
         "score": 0.0
       }
@@ -73,26 +61,6 @@
         "source": "Google News",
         "label": "bearish",
         "score": -0.623
-      },
-      {
-        "title": "Canadian Dollar Technical Outlook: USD/CAD Rally Hits 2024 High\u2014Breakout Test Ahead - FOREX.com",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.7304
-      },
-      {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "USD/CHF": [
-      {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
       }
     ]
   }

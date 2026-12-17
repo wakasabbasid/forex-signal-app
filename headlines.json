@@ -1,24 +1,21 @@
 {
   "headlines": [
     {
-      "title": "EUR/USD, FTSE 100 Forecast: Two trades to watch - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
+      "title": "Hong Kong Tech Index (HTI) CFD - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Most Traded Currency Pairs in Forex - LiteFinance",
+      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -33,6 +30,13 @@
         "EUR",
         "USD"
       ]
+    },
+    {
+      "title": "Most Traded Currency Pairs in Forex - LiteFinance",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
     },
     {
       "title": "EUR/USD Has No Bottom in Sight and Gold May Be Heading to $3,200 - FXEmpire",
@@ -52,13 +56,13 @@
       "currencies": []
     },
     {
-      "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - FOREX.com",
+      "title": "EUR/USD, FTSE 100 Forecast: Two trades to watch - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "USD",
-        "JPY"
+        "EUR",
+        "USD"
       ]
     },
     {
@@ -78,20 +82,10 @@
       ]
     },
     {
-      "title": "Canadian Dollar Technical Outlook: USD/CAD Rally Hits 2024 High\u2014Breakout Test Ahead - FOREX.com",
+      "title": "Japanese Yen - CME Group",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.7304,
-      "currencies": [
-        "USD",
-        "CAD"
-      ]
-    },
-    {
-      "title": "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Retreats As Dollar Tests New Highs - FXEmpire",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8379,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -102,70 +96,66 @@
       "currencies": []
     },
     {
-      "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - FOREX.com",
+      "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "EUR",
-        "JPY",
-        "EUR",
-        "CAD",
-        "GBP",
-        "CHF"
+        "USD",
+        "JPY"
       ]
     },
     {
-      "title": "Oruka Therapeutics general counsel sells $114,238 in company stock",
+      "title": "Restaurant Brands International CEO sells $2.27M in shares",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Costco executive Gary Millerchip sells $2.06M in stock",
+      "title": "Restaurant Brands executive sells $364,440 in common stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "US, Colombia tie up trade deal easing tariffs on key exports",
+      "title": "Restaurant Brands CFO sells over $1 million in common shares",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Oportun at noble capital markets conference: growth returns with discipline",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Gold edges higher, but stronger dollar and Fed hike bets limit upside",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9448,
+      "score": 0.4935,
       "currencies": []
     },
     {
-      "title": "TSMC confirms new $22.6 billion factory in Texas",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7609,
-      "currencies": []
-    },
-    {
-      "title": "Mosaic Minerals closes $806,550 private placement",
+      "title": "Keurig Dr Pepper director buys $323,300 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Revolution Medicines director sells $1.78M in common stock",
+      "title": "Restaurant Brands officer sells $194,610 in common shares",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Ouster general counsel sells $307,384 in stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Saba Capital buys $59,684 in BlackRock TCP Capital stock",
+      "title": "Northrim BanCorp CEO Michael Huston buys $40,699 in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
