@@ -8,10 +8,10 @@
       "currencies": []
     },
     {
-      "title": "Most currencies expected to be stable as holiday season approaches - CNBC Africa",
+      "title": "AFRICA-FX-Most currencies expected to be stable as holiday season approaches - Reuters",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.6224,
       "currencies": []
     },
     {
@@ -22,10 +22,10 @@
       "currencies": []
     },
     {
-      "title": "ECB and BoJ Hikes Didn\u2019t Weaken the Dollar This Year - FXEmpire",
+      "title": "Why Silver Fell While Real Yields Eased - FXEmpire",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.471,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -36,20 +36,10 @@
       "currencies": []
     },
     {
-      "title": "EUR/JPY Stabilizes Near 173.22 Before ECB & BoJ Moves - TradingPedia",
+      "title": "ECB and BoJ Hikes Didn\u2019t Weaken the Dollar This Year - FXEmpire",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "JPY"
-      ]
-    },
-    {
-      "title": "ECB Raises Main Refinancing Rate to 2.90% as Lagarde Takes Focus - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.471,
       "currencies": []
     },
     {
@@ -67,12 +57,19 @@
       "currencies": []
     },
     {
-      "title": "GBP/USD, DAX Forecasts: Two trades to watch - FOREX.com",
+      "title": "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.4857,
+      "currencies": []
+    },
+    {
+      "title": "EUR/USD Analysis: What\u2019s Next for the Euro After the ECB Decision? - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "GBP",
+        "EUR",
         "USD"
       ]
     },
@@ -91,56 +88,58 @@
       "currencies": []
     },
     {
-      "title": "Moderna and Merck say mid-stage bladder cancer vaccine trial results encouraging, shares jump",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.949,
-      "currencies": []
-    },
-    {
-      "title": "ECB raises rates for third time this year",
+      "title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Why is Watches Of Switzerland stock rallying today?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "GLJ Research upgrades First Solar stock rating to Buy on price decline",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Synopsys board authorizes $2.5 billion stock repurchase program",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Why is Swatch stock rallying today?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "US weekly jobless claims lowest in more than 57 years",
+      "title": "Nvidia shares jump as\u00a0Lutnick defends China chip controls",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.964,
+      "score": -0.7825,
       "currencies": []
     },
     {
-      "title": "IREN stock rises as Mackenzie data center launches Kubernetes cluster",
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9695,
+      "currencies": []
+    },
+    {
+      "title": "Alphabet purchases reported by Grace Meng; L3Harris sold",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Dell, Intel among market cap stock movers on Thursday",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "BlackRock MuniYield Qual Closed III stock hits 52-week low at 9.36 USD",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.944,
+      "currencies": [
+        "USD"
+      ]
+    },
+    {
+      "title": "BCB Bancorp names Wilbur Ross to board, signs exec retention deals",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,

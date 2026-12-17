@@ -3,7 +3,7 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "EUR/JPY Stabilizes Near 173.22 Before ECB & BoJ Moves - TradingPedia",
+        "title": "EUR/USD Analysis: What\u2019s Next for the Euro After the ECB Decision? - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
@@ -11,18 +11,10 @@
     ],
     "USD/JPY": [
       {
-        "title": "EUR/JPY Stabilizes Near 173.22 Before ECB & BoJ Moves - TradingPedia",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "GBP/USD": [
-      {
-        "title": "GBP/USD, DAX Forecasts: Two trades to watch - FOREX.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
+        "title": "BlackRock MuniYield Qual Closed III stock hits 52-week low at 9.36 USD",
+        "source": "Investing.com",
+        "label": "bearish",
+        "score": -0.944
       }
     ]
   }
