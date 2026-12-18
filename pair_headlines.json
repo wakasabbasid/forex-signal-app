@@ -1,9 +1,15 @@
 {
   "run_id": 1,
   "pairs": {
-    "USD/JPY": [
+    "EUR/USD": [
       {
-        "title": "USD/MXN Analysis: Banxico's Outlook Keeps Peso Under Pressure - Forex.com",
+        "title": "EUR/USD Analysis: What\u2019s Next for the Euro After the ECB Decision? - Forex.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
@@ -15,16 +21,22 @@
         "score": 0.0
       }
     ],
-    "EUR/USD": [
+    "USD/JPY": [
       {
-        "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - Forex.com",
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       },
       {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
-        "source": "Google News",
+        "title": "USD/JPY has extended its losses today towards 161.10 ahead of expected BOJ hike",
+        "source": "ForexLive",
+        "label": "bearish",
+        "score": -0.5935
+      },
+      {
+        "title": "PBOC sets USD/ CNY reference rate for today at 6.7060 (vs. estimate at 6.7015)",
+        "source": "ForexLive",
         "label": "neutral",
         "score": 0.0
       }

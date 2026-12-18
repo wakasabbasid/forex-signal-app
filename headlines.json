@@ -8,6 +8,13 @@
       "currencies": []
     },
     {
+      "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023 - CNBC",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.5353,
+      "currencies": []
+    },
+    {
       "title": "AFRICA-FX-Most currencies expected to be stable as holiday season approaches - Reuters",
       "source": "Google News",
       "label": "bullish",
@@ -22,20 +29,14 @@
       "currencies": []
     },
     {
-      "title": "USD/MXN Analysis: Banxico's Outlook Keeps Peso Under Pressure - Forex.com",
+      "title": "EUR/USD Analysis: What\u2019s Next for the Euro After the ECB Decision? - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
+        "EUR",
         "USD"
       ]
-    },
-    {
-      "title": "Why Silver Fell While Real Yields Eased - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
     },
     {
       "title": "Dollar weakness enough is enough - FOREX.com",
@@ -59,13 +60,6 @@
       "currencies": []
     },
     {
-      "title": "DAX hits record as dovish ECB sinks euro - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - Forex.com",
       "source": "Google News",
       "label": "neutral",
@@ -76,10 +70,10 @@
       ]
     },
     {
-      "title": "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold - Forex.com",
+      "title": "DAX hits record as dovish ECB sinks euro - FOREX.com",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.4857,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -97,59 +91,66 @@
       ]
     },
     {
-      "title": "Brazilian airline Gol secures guarantee to unlock $470 million BNDES loan",
+      "title": "US Dollar Mocks Bearish Seasonality, Though Resistance Looms - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Analysis-Iran\u2019s economy is under siege, but resisting collapse",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "CATL sues U.S. over Pentagon military designation, citing lost business",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9443,
+      "currencies": []
+    },
+    {
+      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.12%",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.8916,
+      "score": 0.9431,
       "currencies": []
     },
     {
-      "title": "Behind China\u2019s renewed push to turn geopolitical turmoil into yuan gains",
+      "title": "Malaysia CPI inflation holds at 1.9% in November",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "6K Inc. to go public via SPAC merger at $550M valuation",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Micron flags pressure on chip demand from export controls, China weakness",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9322,
-      "currencies": []
-    },
-    {
-      "title": "Earnings call transcript: Mission Produce tops Q4 2026 estimates, shares slip",
+      "title": "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.8823,
+      "score": 0.7547,
       "currencies": []
     },
     {
-      "title": "Earnings call transcript: Nike Q2 2027 misses estimates as sales fall 11%",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9742,
-      "currencies": []
-    },
-    {
-      "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
+      "title": "Ambiq Micro CTO Scott McLean Hanson sells $284,628 in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+      "title": "Ambiq Micro CEO sells $203,298 in company stock",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.3598,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],
