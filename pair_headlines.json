@@ -1,25 +1,53 @@
 {
   "run_id": 1,
   "pairs": {
-    "AUD/USD": [
+    "EUR/USD": [
       {
-        "title": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - Forex.com",
+        "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
         "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
+        "label": "bullish",
+        "score": 0.7253
+      }
+    ],
+    "GBP/USD": [
+      {
+        "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.7253
       }
     ],
     "USD/JPY": [
+      {
+        "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.7253
+      },
       {
         "title": "USD/MXN Analysis: Banxico's Outlook Keeps Peso Under Pressure - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
+      },
+      {
+        "title": "Morning Kickstart: BOJ hikes rates, the USD is mixed and stocks mixed too",
+        "source": "ForexLive",
+        "label": "bearish",
+        "score": -0.8237
       }
     ],
-    "EUR/USD": [
+    "USD/CAD": [
       {
-        "title": "EUR/USD Analysis: What\u2019s Next for the Euro After the ECB Decision? - Forex.com",
+        "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.7253
+      }
+    ],
+    "AUD/USD": [
+      {
+        "title": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0

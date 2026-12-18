@@ -8,24 +8,54 @@
       "currencies": []
     },
     {
-      "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023 - CNBC",
+      "title": "Oil-Supported Canadian Dollar and BoJ Rate Hike Reshape Currency Markets - Forex Factory",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.5353,
+      "score": -0.4861,
       "currencies": []
     },
     {
-      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
+      "title": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 - CNBC",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.4465,
+      "currencies": []
+    },
+    {
+      "title": "Forex Market Live Trading Charts - CoinCodex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Gold Price Forecast: The Dollar\u2019s Weekly RSI Topped 77. Here\u2019s What Followed - FXEmpire",
+      "title": "India's forex reserves rise by $3.45 billion to $702.04 billion - The Economic Times",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.9264,
+      "currencies": []
+    },
+    {
+      "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7253,
+      "currencies": [
+        "EUR",
+        "USD",
+        "GBP",
+        "USD",
+        "USD",
+        "CAD",
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "The BOJ Hikes, but Traders Are Giving Up on the Yen - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9131,
       "currencies": []
     },
     {
@@ -33,27 +63,6 @@
       "source": "Google News",
       "label": "bullish",
       "score": 0.6017,
-      "currencies": []
-    },
-    {
-      "title": "AFRICA-FX-Most currencies expected to be stable as holiday season approaches - Reuters",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.6224,
-      "currencies": []
-    },
-    {
-      "title": "Euro Edges Higher on ECB Tightening Signal, Dollar Dips - TradingPedia",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7048,
-      "currencies": []
-    },
-    {
-      "title": "The BOJ Hikes, but Traders Are Giving Up on the Yen - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9131,
       "currencies": []
     },
     {
@@ -76,76 +85,73 @@
       ]
     },
     {
-      "title": "EUR/USD Analysis: What\u2019s Next for the Euro After the ECB Decision? - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "Dow Jones Forecast: DJIA rallies as AI optimism returns - Forex.com",
+      "title": "Dollar Drive Highlights Fear Ahead as Fed Picks Bonds Over Stocks - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "CSG NV shares fall after cutting guidance on Turkey supply disruption",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9632,
-      "currencies": []
-    },
-    {
-      "title": "Viavi Solutions CFO sells $4.1M in company stock",
-      "source": "Investing.com",
+      "title": "Dollar weakness enough is enough - FOREX.com",
+      "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
+      "title": "US Senate passes farm bill, sending bipartisan legislation to Trump\u2019s desk",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.8394,
+      "score": 0.8404,
       "currencies": []
     },
     {
-      "title": "India rate panel favoured forceful hike to anchor inflation expectations, minutes show",
+      "title": "Exclusive-Brazil\u2019s J&F, owner of meatpacker JBS, aims for investment grade rating from 2028",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7557,
+      "currencies": []
+    },
+    {
+      "title": "Facebook-owner Meta\u2019s legal challenge against UK media regulator fails",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8114,
+      "currencies": []
+    },
+    {
+      "title": "Goldman Sachs flags top U.S. chemicals stocks to watch in 2027",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Raymond James lifts American Airlines, downgrades Alaska Air after FAA ground stop",
+      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7676,
+      "label": "bullish",
+      "score": 0.9468,
       "currencies": []
     },
     {
-      "title": "Ocugen at Barclays ophthalmology day: platform bet targets big eye diseases",
+      "title": "US labor board overturns ban on mandatory anti-union meetings in UPS case",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9122,
+      "currencies": []
+    },
+    {
+      "title": "Nike to freeze hiring, cut back on travel, Bloomberg News reports",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8979,
+      "currencies": []
+    },
+    {
+      "title": "Praxis Precision Medicine stock rating reiterated by Raymond James amid CRL",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Claros Mortgage Trust completes foreclosure on Arizona multifamily property",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9401,
-      "currencies": []
-    },
-    {
-      "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9619,
       "currencies": []
     }
   ],
