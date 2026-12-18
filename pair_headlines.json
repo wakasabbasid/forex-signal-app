@@ -1,21 +1,9 @@
 {
   "run_id": 1,
   "pairs": {
-    "EUR/USD": [
+    "AUD/USD": [
       {
-        "title": "EUR/USD Analysis: What\u2019s Next for the Euro After the ECB Decision? - Forex.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - Forex.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
+        "title": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
@@ -23,43 +11,15 @@
     ],
     "USD/JPY": [
       {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "USD/JPY has extended its losses today towards 161.10 ahead of expected BOJ hike",
-        "source": "ForexLive",
-        "label": "bearish",
-        "score": -0.5935
-      },
-      {
-        "title": "PBOC sets USD/ CNY reference rate for today at 6.7060 (vs. estimate at 6.7015)",
-        "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "USD/CAD": [
-      {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
+        "title": "USD/MXN Analysis: Banxico's Outlook Keeps Peso Under Pressure - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       }
     ],
-    "GBP/USD": [
+    "EUR/USD": [
       {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "USD/CHF": [
-      {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
+        "title": "EUR/USD Analysis: What\u2019s Next for the Euro After the ECB Decision? - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0

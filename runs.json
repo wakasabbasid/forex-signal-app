@@ -5,34 +5,22 @@
       "engine": "finbert",
       "headline_count": 46,
       "source_count": 4,
-      "created_at": "2026-12-18T06:20:56.199019+00:00",
+      "created_at": "2026-12-18T13:42:37.364669+00:00",
       "signals": [
         {
+          "pair": "AUD/USD",
+          "signal": "HOLD",
+          "avg_score": 0.0,
+          "headline_count": 1
+        },
+        {
           "pair": "USD/JPY",
-          "signal": "SELL",
-          "avg_score": -0.1978,
-          "headline_count": 3
+          "signal": "HOLD",
+          "avg_score": 0.0,
+          "headline_count": 1
         },
         {
           "pair": "EUR/USD",
-          "signal": "HOLD",
-          "avg_score": 0.0,
-          "headline_count": 3
-        },
-        {
-          "pair": "USD/CAD",
-          "signal": "HOLD",
-          "avg_score": 0.0,
-          "headline_count": 1
-        },
-        {
-          "pair": "GBP/USD",
-          "signal": "HOLD",
-          "avg_score": 0.0,
-          "headline_count": 1
-        },
-        {
-          "pair": "USD/CHF",
           "signal": "HOLD",
           "avg_score": 0.0,
           "headline_count": 1

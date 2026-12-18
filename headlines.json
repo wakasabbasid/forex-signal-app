@@ -15,6 +15,27 @@
       "currencies": []
     },
     {
+      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Gold Price Forecast: The Dollar\u2019s Weekly RSI Topped 77. Here\u2019s What Followed - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty - The Economic Times",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.6017,
+      "currencies": []
+    },
+    {
       "title": "AFRICA-FX-Most currencies expected to be stable as holiday season approaches - Reuters",
       "source": "Google News",
       "label": "bullish",
@@ -22,11 +43,37 @@
       "currencies": []
     },
     {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "title": "Euro Edges Higher on ECB Tightening Signal, Dollar Dips - TradingPedia",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7048,
+      "currencies": []
+    },
+    {
+      "title": "The BOJ Hikes, but Traders Are Giving Up on the Yen - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9131,
+      "currencies": []
+    },
+    {
+      "title": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
+      "currencies": [
+        "AUD",
+        "USD"
+      ]
+    },
+    {
+      "title": "USD/MXN Analysis: Banxico's Outlook Keeps Peso Under Pressure - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD"
+      ]
     },
     {
       "title": "EUR/USD Analysis: What\u2019s Next for the Euro After the ECB Decision? - Forex.com",
@@ -39,118 +86,66 @@
       ]
     },
     {
-      "title": "Dollar weakness enough is enough - FOREX.com",
+      "title": "Dow Jones Forecast: DJIA rallies as AI optimism returns - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Dollar Index defends 100 as focus turns to US GDP - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "USDJPY Short covering boost for dollar - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "DAX hits record as dovish ECB sinks euro - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "JPY",
-        "EUR",
-        "CAD",
-        "GBP",
-        "CHF"
-      ]
-    },
-    {
-      "title": "US Dollar Mocks Bearish Seasonality, Though Resistance Looms - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Analysis-Iran\u2019s economy is under siege, but resisting collapse",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "CATL sues U.S. over Pentagon military designation, citing lost business",
+      "title": "CSG NV shares fall after cutting guidance on Turkey supply disruption",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9443,
+      "score": -0.9632,
       "currencies": []
     },
     {
-      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.12%",
+      "title": "Viavi Solutions CFO sells $4.1M in company stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9431,
+      "score": 0.8394,
       "currencies": []
     },
     {
-      "title": "Malaysia CPI inflation holds at 1.9% in November",
+      "title": "India rate panel favoured forceful hike to anchor inflation expectations, minutes show",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
+      "title": "Raymond James lifts American Airlines, downgrades Alaska Air after FAA ground stop",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7547,
+      "label": "bearish",
+      "score": -0.7676,
       "currencies": []
     },
     {
-      "title": "Ambiq Micro CTO Scott McLean Hanson sells $284,628 in stock",
+      "title": "Ocugen at Barclays ophthalmology day: platform bet targets big eye diseases",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Ambiq Micro CEO sells $203,298 in company stock",
+      "title": "Claros Mortgage Trust completes foreclosure on Arizona multifamily property",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9401,
+      "currencies": []
+    },
+    {
+      "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9619,
       "currencies": []
     }
   ],
