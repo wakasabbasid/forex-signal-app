@@ -8,13 +8,6 @@
       "currencies": []
     },
     {
-      "title": "Oil-Supported Canadian Dollar and BoJ Rate Hike Reshape Currency Markets - Forex Factory",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.4861,
-      "currencies": []
-    },
-    {
       "title": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 - CNBC",
       "source": "Google News",
       "label": "bullish",
@@ -22,17 +15,17 @@
       "currencies": []
     },
     {
+      "title": "Oil-Supported Canadian Dollar and BoJ Rate Hike Reshape Currency Markets - Forex Factory",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.4861,
+      "currencies": []
+    },
+    {
       "title": "Forex Market Live Trading Charts - CoinCodex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "India's forex reserves rise by $3.45 billion to $702.04 billion - The Economic Times",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.9264,
       "currencies": []
     },
     {
@@ -52,17 +45,53 @@
       ]
     },
     {
+      "title": "India's forex reserves rise by $3.45 billion to $702.04 billion - The Economic Times",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.9264,
+      "currencies": []
+    },
+    {
+      "title": "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD"
+      ]
+    },
+    {
+      "title": "Japanese Yen Weakness is More than a Short-Term Currency Theme - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8933,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8747,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
+    },
+    {
       "title": "The BOJ Hikes, but Traders Are Giving Up on the Yen - Forex.com",
       "source": "Google News",
       "label": "bearish",
       "score": -0.9131,
-      "currencies": []
-    },
-    {
-      "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty - The Economic Times",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.6017,
       "currencies": []
     },
     {
@@ -76,79 +105,56 @@
       ]
     },
     {
-      "title": "USD/MXN Analysis: Banxico's Outlook Keeps Peso Under Pressure - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
-      "title": "Dollar Drive Highlights Fear Ahead as Fed Picks Bonds Over Stocks - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Dollar weakness enough is enough - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "US Senate passes farm bill, sending bipartisan legislation to Trump\u2019s desk",
+      "title": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.8404,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Exclusive-Brazil\u2019s J&F, owner of meatpacker JBS, aims for investment grade rating from 2028",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7557,
-      "currencies": []
-    },
-    {
-      "title": "Facebook-owner Meta\u2019s legal challenge against UK media regulator fails",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8114,
+      "score": -0.686,
       "currencies": []
     },
     {
-      "title": "Goldman Sachs flags top U.S. chemicals stocks to watch in 2027",
+      "title": "Elutia director Kevin Rakin buys $321,000 in common stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
+      "title": "Trump says he wants Fed\u2019s Cook out, as Hassett prepares report",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9468,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "US labor board overturns ban on mandatory anti-union meetings in UPS case",
+      "title": "Valion Bio amends stock purchase agreement with Tumim Stone Capital",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9122,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Nike to freeze hiring, cut back on travel, Bloomberg News reports",
+      "title": "Empire Petroleum director Phil Mulacek buys $73,806 in stock",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8979,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Praxis Precision Medicine stock rating reiterated by Raymond James amid CRL",
+      "title": "GM agrees to buy Brazil factory, invest 1.4 billion reais",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Destination XL Group shareholders approve reverse stock split and incentive plan",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,

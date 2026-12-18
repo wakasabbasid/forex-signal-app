@@ -7,6 +7,12 @@
         "source": "Google News",
         "label": "bullish",
         "score": 0.7253
+      },
+      {
+        "title": "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - Forex.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.8933
       }
     ],
     "GBP/USD": [
@@ -25,16 +31,16 @@
         "score": 0.7253
       },
       {
-        "title": "USD/MXN Analysis: Banxico's Outlook Keeps Peso Under Pressure - Forex.com",
+        "title": "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       },
       {
-        "title": "Morning Kickstart: BOJ hikes rates, the USD is mixed and stocks mixed too",
-        "source": "ForexLive",
+        "title": "USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike - Forex.com",
+        "source": "Google News",
         "label": "bearish",
-        "score": -0.8237
+        "score": -0.8747
       }
     ],
     "USD/CAD": [
