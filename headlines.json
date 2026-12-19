@@ -22,17 +22,10 @@
       "currencies": []
     },
     {
-      "title": "Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High? - FXEmpire",
+      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.8181,
-      "currencies": []
-    },
-    {
-      "title": "India's forex reserves rise $3.45 billion to $702 billion - cfo.economictimes.indiatimes.com",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.7066,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -47,30 +40,6 @@
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "JPY",
-        "EUR",
-        "CAD",
-        "GBP",
-        "CHF"
-      ]
-    },
-    {
-      "title": "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8933,
       "currencies": [
         "EUR",
         "USD"
@@ -94,38 +63,45 @@
       "currencies": []
     },
     {
-      "title": "USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike - Forex.com",
+      "title": "Dollar weakness enough is enough - FOREX.com",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.8747,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Dollar Index defends 100 as focus turns to US GDP - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": [
-        "USD",
-        "JPY"
+        "AUD",
+        "USD"
       ]
     },
     {
-      "title": "L.B. Foster CEO John F. Kasel sells $187,828 in company stock",
+      "title": "USDJPY Short covering boost for dollar - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Why BCA says we are seeing the end of the real asset bull market",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "2027 outlook: Why economic resilience could once again surprise investors",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.4678,
-      "currencies": []
-    },
-    {
-      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.686,
-      "currencies": []
-    },
-    {
-      "title": "Clean Harbors co-CEO sells $245,748 in company stock",
+      "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
@@ -139,21 +115,35 @@
       "currencies": []
     },
     {
-      "title": "Bouygues, Iliad\u2019s Free, Orange sign deal to buy SFR for \u20ac20.35 bln",
+      "title": "Westinghouse Air Brake executive sells $1.67 million in stock",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7197,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Hansa Biopharma wins EMA validation for Full EU approval of Idefirix",
+      "title": "Viavi Solutions EVP sells $104,061 in company stock",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.934,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Orange County Bancorp executive sells $81,600 in company stock",
+      "title": "Andy Burnham pushes to replace House of Lords with senate",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Colombia\u2019s Congress passes watered-down tax reform bill",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
