@@ -22,20 +22,6 @@
       "currencies": []
     },
     {
-      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Nasdaq 100 Forecast: NDX rises for a third straight session - Forex.com",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8433,
-      "currencies": []
-    },
-    {
       "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
       "source": "Google News",
       "label": "neutral",
@@ -44,6 +30,13 @@
         "EUR",
         "USD"
       ]
+    },
+    {
+      "title": "Nasdaq 100 Forecast: NDX rises for a third straight session - Forex.com",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8433,
+      "currencies": []
     },
     {
       "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - Forex.com",
@@ -94,56 +87,63 @@
       "currencies": []
     },
     {
-      "title": "Why BCA says we are seeing the end of the real asset bull market",
+      "title": "Dow Jones Forecast: DJIA rallies as AI optimism returns - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Trump says documents to be released in weeks, extends task force to Jan. 28",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "French cities ramp up\u00a0defences on concern new unrest could disrupt Christmas shopping",
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.854,
+      "score": -0.9603,
       "currencies": []
     },
     {
-      "title": "Westinghouse Air Brake executive sells $1.67 million in stock",
+      "title": "Grace Meng reports Alphabet purchases in custody accounts",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.5745,
+      "currencies": []
+    },
+    {
+      "title": "Clean Energy Fuels CEO buys $57,000 in common stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Viavi Solutions EVP sells $104,061 in company stock",
+      "title": "Melania Trump hits back at Massie over Epstein files claims, demands proof",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8402,
+      "currencies": []
+    },
+    {
+      "title": "Vietjet to take 14 new planes including first A330neo jets",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Andy Burnham pushes to replace House of Lords with senate",
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9022,
       "currencies": []
     },
     {
-      "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Colombia\u2019s Congress passes watered-down tax reform bill",
+      "title": "Bitcoin hovers near $47,000 as dormant wallets stir, exchange curbs tighten",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
