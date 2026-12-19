@@ -22,6 +22,13 @@
       "currencies": []
     },
     {
+      "title": "Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High? - FXEmpire",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8181,
+      "currencies": []
+    },
+    {
       "title": "India's forex reserves rise $3.45 billion to $702 billion - cfo.economictimes.indiatimes.com",
       "source": "Google News",
       "label": "bullish",
@@ -29,55 +36,21 @@
       "currencies": []
     },
     {
-      "title": "Oil-Supported Canadian Dollar and BoJ Rate Hike Reshape Currency Markets - Forex Factory",
+      "title": "Nasdaq 100 Forecast: NDX rises for a third straight session - Forex.com",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.4861,
+      "label": "bullish",
+      "score": 0.8433,
       "currencies": []
     },
     {
-      "title": "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - Forex.com",
+      "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.8933,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": [
         "EUR",
         "USD"
       ]
-    },
-    {
-      "title": "USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8747,
-      "currencies": [
-        "USD",
-        "JPY"
-      ]
-    },
-    {
-      "title": "U.S. Dollar Gets No Lift from a Bank of England Surprise - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD",
-        "JPY"
-      ]
-    },
-    {
-      "title": "Dollar Drive Highlights Fear Ahead as Fed Picks Bonds Over Stocks - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
     },
     {
       "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
@@ -94,66 +67,93 @@
       ]
     },
     {
-      "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
+      "title": "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - Forex.com",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.8933,
       "currencies": [
         "EUR",
         "USD"
       ]
     },
     {
-      "title": "Topline Capital buys $1.16 million in Zevia PBC stock",
+      "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "The BOJ Hikes, but Traders Are Giving Up on the Yen - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9131,
+      "currencies": []
+    },
+    {
+      "title": "USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8747,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "L.B. Foster CEO John F. Kasel sells $187,828 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "eBay officer Cornelius Boone sells $553,583 in company stock",
+      "title": "2027 outlook: Why economic resilience could once again surprise investors",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.4678,
       "currencies": []
     },
     {
-      "title": "Trump presses South Korea on trade gap, troop costs at summit",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.7019,
+      "score": -0.686,
       "currencies": []
     },
     {
-      "title": "Anthropic expands Claude safeguards on AI research",
+      "title": "Clean Harbors co-CEO sells $245,748 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Grace Meng reports Alphabet buys and L3Harris stock sale",
+      "title": "French cities ramp up\u00a0defences on concern new unrest could disrupt Christmas shopping",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.854,
       "currencies": []
     },
     {
-      "title": "Guidewire Software officer sells over $276,000 in stock",
+      "title": "Bouygues, Iliad\u2019s Free, Orange sign deal to buy SFR for \u20ac20.35 bln",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.7197,
       "currencies": []
     },
     {
-      "title": "Farmers & Merchants Bancorp director buys $30,830 in stock",
+      "title": "Hansa Biopharma wins EMA validation for Full EU approval of Idefirix",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.934,
       "currencies": []
     },
     {
-      "title": "Kroger to hire former Walmart executive as chief merchant officer - WSJ",
+      "title": "Orange County Bancorp executive sells $81,600 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,

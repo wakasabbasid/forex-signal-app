@@ -3,10 +3,10 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - Forex.com",
+        "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
         "source": "Google News",
-        "label": "bearish",
-        "score": -0.8933
+        "label": "neutral",
+        "score": 0.0
       },
       {
         "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
@@ -15,18 +15,18 @@
         "score": 0.0
       },
       {
-        "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
+        "title": "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - Forex.com",
         "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
+        "label": "bearish",
+        "score": -0.8933
       }
     ],
     "USD/JPY": [
       {
-        "title": "USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike - Forex.com",
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
         "source": "Google News",
-        "label": "bearish",
-        "score": -0.8747
+        "label": "neutral",
+        "score": 0.0
       },
       {
         "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - Forex.com",
@@ -35,10 +35,10 @@
         "score": 0.0
       },
       {
-        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
+        "title": "USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike - Forex.com",
         "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
+        "label": "bearish",
+        "score": -0.8747
       },
       {
         "title": "investingLive Americas market news wrap: Stocks continue the comeback, USD climbs",
