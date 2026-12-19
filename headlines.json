@@ -22,40 +22,17 @@
       "currencies": []
     },
     {
+      "title": "India's forex reserves rise $3.45 billion to $702 billion - cfo.economictimes.indiatimes.com",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7066,
+      "currencies": []
+    },
+    {
       "title": "Oil-Supported Canadian Dollar and BoJ Rate Hike Reshape Currency Markets - Forex Factory",
       "source": "Google News",
       "label": "bearish",
       "score": -0.4861,
-      "currencies": []
-    },
-    {
-      "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.7253,
-      "currencies": [
-        "EUR",
-        "USD",
-        "GBP",
-        "USD",
-        "USD",
-        "CAD",
-        "USD",
-        "JPY"
-      ]
-    },
-    {
-      "title": "Japanese Yen Weakness is More than a Short-Term Currency Theme - FOREX.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Retreats As Dollar Rebounds - FXEmpire",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9067,
       "currencies": []
     },
     {
@@ -79,23 +56,6 @@
       ]
     },
     {
-      "title": "The BOJ Hikes, but Traders Are Giving Up on the Yen - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9131,
-      "currencies": []
-    },
-    {
-      "title": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "AUD",
-        "USD"
-      ]
-    },
-    {
       "title": "U.S. Dollar Gets No Lift from a Bank of England Surprise - Forex.com",
       "source": "Google News",
       "label": "neutral",
@@ -103,56 +63,97 @@
       "currencies": []
     },
     {
-      "title": "Arcus Biosciences CMO reports stock sales worth $203,210",
+      "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "Dollar Drive Highlights Fear Ahead as Fed Picks Bonds Over Stocks - FOREX.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "JPY",
+        "EUR",
+        "CAD",
+        "GBP",
+        "CHF"
+      ]
+    },
+    {
+      "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "Topline Capital buys $1.16 million in Zevia PBC stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Once shunned, Chinese brands become prized tenants at Shanghai\u2019s luxury malls",
+      "title": "eBay officer Cornelius Boone sells $553,583 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Vietnam\u2019s Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
+      "title": "Trump presses South Korea on trade gap, troop costs at summit",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.561,
+      "label": "bearish",
+      "score": -0.7019,
       "currencies": []
     },
     {
-      "title": "Lightspeed funds sell $11.8 million in Navan shares",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Lightspeed sells $11.8 million in Navan shares",
+      "title": "Anthropic expands Claude safeguards on AI research",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "TotalEnergies and NextDecade agree to expand Rio Grande LNG capacity",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9181,
-      "currencies": []
-    },
-    {
-      "title": "Alphabet purchases by Grace Meng; L3Harris sale reported",
+      "title": "Grace Meng reports Alphabet buys and L3Harris stock sale",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Akamai purchase disclosed by Thomas H. Kean Jr",
+      "title": "Guidewire Software officer sells over $276,000 in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Farmers & Merchants Bancorp director buys $30,830 in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Kroger to hire former Walmart executive as chief merchant officer - WSJ",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,

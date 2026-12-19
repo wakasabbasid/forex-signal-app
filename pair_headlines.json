@@ -3,38 +3,42 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.7253
-      },
-      {
         "title": "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - Forex.com",
         "source": "Google News",
         "label": "bearish",
         "score": -0.8933
-      }
-    ],
-    "GBP/USD": [
+      },
       {
-        "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
         "source": "Google News",
-        "label": "bullish",
-        "score": 0.7253
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
       }
     ],
     "USD/JPY": [
-      {
-        "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-        "source": "Google News",
-        "label": "bullish",
-        "score": 0.7253
-      },
       {
         "title": "USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike - Forex.com",
         "source": "Google News",
         "label": "bearish",
         "score": -0.8747
+      },
+      {
+        "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - Forex.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
       },
       {
         "title": "investingLive Americas market news wrap: Stocks continue the comeback, USD climbs",
@@ -45,15 +49,23 @@
     ],
     "USD/CAD": [
       {
-        "title": "U.S. Dollar Gains Ground Ahead Of The Weekend: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
         "source": "Google News",
-        "label": "bullish",
-        "score": 0.7253
+        "label": "neutral",
+        "score": 0.0
       }
     ],
-    "AUD/USD": [
+    "GBP/USD": [
       {
-        "title": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - Forex.com",
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/CHF": [
+      {
+        "title": "Forex Market Outlook: EUR/JPY, EUR/CAD, GBP/CHF \u2013 Making Sense of the Chop - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
