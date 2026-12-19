@@ -8,6 +8,13 @@
       "currencies": []
     },
     {
+      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 - CNBC",
       "source": "Google News",
       "label": "bullish",
@@ -19,13 +26,6 @@
       "source": "Google News",
       "label": "bearish",
       "score": -0.4861,
-      "currencies": []
-    },
-    {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
       "currencies": []
     },
     {
@@ -45,26 +45,17 @@
       ]
     },
     {
-      "title": "India's forex reserves rise by $3.45 billion to $702.04 billion - The Economic Times",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.9264,
-      "currencies": []
-    },
-    {
-      "title": "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
       "title": "Japanese Yen Weakness is More than a Short-Term Currency Theme - FOREX.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Retreats As Dollar Rebounds - FXEmpire",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9067,
       "currencies": []
     },
     {
@@ -105,56 +96,63 @@
       ]
     },
     {
-      "title": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
+      "title": "U.S. Dollar Gets No Lift from a Bank of England Surprise - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Arcus Biosciences CMO reports stock sales worth $203,210",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.686,
-      "currencies": []
-    },
-    {
-      "title": "Elutia director Kevin Rakin buys $321,000 in common stock",
+      "title": "Once shunned, Chinese brands become prized tenants at Shanghai\u2019s luxury malls",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Trump says he wants Fed\u2019s Cook out, as Hassett prepares report",
+      "title": "Vietnam\u2019s Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.561,
+      "currencies": []
+    },
+    {
+      "title": "Lightspeed funds sell $11.8 million in Navan shares",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Valion Bio amends stock purchase agreement with Tumim Stone Capital",
+      "title": "Lightspeed sells $11.8 million in Navan shares",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Empire Petroleum director Phil Mulacek buys $73,806 in stock",
+      "title": "TotalEnergies and NextDecade agree to expand Rio Grande LNG capacity",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9181,
+      "currencies": []
+    },
+    {
+      "title": "Alphabet purchases by Grace Meng; L3Harris sale reported",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "GM agrees to buy Brazil factory, invest 1.4 billion reais",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Destination XL Group shareholders approve reverse stock split and incentive plan",
+      "title": "Akamai purchase disclosed by Thomas H. Kean Jr",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
