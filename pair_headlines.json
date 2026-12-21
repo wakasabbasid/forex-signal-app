@@ -3,40 +3,16 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "EUR/USD forecast: Oversold bounce but Fed tightening bets keep dollar underpinned - Forex.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
         "title": "EUR/JPY Tries Recovery Below 173.20 Key Resistance - TradingPedia",
         "source": "Google News",
         "label": "bearish",
         "score": -0.516
       },
       {
-        "title": "BofA warns EUR/USD bears not to get too greedy heading into 2027 - investingLive",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "Dollar's AI-Driven Strength Keeps EUR/USD Under Pressure Despite France's Budget Approval - PrimeXBT",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.6729
-      },
-      {
         "title": "EUR/GBP Steadies Near 0.837 on BoE-ECB Policy Split - TradingPedia",
         "source": "Google News",
         "label": "bearish",
         "score": -0.6437
-      },
-      {
-        "title": "BofA warns EUR/USD bears not to get too greedy heading into 2027",
-        "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
       }
     ],
     "USD/JPY": [
@@ -45,18 +21,14 @@
         "source": "Google News",
         "label": "bearish",
         "score": -0.516
-      },
+      }
+    ],
+    "USD/CAD": [
       {
-        "title": "Trupanion stock hits 52-week high at 40.04 USD",
-        "source": "Investing.com",
-        "label": "bullish",
-        "score": 0.7401
-      },
-      {
-        "title": "NA Morning Kickstart: Stocks move higher and the USD slips as Christmas week gets",
-        "source": "ForexLive",
+        "title": "USD/CAD Analysis: Is the Bullish Trend Losing Steam? - Forex.com",
+        "source": "Google News",
         "label": "bearish",
-        "score": -0.9449
+        "score": -0.8521
       }
     ],
     "GBP/USD": [

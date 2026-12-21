@@ -1,14 +1,18 @@
 {
   "headlines": [
     {
-      "title": "EUR/USD forecast: Oversold bounce but Fed tightening bets keep dollar underpinned - Forex.com",
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
+      "currencies": []
+    },
+    {
+      "title": "Forex Trading: Currency Pairs With Guaranteed Stop-Losses - ThinkMarkets",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
     },
     {
       "title": "Forex Today: US Dollar retreats from 21-month high, markets eye on US PCE data - FXStreet",
@@ -18,28 +22,21 @@
       "currencies": []
     },
     {
-      "title": "News by CNBC TV18 on TradingView, 2026-12-21 \u2014 cnbctv:cac1a28d5094b:0 - TradingView",
+      "title": "The Dollar\u2019s Breakout Was Invalidated. Miners Noticed First - FXEmpire",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "AI Rally Lifts the Dollar, While Bitcoin Forms a Bearish Triangle at $45K - FXEmpire",
+      "title": "Dollar Pauses Rally as Fed Rate Hike Odds for January Stand Near 83% - PrimeXBT",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.6435,
+      "score": 0.8187,
       "currencies": []
     },
     {
-      "title": "Dollar dips as stocks rally, euro bounces from 21-month low - PrimeXBT",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7569,
-      "currencies": []
-    },
-    {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "title": "Banks allowed to centralise foreign currency transactions through CPCs - The Business Standard",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -63,24 +60,28 @@
       ]
     },
     {
-      "title": "BofA warns EUR/USD bears not to get too greedy heading into 2027 - investingLive",
+      "title": "USD/CAD Analysis: Is the Bullish Trend Losing Steam? - Forex.com",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.8521,
       "currencies": [
-        "EUR",
-        "USD"
+        "USD",
+        "CAD"
       ]
     },
     {
-      "title": "Dollar's AI-Driven Strength Keeps EUR/USD Under Pressure Despite France's Budget Approval - PrimeXBT",
+      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.6729,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
+      "score": -0.8767,
+      "currencies": []
+    },
+    {
+      "title": "AI Rally Lifts the Dollar, While Bitcoin Forms a Bearish Triangle at $45K - FXEmpire",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.6435,
+      "currencies": []
     },
     {
       "title": "EUR/GBP Steadies Near 0.837 on BoE-ECB Policy Split - TradingPedia",
@@ -93,68 +94,59 @@
       ]
     },
     {
-      "title": "Yen Crosses Look to Wall Street for a Festive Boost - Forex.com",
-      "source": "Google News",
+      "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.609,
+      "currencies": []
+    },
+    {
+      "title": "Chiron Real Estate director Jeffrey Busch steps down from board",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.6824,
+      "currencies": []
+    },
+    {
+      "title": "Laris Growth Acquisition Corp. closes $150M IPO on Nasdaq",
+      "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "22nd Century Group announces 1-for-10 reverse stock split to maintain Nasdaq listing",
+      "title": "NeOnc Technologies reviews FDA minutes in investor webcast",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "AI poses harder-to-predict risks for insurers in 2027",
+      "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.4691,
+      "score": -0.8625,
       "currencies": []
     },
     {
-      "title": "Microsoft\u2019s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+      "title": "JPMorgan Chase buys $60 million in Aberdeen Municipal Income shares",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.4871,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Poland stocks higher at close of trade; WIG30 up 0.92%",
+      "title": "UWM Holdings amends preferred stock terms and investor rights agreement",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Delek, PBF refineries get $26 million in US Defense Production Act funds to expand fuel output",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9338,
-      "currencies": []
-    },
-    {
-      "title": "Nvidia\u2019s troubles spur shareholder push for boardroom changes",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7624,
-      "currencies": []
-    },
-    {
-      "title": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.8464,
-      "currencies": []
-    },
-    {
-      "title": "Trupanion stock hits 52-week high at 40.04 USD",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7401,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
-      "title": "Denmark stocks lower at close of trade; OMX Copenhagen 20 down 0.25%",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9665,
+      "score": 0.9385,
       "currencies": []
     }
   ],
