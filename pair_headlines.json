@@ -14,6 +14,22 @@
         "label": "neutral",
         "score": 0.0
       }
+    ],
+    "AUD/USD": [
+      {
+        "title": "Australian Dollar to U.S. Dollar - AUD/USD Exchange Rate Chart - Forex.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/JPY": [
+      {
+        "title": "PBOC sets USD/ CNY reference rate for today at 6.7083 (vs. estimate at 6.7104)",
+        "source": "ForexLive",
+        "label": "neutral",
+        "score": 0.0
+      }
     ]
   }
 }

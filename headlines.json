@@ -8,17 +8,17 @@
       "currencies": []
     },
     {
-      "title": "US Dollar Holds Near 21-Month Highs Ahead of Holiday Break - Global Banking & Finance Review",
+      "title": "US Dollar Steadies as Traders Eye Inflation Data This Week - Global Banking & Finance Review",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "title": "Asian currencies mixed as dollar retreats; Korean won remains under pressure - Investing.com",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9004,
       "currencies": []
     },
     {
@@ -39,27 +39,6 @@
       "currencies": []
     },
     {
-      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "RBA Interest Rate Forecast: Inflation Could Delay Cuts as Growth Slows - FXEmpire",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.736,
-      "currencies": []
-    },
-    {
-      "title": "Oil-Supported Canadian Dollar and BoJ Rate Hike Reshape Currency Markets - Forex Factory",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.4861,
-      "currencies": []
-    },
-    {
       "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
       "source": "Google News",
       "label": "bullish",
@@ -67,11 +46,21 @@
       "currencies": []
     },
     {
-      "title": "Most Traded Currency Pairs: Best Forex Pairs to Trade - LiteFinance",
+      "title": "Yen Crosses Look to Wall Street for a Festive Boost - Forex.com",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.6506,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
+    },
+    {
+      "title": "Australian Dollar to U.S. Dollar - AUD/USD Exchange Rate Chart - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "AUD",
+        "USD"
+      ]
     },
     {
       "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - Forex.com",
@@ -91,59 +80,73 @@
       ]
     },
     {
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "title": "Nasdaq 100 Forecast: NDX rises for a third straight session - Forex.com",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8433,
       "currencies": []
     },
     {
-      "title": "LiveWire Group officer Erica Case sells $5,544 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "title": "The BOJ Hikes, but Traders Are Giving Up on the Yen - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9131,
       "currencies": []
     },
     {
-      "title": "CrossAmerica Partners director buys $95,250 in common units",
+      "title": "Microsoft\u2019s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.4871,
       "currencies": []
     },
     {
-      "title": "Bracket Wins Best Cash & FX Treasury Platform for Mid-Market Companies 2026 at TrustFinance Performance Awards",
+      "title": "Oil holds gains as Iran tanker attacks fuel supply disruption concerns",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9204,
+      "score": 0.4672,
       "currencies": []
     },
     {
-      "title": "Wall St futures steady as investors weigh AI concerns, Fed outlook",
+      "title": "CubeSmart stock rating upgraded by Mizuho on self-storage outlook, price target raised to $47",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9488,
+      "currencies": []
+    },
+    {
+      "title": "Why is Sterling and Wilson Renewable Energy stock rallying today?",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "amd executive sells $3.17M in company stock",
+      "title": "European luxury stocks shed $375 billion in bruising 2026",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9648,
+      "currencies": []
+    },
+    {
+      "title": "JPMorgan picks top 7 European financial stocks for 2027",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Aristeia Capital sells $1.42 million in TON strategy shares",
+      "title": "WeRide shares jump as it begins mass production of right-hand-drive robotaxis",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.91,
       "currencies": []
     },
     {
-      "title": "Faeth Therapeutics director buys $13,740 in stock",
+      "title": "Singapore\u2019s labour market grew in Q3 as retrenchments edged up",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.9496,
       "currencies": []
     }
   ],
