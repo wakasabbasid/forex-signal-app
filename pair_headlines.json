@@ -3,32 +3,68 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "EUR/USD Analysis: What\u2019s Next for the Euro After the ECB Decision? - Forex.com",
+        "title": "EUR/USD forecast: Oversold bounce but Fed tightening bets keep dollar underpinned - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       },
       {
-        "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
+        "title": "EUR/JPY Tries Recovery Below 173.20 Key Resistance - TradingPedia",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.516
+      },
+      {
+        "title": "BofA warns EUR/USD bears not to get too greedy heading into 2027 - investingLive",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      }
-    ],
-    "AUD/USD": [
+      },
       {
-        "title": "Australian Dollar to U.S. Dollar - AUD/USD Exchange Rate Chart - Forex.com",
+        "title": "Dollar's AI-Driven Strength Keeps EUR/USD Under Pressure Despite France's Budget Approval - PrimeXBT",
         "source": "Google News",
+        "label": "bearish",
+        "score": -0.6729
+      },
+      {
+        "title": "EUR/GBP Steadies Near 0.837 on BoE-ECB Policy Split - TradingPedia",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.6437
+      },
+      {
+        "title": "BofA warns EUR/USD bears not to get too greedy heading into 2027",
+        "source": "ForexLive",
         "label": "neutral",
         "score": 0.0
       }
     ],
     "USD/JPY": [
       {
-        "title": "PBOC sets USD/ CNY reference rate for today at 6.7083 (vs. estimate at 6.7104)",
+        "title": "EUR/JPY Tries Recovery Below 173.20 Key Resistance - TradingPedia",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.516
+      },
+      {
+        "title": "Trupanion stock hits 52-week high at 40.04 USD",
+        "source": "Investing.com",
+        "label": "bullish",
+        "score": 0.7401
+      },
+      {
+        "title": "NA Morning Kickstart: Stocks move higher and the USD slips as Christmas week gets",
         "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
+        "label": "bearish",
+        "score": -0.9449
+      }
+    ],
+    "GBP/USD": [
+      {
+        "title": "EUR/GBP Steadies Near 0.837 on BoE-ECB Policy Split - TradingPedia",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.6437
       }
     ]
   }
