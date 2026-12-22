@@ -1,10 +1,31 @@
 {
   "headlines": [
     {
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Bharat Connect expands forex services to six currencies, adds euro, pound, dirham - The Economic Times",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Bharat Connect Expands Forex Services to Six Currencies - Elets BFSI",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7591,
+      "currencies": []
+    },
+    {
+      "title": "XRP (XRP) Weekly Forecast: Downtrend Resumes After Liquidity Sweep at 80 Cents - FXEmpire",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9253,
       "currencies": []
     },
     {
@@ -18,57 +39,6 @@
       ]
     },
     {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD",
-        "USD",
-        "JPY",
-        "AUD",
-        "USD",
-        "USD",
-        "CHF"
-      ]
-    },
-    {
-      "title": "Bharat Connect Expands Forex Services to Six Currencies - Elets BFSI",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.7591,
-      "currencies": []
-    },
-    {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Asia FX: Firm US Dollar limits regional currency gains - MUFG - FXStreet",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.5514,
-      "currencies": []
-    },
-    {
-      "title": "Asian FX steadies as dollar awaits U.S. inflation data, won pares rally - Investing.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
       "source": "Google News",
       "label": "bullish",
@@ -76,17 +46,26 @@
       "currencies": []
     },
     {
-      "title": "XRP (XRP) Weekly Forecast: Downtrend Resumes After Liquidity Sweep at 80 Cents - FXEmpire",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9253,
-      "currencies": []
-    },
-    {
       "title": "Forex Today: US Dollar retreats from 21-month high, markets eye on US PCE data - FXStreet",
       "source": "Google News",
       "label": "bearish",
       "score": -0.9489,
+      "currencies": []
+    },
+    {
+      "title": "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7881,
+      "currencies": [
+        "USD"
+      ]
+    },
+    {
+      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8767,
       "currencies": []
     },
     {
@@ -99,59 +78,80 @@
       ]
     },
     {
-      "title": "U.S. consumer confidence slips in December, Conference Board survey shows",
-      "source": "Investing.com",
+      "title": "Gold Bears May Be Running Out of Road Ahead of US PCE - Forex.com",
+      "source": "Google News",
       "label": "bearish",
-      "score": -0.971,
+      "score": -0.6202,
       "currencies": []
     },
     {
-      "title": "Dollar slips ahead of inflation data",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8936,
-      "currencies": []
+      "title": "DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD",
+        "GBP",
+        "USD",
+        "USD",
+        "CAD"
+      ]
     },
     {
-      "title": "FCC appeals ruling blocking early review of Disney-owned ABC stations",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7704,
-      "currencies": []
-    },
-    {
-      "title": "US consumer confidence falls in December amid stock market selloff",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9696,
-      "currencies": []
-    },
-    {
-      "title": "Wall Street slips, oil surges amid US chip limits and Mideast tensions",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8963,
-      "currencies": []
-    },
-    {
-      "title": "Analysis-Altria\u2019s Imperial Brands gamble offers global reach, but not without risks",
+      "title": "Space-Eyes signs deal to acquire KMS Solutions for Navy defense work",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.7941,
+      "score": 0.6887,
       "currencies": []
     },
     {
-      "title": "Gilead Sciences stock rating reiterated by Baird on Zendmya label concerns",
+      "title": "Marcus Corp expands credit facility to $300M, cuts borrowing costs",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7102,
+      "currencies": []
+    },
+    {
+      "title": "AMTD IDEA sets cash dividend at $0.536 per ADS, payable Jan. 26",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Riskified stock hits 52-week high at $11.17",
+      "title": "Celanese raises prices on acetyl products across key markets",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.6527,
+      "score": 0.9388,
+      "currencies": []
+    },
+    {
+      "title": "U.S. intelligence deepens ties with AI labs in race with China - Bloomberg",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7274,
+      "currencies": []
+    },
+    {
+      "title": "Consumers Bancorp CEO buys $2,373 in common stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "American Financial Group stock hits 52-week low at $18.37",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9557,
+      "currencies": []
+    },
+    {
+      "title": "Analysis-Megadeals to drive global M&A surge into 2027, bankers say",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.8137,
       "currencies": []
     }
   ],

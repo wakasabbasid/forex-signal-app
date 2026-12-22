@@ -9,7 +9,7 @@
         "score": 0.0
       },
       {
-        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
+        "title": "DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
@@ -17,29 +17,35 @@
     ],
     "USD/JPY": [
       {
-        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
+        "title": "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
         "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
+        "label": "bearish",
+        "score": -0.7881
       },
       {
         "title": "Silver forecast: Is XAG/USD about to take out the $40 support? - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
+      },
+      {
+        "title": "Black Stone Minerals stock hits 52-week low at 12.67 USD",
+        "source": "Investing.com",
+        "label": "bearish",
+        "score": -0.9491
       }
     ],
-    "AUD/USD": [
+    "GBP/USD": [
       {
-        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
+        "title": "DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       }
     ],
-    "USD/CHF": [
+    "USD/CAD": [
       {
-        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
+        "title": "DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
