@@ -3,24 +3,18 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "EUR/JPY Tries Recovery Below 173.20 Key Resistance - TradingPedia",
+        "title": "US Dollar Price Forecast: DXY Holds 106.11, EUR/USD Guards 1.0663, GBP/USD Tests 1.2748 - FXEmpire",
         "source": "Google News",
-        "label": "bearish",
-        "score": -0.516
-      },
-      {
-        "title": "EUR/GBP Steadies Near 0.837 on BoE-ECB Policy Split - TradingPedia",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.6437
+        "label": "neutral",
+        "score": 0.0
       }
     ],
-    "USD/JPY": [
+    "GBP/USD": [
       {
-        "title": "EUR/JPY Tries Recovery Below 173.20 Key Resistance - TradingPedia",
+        "title": "US Dollar Price Forecast: DXY Holds 106.11, EUR/USD Guards 1.0663, GBP/USD Tests 1.2748 - FXEmpire",
         "source": "Google News",
-        "label": "bearish",
-        "score": -0.516
+        "label": "neutral",
+        "score": 0.0
       }
     ],
     "USD/CAD": [
@@ -29,14 +23,6 @@
         "source": "Google News",
         "label": "bearish",
         "score": -0.8521
-      }
-    ],
-    "GBP/USD": [
-      {
-        "title": "EUR/GBP Steadies Near 0.837 on BoE-ECB Policy Split - TradingPedia",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.6437
       }
     ]
   }

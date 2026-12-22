@@ -1,13 +1,6 @@
 {
   "headlines": [
     {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "Forex Trading: Currency Pairs With Guaranteed Stop-Losses - ThinkMarkets",
       "source": "Google News",
       "label": "neutral",
@@ -15,24 +8,43 @@
       "currencies": []
     },
     {
-      "title": "Forex Today: US Dollar retreats from 21-month high, markets eye on US PCE data - FXStreet",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9489,
-      "currencies": []
-    },
-    {
-      "title": "The Dollar\u2019s Breakout Was Invalidated. Miners Noticed First - FXEmpire",
+      "title": "Forex Market Live Trading Charts - CoinCodex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Dollar Pauses Rally as Fed Rate Hike Odds for January Stand Near 83% - PrimeXBT",
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data - FXStreet",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.8187,
+      "score": 0.4967,
+      "currencies": []
+    },
+    {
+      "title": "US Dollar Price Forecast: DXY Holds 106.11, EUR/USD Guards 1.0663, GBP/USD Tests 1.2748 - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD",
+        "GBP",
+        "USD"
+      ]
+    },
+    {
+      "title": "Asian currencies mixed as dollar holds near 21-month high; won reverses gains - Investing.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.6236,
       "currencies": []
     },
     {
@@ -43,21 +55,32 @@
       "currencies": []
     },
     {
-      "title": "Dollar Falls as Traders Await Inflation Data and Bank Minutes - Global Banking & Finance Review",
+      "title": "Forex Trading: 0.4 Pip Spreads and Up to 5,000:1 Leverage - ThinkMarkets",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.5652,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "EUR/JPY Tries Recovery Below 173.20 Key Resistance - TradingPedia",
+      "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade - The New Indian Express",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.516,
-      "currencies": [
-        "EUR",
-        "JPY"
-      ]
+      "score": -0.8719,
+      "currencies": []
+    },
+    {
+      "title": "Rupee edges lower to 92.43 against dollar: Factors weighing on the Indian currency - CNBC TV18 - LinkedIn",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9097,
+      "currencies": []
+    },
+    {
+      "title": "Dollar Pauses Rally as Fed Rate Hike Odds for January Stand Near 83% - PrimeXBT",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8187,
+      "currencies": []
     },
     {
       "title": "USD/CAD Analysis: Is the Bullish Trend Losing Steam? - Forex.com",
@@ -70,83 +93,59 @@
       ]
     },
     {
-      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8767,
-      "currencies": []
-    },
-    {
-      "title": "AI Rally Lifts the Dollar, While Bitcoin Forms a Bearish Triangle at $45K - FXEmpire",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.6435,
-      "currencies": []
-    },
-    {
-      "title": "EUR/GBP Steadies Near 0.837 on BoE-ECB Policy Split - TradingPedia",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6437,
-      "currencies": [
-        "EUR",
-        "GBP"
-      ]
-    },
-    {
-      "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+      "title": "Cars.com stock rating cut by BTIG after Capital One acquisition deal",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.609,
+      "score": -0.9379,
       "currencies": []
     },
     {
-      "title": "Chiron Real Estate director Jeffrey Busch steps down from board",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.6824,
-      "currencies": []
-    },
-    {
-      "title": "Laris Growth Acquisition Corp. closes $150M IPO on Nasdaq",
+      "title": "Piper Sandler upgrades Innovative Industrial Properties stock rating to Neutral on price decline",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "NeOnc Technologies reviews FDA minutes in investor webcast",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8625,
-      "currencies": []
-    },
-    {
-      "title": "JPMorgan Chase buys $60 million in Aberdeen Municipal Income shares",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "UWM Holdings amends preferred stock terms and investor rights agreement",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Delek, PBF refineries get $26 million in US Defense Production Act funds to expand fuel output",
+      "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9385,
+      "score": 0.6019,
+      "currencies": []
+    },
+    {
+      "title": "UK economic growth in Q3 revised down to 0.6%, official data shows",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9722,
+      "currencies": []
+    },
+    {
+      "title": "UK Q3 GDP growth revised down to 0.6%, misses forecast as living standards stall",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9659,
+      "currencies": []
+    },
+    {
+      "title": "Sweden retail sales flat in November, up 4.7% year-on-year",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.8546,
+      "currencies": []
+    },
+    {
+      "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.556,
+      "currencies": []
+    },
+    {
+      "title": "Casey\u2019s General Stores CEO sells $5.29M in company stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],
