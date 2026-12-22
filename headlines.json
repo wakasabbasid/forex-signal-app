@@ -1,17 +1,50 @@
 {
   "headlines": [
     {
-      "title": "Forex Trading: Currency Pairs With Guaranteed Stop-Losses - ThinkMarkets",
+      "title": "Bharat Connect expands forex services to six currencies, adds euro, pound, dirham - The Economic Times",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
+      "title": "EUR/USD Outlook: Is the Pair Setting Up for a Major Reversal in the New Year? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
       "title": "Forex Market Live Trading Charts - CoinCodex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD",
+        "USD",
+        "JPY",
+        "AUD",
+        "USD",
+        "USD",
+        "CHF"
+      ]
+    },
+    {
+      "title": "Bharat Connect Expands Forex Services to Six Currencies - Elets BFSI",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7591,
       "currencies": []
     },
     {
@@ -22,130 +55,103 @@
       "currencies": []
     },
     {
-      "title": "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data - FXStreet",
+      "title": "Asia FX: Firm US Dollar limits regional currency gains - MUFG - FXStreet",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.4967,
+      "score": 0.5514,
       "currencies": []
     },
     {
-      "title": "US Dollar Price Forecast: DXY Holds 106.11, EUR/USD Guards 1.0663, GBP/USD Tests 1.2748 - FXEmpire",
+      "title": "Asian FX steadies as dollar awaits U.S. inflation data, won pares rally - Investing.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8977,
+      "currencies": []
+    },
+    {
+      "title": "XRP (XRP) Weekly Forecast: Downtrend Resumes After Liquidity Sweep at 80 Cents - FXEmpire",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9253,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US Dollar retreats from 21-month high, markets eye on US PCE data - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9489,
+      "currencies": []
+    },
+    {
+      "title": "Silver forecast: Is XAG/USD about to take out the $40 support? - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "EUR",
-        "USD",
-        "GBP",
         "USD"
       ]
     },
     {
-      "title": "Asian currencies mixed as dollar holds near 21-month high; won reverses gains - Investing.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6236,
-      "currencies": []
-    },
-    {
-      "title": "Banks allowed to centralise foreign currency transactions through CPCs - The Business Standard",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Forex Trading: 0.4 Pip Spreads and Up to 5,000:1 Leverage - ThinkMarkets",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade - The New Indian Express",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8719,
-      "currencies": []
-    },
-    {
-      "title": "Rupee edges lower to 92.43 against dollar: Factors weighing on the Indian currency - CNBC TV18 - LinkedIn",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9097,
-      "currencies": []
-    },
-    {
-      "title": "Dollar Pauses Rally as Fed Rate Hike Odds for January Stand Near 83% - PrimeXBT",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8187,
-      "currencies": []
-    },
-    {
-      "title": "USD/CAD Analysis: Is the Bullish Trend Losing Steam? - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8521,
-      "currencies": [
-        "USD",
-        "CAD"
-      ]
-    },
-    {
-      "title": "Cars.com stock rating cut by BTIG after Capital One acquisition deal",
+      "title": "U.S. consumer confidence slips in December, Conference Board survey shows",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9379,
+      "score": -0.971,
       "currencies": []
     },
     {
-      "title": "Piper Sandler upgrades Innovative Industrial Properties stock rating to Neutral on price decline",
+      "title": "Dollar slips ahead of inflation data",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8936,
+      "currencies": []
+    },
+    {
+      "title": "FCC appeals ruling blocking early review of Disney-owned ABC stations",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.7704,
+      "currencies": []
+    },
+    {
+      "title": "US consumer confidence falls in December amid stock market selloff",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9696,
+      "currencies": []
+    },
+    {
+      "title": "Wall Street slips, oil surges amid US chip limits and Mideast tensions",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8963,
+      "currencies": []
+    },
+    {
+      "title": "Analysis-Altria\u2019s Imperial Brands gamble offers global reach, but not without risks",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7941,
+      "currencies": []
+    },
+    {
+      "title": "Gilead Sciences stock rating reiterated by Baird on Zendmya label concerns",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+      "title": "Riskified stock hits 52-week high at $11.17",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.6019,
-      "currencies": []
-    },
-    {
-      "title": "UK economic growth in Q3 revised down to 0.6%, official data shows",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9722,
-      "currencies": []
-    },
-    {
-      "title": "UK Q3 GDP growth revised down to 0.6%, misses forecast as living standards stall",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9659,
-      "currencies": []
-    },
-    {
-      "title": "Sweden retail sales flat in November, up 4.7% year-on-year",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.8546,
-      "currencies": []
-    },
-    {
-      "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.556,
-      "currencies": []
-    },
-    {
-      "title": "Casey\u2019s General Stores CEO sells $5.29M in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "score": 0.6527,
       "currencies": []
     }
   ],

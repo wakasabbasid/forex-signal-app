@@ -3,26 +3,46 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "US Dollar Price Forecast: DXY Holds 106.11, EUR/USD Guards 1.0663, GBP/USD Tests 1.2748 - FXEmpire",
+        "title": "EUR/USD Outlook: Is the Pair Setting Up for a Major Reversal in the New Year? - Forex.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       }
     ],
-    "GBP/USD": [
+    "USD/JPY": [
       {
-        "title": "US Dollar Price Forecast: DXY Holds 106.11, EUR/USD Guards 1.0663, GBP/USD Tests 1.2748 - FXEmpire",
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "Silver forecast: Is XAG/USD about to take out the $40 support? - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       }
     ],
-    "USD/CAD": [
+    "AUD/USD": [
       {
-        "title": "USD/CAD Analysis: Is the Bullish Trend Losing Steam? - Forex.com",
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
         "source": "Google News",
-        "label": "bearish",
-        "score": -0.8521
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/CHF": [
+      {
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
       }
     ]
   }
