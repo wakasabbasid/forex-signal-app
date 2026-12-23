@@ -1,10 +1,41 @@
 {
   "headlines": [
     {
+      "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.4772,
+      "currencies": []
+    },
+    {
+      "title": "Dollar steadies near 21-month high as U.S. inflation test looms - CNBC",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.4302,
+      "currencies": []
+    },
+    {
+      "title": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD - Bloomberg",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.4061,
+      "currencies": [
+        "JPY",
+        "USD"
+      ]
+    },
+    {
       "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US Dollar gathers strength as PCE inflation data takes centre stage - FXStreet",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7643,
       "currencies": []
     },
     {
@@ -15,10 +46,24 @@
       "currencies": []
     },
     {
+      "title": "Swiss Franc Flat vs. Dollar Ahead of US PCE Inflation - TradingPedia",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9174,
+      "currencies": []
+    },
+    {
       "title": "Dollar looks more than 4% too expensive against the euro and pound, MUFG model shows - investingLive",
       "source": "Google News",
       "label": "bearish",
       "score": -0.7812,
+      "currencies": []
+    },
+    {
+      "title": "Banks allowed to centralise foreign currency transactions through CPCs - The Business Standard",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -29,33 +74,10 @@
       "currencies": []
     },
     {
-      "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD",
-        "USD",
-        "JPY",
-        "AUD",
-        "USD",
-        "USD",
-        "CHF"
-      ]
-    },
-    {
       "title": "Banks\u2019 forex bids rise 2.5% in latest central bank auction - CapitalEthiopia",
       "source": "Google News",
       "label": "bullish",
       "score": 0.7752,
-      "currencies": []
-    },
-    {
-      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
       "currencies": []
     },
     {
@@ -68,89 +90,59 @@
       ]
     },
     {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8977,
-      "currencies": []
-    },
-    {
-      "title": "Forex Today: US Dollar retreats from 21-month high, markets eye on US PCE data - FXStreet",
-      "source": "Google News",
+      "title": "Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall,\u00a0NHTSA says",
+      "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9489,
+      "score": -0.9705,
       "currencies": []
     },
     {
-      "title": "Silver forecast: Is XAG/USD about to take out the $40 support? - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
-      "title": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Upwork chief accounting officer sells $9,089 in stock",
+      "title": "US FCC clears sale of Telecom Italia\u2019s subsea unit",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "ChargePoint officer sells $60,357 in stock to cover taxes",
+      "title": "European shares rise on strength in banks, defence stocks",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7992,
+      "currencies": []
+    },
+    {
+      "title": "FTSE 100 today: Stocks rise ahead of key U.S. inflation data",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.916,
+      "currencies": []
+    },
+    {
+      "title": "Jefferies warns of growing U.S.-China friction in 2027, flags key investment risks",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9407,
+      "currencies": []
+    },
+    {
+      "title": "Moody\u2019s Affirms Credit Ratings of Freedom Holding\u2019s Insurance Subsidiaries with Stable Outlooks",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "ChargePoint general counsel sells $46,729 in stock",
+      "title": "India court sets aside order for Franklin Templeton to refund 5 billion rupees to investors",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Saba Capital buys $1.7M in BNY Mellon strategic municipals",
+      "title": "Greenland wants prosperity payoff from US and Danish military buildup",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "ChargePoint CAO sells $16,097 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "ChargePoint CFO sells $53,530 in common stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Saba Capital buys $92,740 of BlackRock TCP Capital stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Starlo Ventures names new CFO and corporate secretary after AGM",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.9015,
       "currencies": []
     }
   ],
