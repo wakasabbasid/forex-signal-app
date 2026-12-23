@@ -1,18 +1,54 @@
 {
   "run_id": 1,
   "pairs": {
-    "USD/JPY": [
+    "EUR/USD": [
       {
-        "title": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD - Bloomberg",
+        "title": "What I Am Watching: EUR/USD, GBP/USD, AUD/USD, and S&P 500 - FXEmpire",
         "source": "Google News",
-        "label": "bullish",
-        "score": 0.4061
+        "label": "neutral",
+        "score": 0.0
       },
       {
-        "title": "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
+        "title": "EUR/USD Analysis: Is the Dollar Back in Control? - Forex.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "GBP/USD": [
+      {
+        "title": "What I Am Watching: EUR/USD, GBP/USD, AUD/USD, and S&P 500 - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "AUD/USD": [
+      {
+        "title": "What I Am Watching: EUR/USD, GBP/USD, AUD/USD, and S&P 500 - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/JPY": [
+      {
+        "title": "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
         "source": "Google News",
         "label": "bearish",
-        "score": -0.7881
+        "score": -0.9368
+      },
+      {
+        "title": "Morning Kickstart: USD strengthens as stocks rebound ahead of a holiday-week data dump",
+        "source": "ForexLive",
+        "label": "bullish",
+        "score": 0.9316
+      },
+      {
+        "title": "FX chart of the day: How long can USD/JPY buyers keep tempting fate near 162?",
+        "source": "ForexLive",
+        "label": "neutral",
+        "score": 0.0
       }
     ]
   }

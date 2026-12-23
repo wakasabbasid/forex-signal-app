@@ -1,10 +1,10 @@
 {
   "headlines": [
     {
-      "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
+      "title": "Silver Is Quietly Losing Ground to an Eight-Week Dollar Run - Forex.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.4772,
+      "score": -0.9562,
       "currencies": []
     },
     {
@@ -15,17 +15,7 @@
       "currencies": []
     },
     {
-      "title": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD - Bloomberg",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.4061,
-      "currencies": [
-        "JPY",
-        "USD"
-      ]
-    },
-    {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "title": "Forex Market Live Trading Charts - CoinCodex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -39,11 +29,35 @@
       "currencies": []
     },
     {
-      "title": "Bharat Connect expands forex services to six currencies, adds euro, pound, dirham - The Economic Times",
+      "title": "Analysis-Dollar may wrong-foot bears again in 2027, investors say - Yahoo Finance",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7103,
+      "currencies": []
+    },
+    {
+      "title": "What I Am Watching: EUR/USD, GBP/USD, AUD/USD, and S&P 500 - FXEmpire",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
+      "currencies": [
+        "EUR",
+        "USD",
+        "GBP",
+        "USD",
+        "AUD",
+        "USD"
+      ]
+    },
+    {
+      "title": "EUR/USD Analysis: Is the Dollar Back in Control? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
     },
     {
       "title": "Swiss Franc Flat vs. Dollar Ahead of US PCE Inflation - TradingPedia",
@@ -53,96 +67,89 @@
       "currencies": []
     },
     {
-      "title": "Dollar looks more than 4% too expensive against the euro and pound, MUFG model shows - investingLive",
+      "title": "Canada\u2019s Dollar Is Below 70 Cents U.S. Heading Into Year\u2019s End - Baystreet.ca",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.7812,
+      "score": -0.815,
       "currencies": []
     },
     {
-      "title": "Banks allowed to centralise foreign currency transactions through CPCs - The Business Standard",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Bharat Connect Expands Forex Services to Six Currencies - Elets BFSI",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.7591,
-      "currencies": []
-    },
-    {
-      "title": "Banks\u2019 forex bids rise 2.5% in latest central bank auction - CapitalEthiopia",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.7752,
-      "currencies": []
-    },
-    {
-      "title": "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
+      "title": "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.7881,
+      "score": -0.9368,
       "currencies": [
         "USD"
       ]
     },
     {
-      "title": "Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall,\u00a0NHTSA says",
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Yen Crosses Look to Wall Street for a Festive Boost - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Why is Strategy stock sliding today?",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9705,
+      "score": -0.896,
       "currencies": []
     },
     {
-      "title": "US FCC clears sale of Telecom Italia\u2019s subsea unit",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "European shares rise on strength in banks, defence stocks",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7992,
-      "currencies": []
-    },
-    {
-      "title": "FTSE 100 today: Stocks rise ahead of key U.S. inflation data",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.916,
-      "currencies": []
-    },
-    {
-      "title": "Jefferies warns of growing U.S.-China friction in 2027, flags key investment risks",
+      "title": "Latin American currencies mixed as inflation pressures persist",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9407,
+      "score": -0.957,
       "currencies": []
     },
     {
-      "title": "Moody\u2019s Affirms Credit Ratings of Freedom Holding\u2019s Insurance Subsidiaries with Stable Outlooks",
+      "title": "Why is Walt Disney stock climbing to a 52-week high today?",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "India court sets aside order for Franklin Templeton to refund 5 billion rupees to investors",
+      "title": "Why is Netflix stock climbing today?",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Greenland wants prosperity payoff from US and Danish military buildup",
+      "title": "Norway stocks higher at close of trade; Oslo OBX up 0.54%",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9015,
+      "score": 0.9444,
+      "currencies": []
+    },
+    {
+      "title": "US regulator approves TIM\u2019s Sparkle sale to Italian state-led consortium",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Israel stocks lower at close of trade; TA 35 down 0.08%",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9659,
+      "currencies": []
+    },
+    {
+      "title": "US new home sales drop to more than four-year low in November",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9726,
       "currencies": []
     }
   ],
