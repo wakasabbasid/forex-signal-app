@@ -15,6 +15,13 @@
       "currencies": []
     },
     {
+      "title": "Dollar looks more than 4% too expensive against the euro and pound, MUFG model shows - investingLive",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7812,
+      "currencies": []
+    },
+    {
       "title": "Bharat Connect Expands Forex Services to Six Currencies - Elets BFSI",
       "source": "Google News",
       "label": "bullish",
@@ -22,19 +29,41 @@
       "currencies": []
     },
     {
-      "title": "XRP (XRP) Weekly Forecast: Downtrend Resumes After Liquidity Sweep at 80 Cents - FXEmpire",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9253,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD Outlook: Is the Pair Setting Up for a Major Reversal in the New Year? - Forex.com",
+      "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
         "EUR",
+        "USD",
+        "USD",
+        "JPY",
+        "AUD",
+        "USD",
+        "USD",
+        "CHF"
+      ]
+    },
+    {
+      "title": "Banks\u2019 forex bids rise 2.5% in latest central bank auction - CapitalEthiopia",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7752,
+      "currencies": []
+    },
+    {
+      "title": "Best Forex Pairs for Swing Trading This Week - Trade That Swing",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7881,
+      "currencies": [
         "USD"
       ]
     },
@@ -53,22 +82,6 @@
       "currencies": []
     },
     {
-      "title": "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7881,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
-      "title": "AFRICA-FX-Mixed outlook for currencies next week - Reuters",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8767,
-      "currencies": []
-    },
-    {
       "title": "Silver forecast: Is XAG/USD about to take out the $40 support? - Forex.com",
       "source": "Google News",
       "label": "neutral",
@@ -78,80 +91,66 @@
       ]
     },
     {
-      "title": "Gold Bears May Be Running Out of Road Ahead of US PCE - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6202,
-      "currencies": []
-    },
-    {
-      "title": "DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com",
+      "title": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD",
-        "GBP",
-        "USD",
-        "USD",
-        "CAD"
-      ]
-    },
-    {
-      "title": "Space-Eyes signs deal to acquire KMS Solutions for Navy defense work",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.6887,
       "currencies": []
     },
     {
-      "title": "Marcus Corp expands credit facility to $300M, cuts borrowing costs",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7102,
-      "currencies": []
-    },
-    {
-      "title": "AMTD IDEA sets cash dividend at $0.536 per ADS, payable Jan. 26",
+      "title": "Upwork chief accounting officer sells $9,089 in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Celanese raises prices on acetyl products across key markets",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9388,
-      "currencies": []
-    },
-    {
-      "title": "U.S. intelligence deepens ties with AI labs in race with China - Bloomberg",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7274,
-      "currencies": []
-    },
-    {
-      "title": "Consumers Bancorp CEO buys $2,373 in common stock",
+      "title": "ChargePoint officer sells $60,357 in stock to cover taxes",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "American Financial Group stock hits 52-week low at $18.37",
+      "title": "ChargePoint general counsel sells $46,729 in stock",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9557,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Analysis-Megadeals to drive global M&A surge into 2027, bankers say",
+      "title": "Saba Capital buys $1.7M in BNY Mellon strategic municipals",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.8137,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "ChargePoint CAO sells $16,097 in company stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "ChargePoint CFO sells $53,530 in common stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Saba Capital buys $92,740 of BlackRock TCP Capital stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Starlo Ventures names new CFO and corporate secretary after AGM",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],

@@ -3,19 +3,19 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "EUR/USD Outlook: Is the Pair Setting Up for a Major Reversal in the New Year? - Forex.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com",
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       }
     ],
     "USD/JPY": [
+      {
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
       {
         "title": "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
         "source": "Google News",
@@ -29,23 +29,23 @@
         "score": 0.0
       },
       {
-        "title": "Black Stone Minerals stock hits 52-week low at 12.67 USD",
-        "source": "Investing.com",
-        "label": "bearish",
-        "score": -0.9491
+        "title": "PBOC is expected to set the USD/CNY reference rate at 6.7071 \u2013 Reuters estimate",
+        "source": "ForexLive",
+        "label": "neutral",
+        "score": 0.0
       }
     ],
-    "GBP/USD": [
+    "AUD/USD": [
       {
-        "title": "DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com",
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       }
     ],
-    "USD/CAD": [
+    "USD/CHF": [
       {
-        "title": "DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com",
+        "title": "What I Am Watching Today: EUR/USD, USD/JPY, AUD/USD, and USD/CHF - FXEmpire",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
