@@ -8,14 +8,21 @@
       "currencies": []
     },
     {
-      "title": "Dollar steadies near 21-month high as U.S. inflation test looms - CNBC",
+      "title": "Dollar may wrong-foot bears again in 2027, investors say - Kitco",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.4302,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
       "title": "Forex Market Live Trading Charts - CoinCodex",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Dollar gains as inflation, growth data back Fed hike bets - CNBC",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -29,10 +36,17 @@
       "currencies": []
     },
     {
-      "title": "Analysis-Dollar may wrong-foot bears again in 2027, investors say - Yahoo Finance",
+      "title": "Banks allowed to centralise foreign currency transactions through CPCs - The Business Standard",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.7103,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Top 10 Strongest Currencies in the World in 2026 - LiteFinance",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -83,73 +97,59 @@
       ]
     },
     {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Yen Crosses Look to Wall Street for a Festive Boost - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Why is Strategy stock sliding today?",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.896,
-      "currencies": []
-    },
-    {
-      "title": "Latin American currencies mixed as inflation pressures persist",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.957,
-      "currencies": []
-    },
-    {
-      "title": "Why is Walt Disney stock climbing to a 52-week high today?",
+      "title": "Faeth Therapeutics reprices employee stock options to $7.80 per share",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Why is Netflix stock climbing today?",
+      "title": "Gold Runner closes $2.23M flow-through private placement",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Norway stocks higher at close of trade; Oslo OBX up 0.54%",
+      "title": "CACI International amends accounts receivable agreement, extends term to 2027",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "CopperCorp closes first tranche of private placement at $568K",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "SOL Strategies posts $3.9M revenue in Q4 on Houdini growth",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9444,
+      "score": 0.5406,
       "currencies": []
     },
     {
-      "title": "US regulator approves TIM\u2019s Sparkle sale to Italian state-led consortium",
+      "title": "CrowdStrike expands deferred compensation plan to include equity awards",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Israel stocks lower at close of trade; TA 35 down 0.08%",
+      "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65%",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9659,
-      "currencies": []
-    },
-    {
-      "title": "US new home sales drop to more than four-year low in November",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9726,
+      "label": "bullish",
+      "score": 0.9345,
       "currencies": []
     }
   ],

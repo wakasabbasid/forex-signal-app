@@ -37,18 +37,6 @@
         "source": "Google News",
         "label": "bearish",
         "score": -0.9368
-      },
-      {
-        "title": "Morning Kickstart: USD strengthens as stocks rebound ahead of a holiday-week data dump",
-        "source": "ForexLive",
-        "label": "bullish",
-        "score": 0.9316
-      },
-      {
-        "title": "FX chart of the day: How long can USD/JPY buyers keep tempting fate near 162?",
-        "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
       }
     ]
   }
