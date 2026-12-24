@@ -1,10 +1,31 @@
 {
   "headlines": [
     {
+      "title": "China simplifies cross-border trade forex settlement starting Feb. 1, 2027 - TradingView",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "China moves to ease forex settlement for cross-border trade - chinadailyhk",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Forex Market Live Trading Charts - CoinCodex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7374,
       "currencies": []
     },
     {
@@ -15,6 +36,20 @@
       "currencies": []
     },
     {
+      "title": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead - Investing.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.646,
+      "currencies": []
+    },
+    {
+      "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.4772,
+      "currencies": []
+    },
+    {
       "title": "Dollar gains as inflation, growth data back Fed hike bets - CNBC",
       "source": "Google News",
       "label": "neutral",
@@ -22,10 +57,22 @@
       "currencies": []
     },
     {
-      "title": "Dollar may wrong-foot bears again in 2027, investors say - Kitco",
+      "title": "US Dollar Price Forecast: DXY Holds Under 106.66, EUR/USD Guards 1.0656, GBP/USD Stalls - FXEmpire",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.4695,
+      "currencies": [
+        "EUR",
+        "USD",
+        "GBP",
+        "USD"
+      ]
+    },
+    {
+      "title": "India\u2019s Rupee Heads For A Weekly Decline - Finimize",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7813,
       "currencies": []
     },
     {
@@ -33,34 +80,6 @@
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "What I Am Watching: EUR/USD, GBP/USD, AUD/USD, and S&P 500 - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD",
-        "GBP",
-        "USD",
-        "AUD",
-        "USD"
-      ]
-    },
-    {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8977,
-      "currencies": []
-    },
-    {
-      "title": "Swiss Franc Flat vs. Dollar Ahead of US PCE Inflation - TradingPedia",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9174,
       "currencies": []
     },
     {
@@ -73,82 +92,56 @@
       ]
     },
     {
-      "title": "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9368,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
-      "title": "Silver Is Quietly Losing Ground to an Eight-Week Dollar Run - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9562,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD Analysis: Is the Dollar Back in Control? - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "Oil holds losses as traders weigh Middle East risks against resilient supply",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.4948,
-      "currencies": []
-    },
-    {
-      "title": "Rimini Street officer Nancy Lyskawa sells $74,143 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "US, China trade truce lends Christmas lift to stocks",
+      "title": "Greece needs to cut debt and boost competitiveness\u00a0to regain A rating, says Stournaras",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.8172,
+      "score": 0.9502,
       "currencies": []
     },
     {
-      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+      "title": "European gas slides to 4-month lows as Trump\u2019s Iran comments",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8932,
+      "score": -0.9104,
       "currencies": []
     },
     {
-      "title": "Dell director Lynn Vojvodich Radakovich sells $684,730 in stock",
+      "title": "ECB likely to pause rate hikes at next meeting, Stournaras says",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Axogen director sells $1.42 million in company stock",
+      "title": "Factbox-Global finance industry grapples with surge in cyberattacks",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9455,
+      "currencies": []
+    },
+    {
+      "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.6265,
+      "currencies": []
+    },
+    {
+      "title": "Exclusive-How China\u2019s Dreame went from $2 billion in state pledges to bailout",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Lamar Advertising director sells $455,700 in common stock",
+      "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Beta Bionics chief commercial officer sells $30,279 in stock",
+      "title": "Imperial provisionally backs \u2019final\u2019 $38.5 billion Altria, Japan Tobacco offer",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
