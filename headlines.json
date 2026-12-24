@@ -1,14 +1,16 @@
 {
   "headlines": [
     {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "title": "Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
+      "label": "bearish",
+      "score": -0.9373,
+      "currencies": [
+        "USD"
+      ]
     },
     {
-      "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
+      "title": "Forex Market Live Trading Charts - CoinCodex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -36,13 +38,6 @@
       "currencies": []
     },
     {
-      "title": "Seasonal forex demand keeps pressure on currency market - GhanaWeb",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7141,
-      "currencies": []
-    },
-    {
       "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
       "source": "Google News",
       "label": "bearish",
@@ -50,94 +45,109 @@
       "currencies": []
     },
     {
-      "title": "Dollar gains as inflation, growth data back Fed hike bets - CNBC",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation - Investing.com",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8849,
-      "currencies": []
-    },
-    {
-      "title": "Yen watchers split on prospect for currency rebound in 2027 - The Japan Times",
+      "title": "Seasonal forex demand keeps pressure on currency market - GhanaWeb",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.434,
+      "score": -0.7141,
       "currencies": []
     },
     {
-      "title": "India\u2019s Rupee Heads For A Weekly Decline - Finimize",
+      "title": "EUR/USD forecast: dollar eases as US data surprises fade at Christmas - Forex.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.7813,
-      "currencies": []
+      "score": -0.7137,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
     },
     {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "title": "RBI sells net $23.8B in forex market in October By Investing.com - Investing.com Nigeria",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "House Democrats hire new top lawyer to take on Trump\u2019s \u2019abuse of power\u2019",
-      "source": "Investing.com",
+      "title": "IMF Urges Currency Flexibility as RBI Mounts Rupee Defense - Bloomberg.com",
+      "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Apollo in talks to sell $300m in football transfer debt to Pimco, FT reports",
-      "source": "Investing.com",
+      "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
+      "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Integris Medtech Q2 FY27 slides: margins expand as revenue climbs 15%",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9554,
-      "currencies": []
+      "title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
     },
     {
-      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.5188,
-      "currencies": []
-    },
-    {
-      "title": "Earnings call transcript: Integris Medtech posts strong Q2 2027 growth",
+      "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9509,
+      "score": 0.8659,
       "currencies": []
     },
     {
-      "title": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
+      "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.5293,
+      "currencies": []
+    },
+    {
+      "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9075,
+      "currencies": []
+    },
+    {
+      "title": "Western Gold closes first tranche, raises CAD$1.56M",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7666,
+      "currencies": [
+        "CAD"
+      ]
+    },
+    {
+      "title": "Explainer-Here\u2019s what\u2019s in the China chip curbs bill Trump will sign",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Canada\u2019s budget deficit over first seven months of 2026/27 at C$10.97 billion",
+      "title": "Trump to sign bill restricting China\u2019s access to AI chips; Beijing warns of countermeasures",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.7298,
+      "score": -0.8689,
       "currencies": []
     },
     {
-      "title": "Mizuho reiterated best idea status for this leisure stock",
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.8543,
+      "currencies": []
+    },
+    {
+      "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9427,
       "currencies": []
     }
   ],
