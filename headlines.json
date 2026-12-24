@@ -1,21 +1,14 @@
 {
   "headlines": [
     {
-      "title": "Silver Is Quietly Losing Ground to an Eight-Week Dollar Run - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9562,
-      "currencies": []
-    },
-    {
-      "title": "Dollar may wrong-foot bears again in 2027, investors say - Kitco",
+      "title": "Forex Market Live Trading Charts - CoinCodex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -29,14 +22,7 @@
       "currencies": []
     },
     {
-      "title": "Forex Today: US Dollar gathers strength as PCE inflation data takes centre stage - FXStreet",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.7643,
-      "currencies": []
-    },
-    {
-      "title": "Banks allowed to centralise foreign currency transactions through CPCs - The Business Standard",
+      "title": "Dollar may wrong-foot bears again in 2027, investors say - Kitco",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -64,14 +50,11 @@
       ]
     },
     {
-      "title": "EUR/USD Analysis: Is the Dollar Back in Control? - Forex.com",
+      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
+      "label": "bullish",
+      "score": 0.8977,
+      "currencies": []
     },
     {
       "title": "Swiss Franc Flat vs. Dollar Ahead of US PCE Inflation - TradingPedia",
@@ -81,11 +64,13 @@
       "currencies": []
     },
     {
-      "title": "Canada\u2019s Dollar Is Below 70 Cents U.S. Heading Into Year\u2019s End - Baystreet.ca",
+      "title": "Silver Forecast: Is XAG/USD Heading for a Bearish Year-End? - Forex.com",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.815,
-      "currencies": []
+      "score": -0.8156,
+      "currencies": [
+        "USD"
+      ]
     },
     {
       "title": "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
@@ -97,59 +82,76 @@
       ]
     },
     {
-      "title": "Faeth Therapeutics reprices employee stock options to $7.80 per share",
+      "title": "Silver Is Quietly Losing Ground to an Eight-Week Dollar Run - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9562,
+      "currencies": []
+    },
+    {
+      "title": "EUR/USD Analysis: Is the Dollar Back in Control? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "Oil holds losses as traders weigh Middle East risks against resilient supply",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.4948,
+      "currencies": []
+    },
+    {
+      "title": "Rimini Street officer Nancy Lyskawa sells $74,143 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Gold Runner closes $2.23M flow-through private placement",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "CACI International amends accounts receivable agreement, extends term to 2027",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "CopperCorp closes first tranche of private placement at $568K",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "SOL Strategies posts $3.9M revenue in Q4 on Houdini growth",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+      "title": "US, China trade truce lends Christmas lift to stocks",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.5406,
+      "score": 0.8172,
       "currencies": []
     },
     {
-      "title": "CrowdStrike expands deferred compensation plan to include equity awards",
+      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8932,
+      "currencies": []
+    },
+    {
+      "title": "Dell director Lynn Vojvodich Radakovich sells $684,730 in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65%",
+      "title": "Axogen director sells $1.42 million in company stock",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9345,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Lamar Advertising director sells $455,700 in common stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Beta Bionics chief commercial officer sells $30,279 in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],

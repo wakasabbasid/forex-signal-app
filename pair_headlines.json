@@ -33,10 +33,28 @@
     ],
     "USD/JPY": [
       {
+        "title": "Silver Forecast: Is XAG/USD Heading for a Bearish Year-End? - Forex.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.8156
+      },
+      {
         "title": "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
         "source": "Google News",
         "label": "bearish",
         "score": -0.9368
+      },
+      {
+        "title": "PBOC sets USD/ CNY reference rate for today at 6.7040 (vs. estimate at 6.7036)",
+        "source": "ForexLive",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "PBOC is expected to set the USD/CNY reference rate at 6.7036 \u2013 Reuters estimate",
+        "source": "ForexLive",
+        "label": "neutral",
+        "score": 0.0
       }
     ]
   }
