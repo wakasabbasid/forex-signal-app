@@ -1,28 +1,12 @@
 {
   "run_id": 1,
   "pairs": {
-    "EUR/USD": [
-      {
-        "title": "US Dollar Price Forecast: DXY Holds Under 106.66, EUR/USD Guards 1.0656, GBP/USD Stalls - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.4695
-      }
-    ],
-    "GBP/USD": [
-      {
-        "title": "US Dollar Price Forecast: DXY Holds Under 106.66, EUR/USD Guards 1.0656, GBP/USD Stalls - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.4695
-      }
-    ],
     "USD/JPY": [
       {
-        "title": "Silver Forecast: Is XAG/USD Heading for a Bearish Year-End? - Forex.com",
-        "source": "Google News",
+        "title": "NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas",
+        "source": "ForexLive",
         "label": "bearish",
-        "score": -0.8156
+        "score": -0.9613
       }
     ]
   }

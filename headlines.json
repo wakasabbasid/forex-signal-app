@@ -1,6 +1,20 @@
 {
   "headlines": [
     {
+      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "China simplifies cross-border trade forex settlement starting Feb. 1, 2027 - TradingView",
       "source": "Google News",
       "label": "neutral",
@@ -15,13 +29,6 @@
       "currencies": []
     },
     {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
       "source": "Google News",
       "label": "bearish",
@@ -29,17 +36,10 @@
       "currencies": []
     },
     {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead - Investing.com",
+      "title": "Seasonal forex demand keeps pressure on currency market - GhanaWeb",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.646,
+      "score": -0.7141,
       "currencies": []
     },
     {
@@ -57,16 +57,18 @@
       "currencies": []
     },
     {
-      "title": "US Dollar Price Forecast: DXY Holds Under 106.66, EUR/USD Guards 1.0656, GBP/USD Stalls - FXEmpire",
+      "title": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation - Investing.com",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8849,
+      "currencies": []
+    },
+    {
+      "title": "Yen watchers split on prospect for currency rebound in 2027 - The Japan Times",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.4695,
-      "currencies": [
-        "EUR",
-        "USD",
-        "GBP",
-        "USD"
-      ]
+      "score": -0.434,
+      "currencies": []
     },
     {
       "title": "India\u2019s Rupee Heads For A Weekly Decline - Finimize",
@@ -76,72 +78,63 @@
       "currencies": []
     },
     {
-      "title": "Top 10 Strongest Currencies in the World in 2026 - LiteFinance",
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Silver Forecast: Is XAG/USD Heading for a Bearish Year-End? - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8156,
-      "currencies": [
-        "USD"
-      ]
+      "title": "House Democrats hire new top lawyer to take on Trump\u2019s \u2019abuse of power\u2019",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
     },
     {
-      "title": "Greece needs to cut debt and boost competitiveness\u00a0to regain A rating, says Stournaras",
+      "title": "Apollo in talks to sell $300m in football transfer debt to Pimco, FT reports",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Integris Medtech Q2 FY27 slides: margins expand as revenue climbs 15%",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9502,
+      "score": 0.9554,
       "currencies": []
     },
     {
-      "title": "European gas slides to 4-month lows as Trump\u2019s Iran comments",
+      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9104,
+      "score": -0.5188,
       "currencies": []
     },
     {
-      "title": "ECB likely to pause rate hikes at next meeting, Stournaras says",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Factbox-Global finance industry grapples with surge in cyberattacks",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9455,
-      "currencies": []
-    },
-    {
-      "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+      "title": "Earnings call transcript: Integris Medtech posts strong Q2 2027 growth",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.6265,
+      "score": 0.9509,
       "currencies": []
     },
     {
-      "title": "Exclusive-How China\u2019s Dreame went from $2 billion in state pledges to bailout",
+      "title": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
+      "title": "Canada\u2019s budget deficit over first seven months of 2026/27 at C$10.97 billion",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.7298,
       "currencies": []
     },
     {
-      "title": "Imperial provisionally backs \u2019final\u2019 $38.5 billion Altria, Japan Tobacco offer",
+      "title": "Mizuho reiterated best idea status for this leisure stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
