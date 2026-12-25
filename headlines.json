@@ -15,7 +15,14 @@
       "currencies": []
     },
     {
-      "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Market Live Trading Charts - CoinCodex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -29,24 +36,24 @@
       "currencies": []
     },
     {
+      "title": "Forex Trading: CFDs on Major, Minor and Exotic Pairs - ThinkMarkets",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "South Korea targets second half of 2027 for stablecoin payment rules - PrimeXBT",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Euro's 2026 Rout Goes Beyond Dollar, Loses Ground Against Yen, Yuan And Pound - NDTV Profit",
       "source": "Google News",
       "label": "bearish",
       "score": -0.9529,
-      "currencies": []
-    },
-    {
-      "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.4772,
-      "currencies": []
-    },
-    {
-      "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI - The Economic Times",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
       "currencies": []
     },
     {
@@ -57,13 +64,6 @@
       "currencies": []
     },
     {
-      "title": "Shafaq News..CBI: Three Iraqi banks see currency restrictions eased - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
       "source": "Google News",
       "label": "bearish",
@@ -71,20 +71,60 @@
       "currencies": []
     },
     {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "title": "India's forex reserves rise to $700.87 billion in week ended December 18: RBI- Moneycontrol.com - LinkedIn",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com",
+      "title": "Shafaq News..CBI: Three Iraqi banks see currency restrictions eased - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
       "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Hackers stole payment data in cyber incident at Italy\u2019s Nexi, company blog says",
+      "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9373,
-      "currencies": [
-        "USD"
-      ]
+      "score": -0.8951,
+      "currencies": []
+    },
+    {
+      "title": "Projectile strikes tanker off Saudi Arabia\u2019s Al Jubail, UKMTO says",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.6137,
+      "currencies": []
+    },
+    {
+      "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9655,
+      "currencies": []
+    },
+    {
+      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9634,
+      "currencies": []
+    },
+    {
+      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9452,
+      "currencies": []
+    },
+    {
+      "title": "Russia\u2019s Samolet secures about $2.3 bln debt restructuring deal with banks",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9219,
+      "currencies": []
     },
     {
       "title": "Trump to sign bill restricting China\u2019s access to AI chips; Beijing threatens retaliation",
@@ -94,52 +134,10 @@
       "currencies": []
     },
     {
-      "title": "Several people injured in strikes on Ukraine\u2019s Zaporizhzhia, authorities say",
+      "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9383,
-      "currencies": []
-    },
-    {
-      "title": "China warns of \u2018resolute countermeasures\u2019 against new U.S. chip export rules",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8781,
-      "currencies": []
-    },
-    {
-      "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.945,
-      "currencies": []
-    },
-    {
-      "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.4918,
-      "currencies": []
-    },
-    {
-      "title": "Japan stocks lower at close of trade; Nikkei 225 down 0.59%",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9681,
-      "currencies": []
-    },
-    {
-      "title": "China plans higher fiscal spending in 2027 to support economic growth",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9336,
-      "currencies": []
-    },
-    {
-      "title": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9063,
+      "score": -0.8591,
       "currencies": []
     }
   ],

@@ -3,13 +3,13 @@
   "engine": "finbert",
   "headline_count": 46,
   "source_count": 4,
-  "created_at": "2026-12-25T10:00:15.422561+00:00",
+  "created_at": "2026-12-25T17:12:17.282964+00:00",
   "signals": [
     {
       "pair": "USD/JPY",
       "signal": "SELL",
-      "avg_score": -0.9493,
-      "headline_count": 2
+      "avg_score": -0.9613,
+      "headline_count": 1
     }
   ]
 }
