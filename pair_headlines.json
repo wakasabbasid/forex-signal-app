@@ -9,32 +9,10 @@
         "score": -0.9373
       },
       {
-        "title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027? - Forex.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
         "title": "NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas",
         "source": "ForexLive",
         "label": "bearish",
         "score": -0.9613
-      }
-    ],
-    "EUR/USD": [
-      {
-        "title": "EUR/USD forecast: dollar eases as US data surprises fade at Christmas - Forex.com",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.7137
-      }
-    ],
-    "USD/CAD": [
-      {
-        "title": "Western Gold closes first tranche, raises CAD$1.56M",
-        "source": "Investing.com",
-        "label": "bullish",
-        "score": 0.7666
       }
     ]
   }
