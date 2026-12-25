@@ -8,6 +8,13 @@
       "currencies": []
     },
     {
+      "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
       "source": "Google News",
       "label": "neutral",
@@ -22,6 +29,13 @@
       "currencies": []
     },
     {
+      "title": "Euro's 2026 Rout Goes Beyond Dollar, Loses Ground Against Yen, Yuan And Pound - NDTV Profit",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9529,
+      "currencies": []
+    },
+    {
       "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
       "source": "Google News",
       "label": "bearish",
@@ -29,10 +43,10 @@
       "currencies": []
     },
     {
-      "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
+      "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI - The Economic Times",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.7374,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -43,21 +57,21 @@
       "currencies": []
     },
     {
-      "title": "Seasonal forex demand keeps pressure on currency market - GhanaWeb",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7141,
-      "currencies": []
-    },
-    {
-      "title": "RBI sells net $23.8B in forex market in October By Investing.com - Investing.com Nigeria",
+      "title": "Shafaq News..CBI: Three Iraqi banks see currency restrictions eased - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "IMF Urges Currency Flexibility as RBI Mounts Rupee Defense - Bloomberg.com",
+      "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7374,
+      "currencies": []
+    },
+    {
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -73,55 +87,6 @@
       ]
     },
     {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8977,
-      "currencies": []
-    },
-    {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Japan agrees record $10 billion in US troop hosting payment",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7365,
-      "currencies": []
-    },
-    {
-      "title": "Trump says he imposed 100% tariff on anthracite coal imports",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7669,
-      "currencies": []
-    },
-    {
-      "title": "Goldman Sachs Alternatives to take control of South Korea\u2019s TMAP Mobility in $449 million deal",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Core inflation in Japan\u2019s capital hits 1-1/2 year high, cements case for more BOJ hikes",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.5987,
-      "currencies": []
-    },
-    {
       "title": "Trump to sign bill restricting China\u2019s access to AI chips; Beijing threatens retaliation",
       "source": "Investing.com",
       "label": "bearish",
@@ -129,17 +94,52 @@
       "currencies": []
     },
     {
-      "title": "Japan\u2019s cabinet approves record budget, raising sustainability questions",
+      "title": "Several people injured in strikes on Ukraine\u2019s Zaporizhzhia, authorities say",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7796,
+      "label": "bearish",
+      "score": -0.9383,
       "currencies": []
     },
     {
-      "title": "KPMG global bosses approve bailout of Australian business, FT reports",
+      "title": "China warns of \u2018resolute countermeasures\u2019 against new U.S. chip export rules",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8781,
+      "currencies": []
+    },
+    {
+      "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.945,
+      "currencies": []
+    },
+    {
+      "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.7144,
+      "score": 0.4918,
+      "currencies": []
+    },
+    {
+      "title": "Japan stocks lower at close of trade; Nikkei 225 down 0.59%",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9681,
+      "currencies": []
+    },
+    {
+      "title": "China plans higher fiscal spending in 2027 to support economic growth",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9336,
+      "currencies": []
+    },
+    {
+      "title": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9063,
       "currencies": []
     }
   ],
