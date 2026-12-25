@@ -22,10 +22,10 @@
       "currencies": []
     },
     {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "title": "India's forex reserves fall $1.17 billion to $700.87 billion as gold holdings decline - The Economic Times",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.969,
       "currencies": []
     },
     {
@@ -36,24 +36,17 @@
       "currencies": []
     },
     {
+      "title": "Kenyan Shilling Strengthens Despite 1.25 Billion US Dollar Decline in Forex Reserves - Birr Metrics",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8475,
+      "currencies": []
+    },
+    {
       "title": "Forex Trading: CFDs on Major, Minor and Exotic Pairs - ThinkMarkets",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "South Korea targets second half of 2027 for stablecoin payment rules - PrimeXBT",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Euro's 2026 Rout Goes Beyond Dollar, Loses Ground Against Yen, Yuan And Pound - NDTV Profit",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9529,
       "currencies": []
     },
     {
@@ -71,13 +64,6 @@
       "currencies": []
     },
     {
-      "title": "India's forex reserves rise to $700.87 billion in week ended December 18: RBI- Moneycontrol.com - LinkedIn",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "Shafaq News..CBI: Three Iraqi banks see currency restrictions eased - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
       "source": "Google News",
       "label": "neutral",
@@ -85,45 +71,31 @@
       "currencies": []
     },
     {
-      "title": "Hackers stole payment data in cyber incident at Italy\u2019s Nexi, company blog says",
-      "source": "Investing.com",
+      "title": "Euro's 2026 Rout Goes Beyond Dollar, Loses Ground Against Yen, Yuan And Pound - NDTV Profit",
+      "source": "Google News",
       "label": "bearish",
-      "score": -0.8951,
+      "score": -0.9529,
       "currencies": []
     },
     {
-      "title": "Projectile strikes tanker off Saudi Arabia\u2019s Al Jubail, UKMTO says",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.6137,
+      "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9655,
-      "currencies": []
-    },
-    {
-      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9634,
-      "currencies": []
-    },
-    {
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
+      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9452,
+      "score": 0.9459,
       "currencies": []
     },
     {
-      "title": "Russia\u2019s Samolet secures about $2.3 bln debt restructuring deal with banks",
+      "title": "Coinbase says bug led to theft of small amount of corporate cash",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9219,
+      "label": "bearish",
+      "score": -0.8729,
       "currencies": []
     },
     {
@@ -134,10 +106,38 @@
       "currencies": []
     },
     {
-      "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8591,
+      "score": -0.8698,
+      "currencies": []
+    },
+    {
+      "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.4918,
+      "currencies": []
+    },
+    {
+      "title": "Goods trade balance and retail inventories among key data due Monday",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Bo International Strengthens Essential Oil Production Portfolio For International Businesses",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9016,
       "currencies": []
     }
   ],
