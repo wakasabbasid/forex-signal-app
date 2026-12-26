@@ -1,6 +1,118 @@
 {
   "headlines": [
     {
+      "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "India's forex reserves stand at $700.87 billion - bfsi.economictimes.indiatimes.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "China simplifies cross-border trade forex settlement starting Feb. 1, 2027 - TradingView",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "India's forex reserves fall $1.17 billion to $700.87 billion as gold holdings decline - The Economic Times",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.969,
+      "currencies": []
+    },
+    {
+      "title": "Forex Trading: CFDs on Major, Minor and Exotic Pairs - ThinkMarkets",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Kenyan Shilling Strengthens Despite 1.25 Billion US Dollar Decline in Forex Reserves - Birr Metrics",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8475,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7374,
+      "currencies": []
+    },
+    {
+      "title": "Shafaq News..CBI: Three Iraqi banks see currency restrictions eased - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex reserves decline $1.17 billion to $700.87 billion in week ended December 18: RBI - Times of Oman",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9612,
+      "currencies": []
+    },
+    {
+      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8977,
+      "currencies": []
+    },
+    {
+      "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "South Korea starts nuclear submarine design work",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "U.S. Navy warship spotted off Cuba coast amid rising tensions - report",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.6772,
+      "currencies": []
+    },
+    {
+      "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "China to speed up AI data rules and build national data market",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "China\u2019s lab-grown diamond boom, fading demand squeeze global industry",
       "source": "Investing.com",
       "label": "bearish",
@@ -26,118 +138,6 @@
       "source": "Investing.com",
       "label": "bullish",
       "score": 0.9195,
-      "currencies": []
-    },
-    {
-      "title": "Kataib Hezbollah claims strike on U.S. base in Kuwait after Iraq attack",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7746,
-      "currencies": []
-    },
-    {
-      "title": "Russia strikes Kyiv within hours of Christmas ceasefire end",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9459,
-      "currencies": []
-    },
-    {
-      "title": "Coinbase says bug led to theft of small amount of corporate cash",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8729,
-      "currencies": []
-    },
-    {
-      "title": "Trump to sign bill restricting China\u2019s access to AI chips; Beijing threatens retaliation",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8181,
-      "currencies": []
-    },
-    {
-      "title": "Goods trade balance and retail inventories among key data due Monday",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Where will the S&P 500 end 2027? We put the wisdom of the crowd to the test",
-      "source": "ForexLive",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Tokyo core inflation tops 3% in December but falls just short of forecast",
-      "source": "ForexLive",
-      "label": "bearish",
-      "score": -0.9661,
-      "currencies": []
-    },
-    {
-      "title": "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire",
-      "source": "ForexLive",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Hedge funds slash AI bets: chip exposure has halved from its 2026 peak",
-      "source": "ForexLive",
-      "label": "bullish",
-      "score": 0.603,
-      "currencies": []
-    },
-    {
-      "title": "Japan is open on 25 December 2026, Tokyo CPI data is due",
-      "source": "ForexLive",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-      "source": "ForexLive",
-      "label": "bullish",
-      "score": 0.4623,
-      "currencies": []
-    },
-    {
-      "title": "US stocks close higher as the Santa Claus rally gets off to a positive start",
-      "source": "ForexLive",
-      "label": "bullish",
-      "score": 0.9088,
-      "currencies": []
-    },
-    {
-      "title": "Trump says he will sign sweeping chip export controls. US stocks move lower",
-      "source": "ForexLive",
-      "label": "bearish",
-      "score": -0.4462,
-      "currencies": []
-    },
-    {
-      "title": "Santa Claus rally gets off to a running start, but key technical hurdles remain",
-      "source": "ForexLive",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Trump 1.0 vs. Biden vs. Trump 2.0 \u2014 How do GDP growth and inflation stack up?",
-      "source": "ForexLive",
-      "label": "neutral",
-      "score": 0.0,
       "currencies": []
     }
   ],
