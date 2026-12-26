@@ -17,6 +17,13 @@
       ]
     },
     {
+      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets - Investing.com",
       "source": "Google News",
       "label": "neutral",
@@ -27,13 +34,6 @@
       ]
     },
     {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "China simplifies cross-border trade forex settlement starting Feb. 1, 2027 - TradingView",
       "source": "Google News",
       "label": "neutral",
@@ -41,7 +41,7 @@
       "currencies": []
     },
     {
-      "title": "India's forex reserves stand at $700.87 billion - bfsi.economictimes.indiatimes.com",
+      "title": "Anchorage pays eligible USAT holders more than a simulated public pool sale - PrimeXBT",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -55,6 +55,23 @@
       "currencies": []
     },
     {
+      "title": "India's forex reserves stand at $700.87 billion - bfsi.economictimes.indiatimes.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
+    },
+    {
       "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
       "source": "Google News",
       "label": "bearish",
@@ -62,7 +79,7 @@
       "currencies": []
     },
     {
-      "title": "BlackRock\u2019s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 - PrimeXBT",
+      "title": "IMF Urges Currency Flexibility as RBI Mounts Rupee Defense - Bloomberg.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -76,31 +93,52 @@
       "currencies": []
     },
     {
-      "title": "IMF Urges Currency Flexibility as RBI Mounts Rupee Defense - Bloomberg.com",
-      "source": "Google News",
+      "title": "Iraq puts security forces on highest alert after militia threat",
+      "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
-      "source": "Google News",
+      "title": "Canada\u2019s Rogers Communications says cyber incident hit some internet, TV customers",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9528,
+      "currencies": []
+    },
+    {
+      "title": "Brazil\u2019s Lula to return to Davos after 20 years, push for multilateralism",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.5846,
+      "currencies": []
+    },
+    {
+      "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7846,
+      "currencies": []
+    },
+    {
+      "title": "Is Wall Street too bullish for 2027?",
+      "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9459,
       "currencies": []
     },
     {
       "title": "KPMG approves funding package for Australian business amid audit scandal",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.4772,
-      "currencies": []
-    },
-    {
-      "title": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9129,
+      "score": 0.4771,
       "currencies": []
     },
     {
@@ -108,41 +146,6 @@
       "source": "Investing.com",
       "label": "bearish",
       "score": -0.7909,
-      "currencies": []
-    },
-    {
-      "title": "Seven killed in strike on school in Yemen\u2019s Taiz, medical sources say",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9146,
-      "currencies": []
-    },
-    {
-      "title": "Iranian military says four tankers catch fire after hitting mines near Strait",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.899,
-      "currencies": []
-    },
-    {
-      "title": "Italy\u2019s Nexi says card data relating to 42,000 transactions affected in hack",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7881,
-      "currencies": []
-    },
-    {
-      "title": "How InvestingPro\u2019s Fair Value called GSL\u2019s 62% rally",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "InvestingPro\u2019s Fair Value called Ciena\u2019s 43% drop six months early",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9756,
       "currencies": []
     }
   ],
