@@ -3,6 +3,18 @@
   "pairs": {
     "USD/JPY": [
       {
+        "title": "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.9368
+      },
+      {
+        "title": "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets - Investing.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
         "title": "NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas",
         "source": "ForexLive",
         "label": "bearish",

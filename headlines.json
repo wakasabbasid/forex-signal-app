@@ -8,14 +8,26 @@
       "currencies": []
     },
     {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "title": "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9368,
+      "currencies": [
+        "USD"
+      ]
+    },
+    {
+      "title": "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets - Investing.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
     },
     {
-      "title": "India's forex reserves stand at $700.87 billion - bfsi.economictimes.indiatimes.com",
+      "title": "Forex Market Live Trading Charts - CoinCodex",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -29,10 +41,10 @@
       "currencies": []
     },
     {
-      "title": "India's forex reserves fall $1.17 billion to $700.87 billion as gold holdings decline - The Economic Times",
+      "title": "India's forex reserves stand at $700.87 billion - bfsi.economictimes.indiatimes.com",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.969,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -43,13 +55,6 @@
       "currencies": []
     },
     {
-      "title": "Kenyan Shilling Strengthens Despite 1.25 Billion US Dollar Decline in Forex Reserves - Birr Metrics",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8475,
-      "currencies": []
-    },
-    {
       "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
       "source": "Google News",
       "label": "bearish",
@@ -57,17 +62,10 @@
       "currencies": []
     },
     {
-      "title": "Shafaq News..CBI: Three Iraqi banks see currency restrictions eased - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
+      "title": "BlackRock\u2019s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 - PrimeXBT",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Forex reserves decline $1.17 billion to $700.87 billion in week ended December 18: RBI - Times of Oman",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9612,
       "currencies": []
     },
     {
@@ -78,66 +76,73 @@
       "currencies": []
     },
     {
-      "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
+      "title": "IMF Urges Currency Flexibility as RBI Mounts Rupee Defense - Bloomberg.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "South Korea starts nuclear submarine design work",
-      "source": "Investing.com",
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "U.S. Navy warship spotted off Cuba coast amid rising tensions - report",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.6772,
-      "currencies": []
-    },
-    {
-      "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "China to speed up AI data rules and build national data market",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "China\u2019s lab-grown diamond boom, fading demand squeeze global industry",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8912,
-      "currencies": []
-    },
-    {
-      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8698,
-      "currencies": []
-    },
-    {
-      "title": "Britain to ban unlicensed gambling sponsorships from August 2027",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
+      "title": "KPMG approves funding package for Australian business amid audit scandal",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9195,
+      "score": 0.4772,
+      "currencies": []
+    },
+    {
+      "title": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9129,
+      "currencies": []
+    },
+    {
+      "title": "US fire truck maker struggles to clear backlog despite expansion",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.7909,
+      "currencies": []
+    },
+    {
+      "title": "Seven killed in strike on school in Yemen\u2019s Taiz, medical sources say",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9146,
+      "currencies": []
+    },
+    {
+      "title": "Iranian military says four tankers catch fire after hitting mines near Strait",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.899,
+      "currencies": []
+    },
+    {
+      "title": "Italy\u2019s Nexi says card data relating to 42,000 transactions affected in hack",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.7881,
+      "currencies": []
+    },
+    {
+      "title": "How InvestingPro\u2019s Fair Value called GSL\u2019s 62% rally",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "InvestingPro\u2019s Fair Value called Ciena\u2019s 43% drop six months early",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9756,
       "currencies": []
     }
   ],
