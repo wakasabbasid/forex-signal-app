@@ -1,13 +1,6 @@
 {
   "headlines": [
     {
-      "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
       "source": "Google News",
       "label": "bearish",
@@ -15,6 +8,13 @@
       "currencies": [
         "USD"
       ]
+    },
+    {
+      "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
     },
     {
       "title": "Forex Market Live Trading Charts - CoinCodex",
@@ -41,10 +41,10 @@
       "currencies": []
     },
     {
-      "title": "Anchorage pays eligible USAT holders more than a simulated public pool sale - PrimeXBT",
+      "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty - Livemint",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9003,
       "currencies": []
     },
     {
@@ -55,21 +55,11 @@
       "currencies": []
     },
     {
-      "title": "India's forex reserves stand at $700.87 billion - bfsi.economictimes.indiatimes.com",
+      "title": "Anchorage pays eligible USAT holders more than a simulated public pool sale - PrimeXBT",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
-    },
-    {
-      "title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027? - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD",
-        "JPY"
-      ]
     },
     {
       "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
@@ -90,6 +80,44 @@
       "source": "Google News",
       "label": "bullish",
       "score": 0.8977,
+      "currencies": []
+    },
+    {
+      "title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "Coinbase says hackers exploited bug to steal corporate cash",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.6372,
+      "currencies": []
+    },
+    {
+      "title": "Coinbase hit by Christmas Day hack via deposit bug",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8706,
+      "currencies": []
+    },
+    {
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9603,
+      "currencies": []
+    },
+    {
+      "title": "China\u2019s lab-grown diamond boom, fading demand squeeze global industry",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8912,
       "currencies": []
     },
     {
@@ -118,34 +146,6 @@
       "source": "Investing.com",
       "label": "bullish",
       "score": 0.7846,
-      "currencies": []
-    },
-    {
-      "title": "Is Wall Street too bullish for 2027?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9459,
-      "currencies": []
-    },
-    {
-      "title": "KPMG approves funding package for Australian business amid audit scandal",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.4771,
-      "currencies": []
-    },
-    {
-      "title": "US fire truck maker struggles to clear backlog despite expansion",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7909,
       "currencies": []
     }
   ],
