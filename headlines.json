@@ -1,23 +1,24 @@
 {
   "headlines": [
     {
-      "title": "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9368,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
-      "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
+      "title": "Best Forex Brokers for U.S. Traders \u2013 Practice First, Since Most Accounts Don\u2019t Profit - Money Crashers",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "Studying abroad? Hidden forex fees, ATM charges and rupee billing are draining Indian students\u2019 budgets\u2014how to beat them - Livemint",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -34,41 +35,6 @@
       ]
     },
     {
-      "title": "China simplifies cross-border trade forex settlement starting Feb. 1, 2027 - TradingView",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty - Livemint",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9003,
-      "currencies": []
-    },
-    {
-      "title": "Forex Trading: CFDs on Major, Minor and Exotic Pairs - ThinkMarkets",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Anchorage pays eligible USAT holders more than a simulated public pool sale - PrimeXBT",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7374,
-      "currencies": []
-    },
-    {
       "title": "IMF Urges Currency Flexibility as RBI Mounts Rupee Defense - Bloomberg.com",
       "source": "Google News",
       "label": "neutral",
@@ -83,69 +49,104 @@
       "currencies": []
     },
     {
-      "title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027? - Forex.com",
+      "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7374,
+      "currencies": []
+    },
+    {
+      "title": "Forex Trading: CFDs on Major, Minor and Exotic Pairs - ThinkMarkets",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "India's forex reserves fall $1.17 billion to $700.87 billion as gold holdings decline - The Economic Times",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.969,
+      "currencies": []
+    },
+    {
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "South Korea conducts rare forex intervention alongside Japan, source says - Reuters",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
-        "USD",
-        "JPY"
+        "EUR",
+        "USD"
       ]
     },
     {
-      "title": "Coinbase says hackers exploited bug to steal corporate cash",
+      "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.6372,
+      "score": -0.8366,
       "currencies": []
     },
     {
-      "title": "Coinbase hit by Christmas Day hack via deposit bug",
+      "title": "China\u2019s industrial profit growth slows to 3-month low in November as demand stays weak",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8706,
+      "score": -0.9702,
       "currencies": []
     },
     {
-      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9603,
+      "score": -0.9644,
       "currencies": []
     },
     {
-      "title": "China\u2019s lab-grown diamond boom, fading demand squeeze global industry",
+      "title": "Japanese education minister resigns over fundraising scandal",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8912,
+      "score": -0.9277,
       "currencies": []
     },
     {
-      "title": "Iraq puts security forces on highest alert after militia threat",
+      "title": "Investors eye Fed minutes to close out volatile US stocks year",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.4628,
+      "currencies": []
+    },
+    {
+      "title": "Israel central bank chief to step down nearly two years early",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.5595,
+      "currencies": []
+    },
+    {
+      "title": "US probed Susquehanna\u2019s copper trades, closed case, document shows",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Canada\u2019s Rogers Communications says cyber incident hit some internet, TV customers",
+      "title": "Maybank Singapore cyber incident leads to unauthorised transfers",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9528,
-      "currencies": []
-    },
-    {
-      "title": "Brazil\u2019s Lula to return to Davos after 20 years, push for multilateralism",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.5846,
-      "currencies": []
-    },
-    {
-      "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7846,
+      "score": -0.9501,
       "currencies": []
     }
   ],
