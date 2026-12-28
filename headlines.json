@@ -1,7 +1,40 @@
 {
   "headlines": [
     {
+      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "GBP/USD, GBP/AUD: Sterling Rally Faces a BoE Reality Check - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "GBP",
+        "USD",
+        "GBP",
+        "AUD"
+      ]
+    },
+    {
+      "title": "Forex Today: US launches attack on Cuba, Dollar preserves its strength - FXStreet",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.5231,
+      "currencies": []
+    },
+    {
+      "title": "Crypto Analytics Platform altFINS Extends AI Chart Patterns to US Stocks and Forex - TradingView",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -15,46 +48,24 @@
       "currencies": []
     },
     {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Yen hits five-month low as chip worries send investors to the dollar - PrimeXBT",
+      "title": "USD/JPY continues to test Tokyo's patience in thin holiday trading - investingLive",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.8665,
-      "currencies": []
+      "score": -0.7541,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
     },
     {
-      "title": "News by CNBC TV18 on TradingView, 2026-12-28 \u2014 cnbctv:0b19dcb2f094b:0 - TradingView",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Studying abroad? Hidden forex fees, ATM charges and rupee billing are draining Indian students\u2019 budgets\u2014how to beat them - Livemint",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "FX chart of the day: The euro is heading for its worst year in more than a decade - investingLive",
+      "title": "AUD/USD challenges 0.6500 as US\u2013China chip tensions weigh on the Aussie - PrimeXBT",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.9512,
-      "currencies": []
-    },
-    {
-      "title": "Rupee falls 9 paise to 93.10 against US dollar in early trade - The Economic Times",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8698,
-      "currencies": []
+      "score": -0.9197,
+      "currencies": [
+        "AUD",
+        "USD"
+      ]
     },
     {
       "title": "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets - Investing.com",
@@ -67,6 +78,13 @@
       ]
     },
     {
+      "title": "Sixteen FX brokers cleared to support Ghana\u2019s interbank forex in 2027 - Ghana Business News",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "IMF Urges Currency Flexibility as RBI Mounts Rupee Defense - Bloomberg.com",
       "source": "Google News",
       "label": "neutral",
@@ -74,73 +92,66 @@
       "currencies": []
     },
     {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
+      "title": "South Korea's foreign currency deposits hit record high for fifth month - The Star",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.8977,
+      "score": 0.9324,
       "currencies": []
     },
     {
-      "title": "Gold and Silver Price Forecast: Strong Dollar Adds to Selling Pressure - FXEmpire",
-      "source": "Google News",
+      "title": "Cuba strike market jitters likely to fade unless conflict widens, deVere CEO says",
+      "source": "Investing.com",
       "label": "bullish",
-      "score": 0.6965,
+      "score": 0.4466,
       "currencies": []
     },
     {
-      "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+      "title": "Polymarket bets preceded Cuba strikes, report says",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.942,
+      "score": -0.6432,
       "currencies": []
     },
     {
-      "title": "Why is Dolphin Drilling stock climbing today?",
+      "title": "US attack on Cuba pressures world stocks, lifts dollar",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9357,
+      "currencies": []
+    },
+    {
+      "title": "Coinbase says hackers exploited bug to steal corporate cash",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.6372,
+      "currencies": []
+    },
+    {
+      "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8366,
+      "currencies": []
+    },
+    {
+      "title": "Darden Restaurants officer sells $912,816 in common stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Why is Sam Chun Dang Pharm stock rallying today?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Why is Asaka Riken stock surging today?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Why is Cyient DLM stock crashing today?",
+      "title": "US strikes, Cuban airspace bans raise fears of regional flight delays",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8027,
+      "score": -0.9469,
       "currencies": []
     },
     {
-      "title": "Why is Olectra Greentech stock rallying today?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Why is Samsung Electronics stock sliding today?",
+      "title": "US FDA ends all COVID-19 medical device emergency use authorizations",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8979,
-      "currencies": []
-    },
-    {
-      "title": "Japan\u2019s education minister resigns amid fundraising scandal",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9193,
+      "score": -0.9092,
       "currencies": []
     }
   ],
