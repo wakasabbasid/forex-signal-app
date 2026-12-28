@@ -1,27 +1,59 @@
 {
   "headlines": [
     {
-      "title": "Best Forex Brokers for U.S. Traders \u2013 Practice First, Since Most Accounts Don\u2019t Profit - Money Crashers",
+      "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027? - Forex.com",
+      "title": "Risk-sensitive currencies slide on chip worries; yen on intervention watch - Zawya",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8824,
+      "currencies": []
+    },
+    {
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": [
-        "USD",
-        "JPY"
-      ]
+      "currencies": []
+    },
+    {
+      "title": "Yen hits five-month low as chip worries send investors to the dollar - PrimeXBT",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8665,
+      "currencies": []
+    },
+    {
+      "title": "News by CNBC TV18 on TradingView, 2026-12-28 \u2014 cnbctv:0b19dcb2f094b:0 - TradingView",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
     },
     {
       "title": "Studying abroad? Hidden forex fees, ATM charges and rupee billing are draining Indian students\u2019 budgets\u2014how to beat them - Livemint",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "FX chart of the day: The euro is heading for its worst year in more than a decade - investingLive",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9512,
+      "currencies": []
+    },
+    {
+      "title": "Rupee falls 9 paise to 93.10 against US dollar in early trade - The Economic Times",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8698,
       "currencies": []
     },
     {
@@ -49,104 +81,66 @@
       "currencies": []
     },
     {
-      "title": "Forex Today: US Dollar softens in subdued pre-Christmas trading - FXStreet",
+      "title": "Gold and Silver Price Forecast: Strong Dollar Adds to Selling Pressure - FXEmpire",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.7374,
+      "label": "bullish",
+      "score": 0.6965,
       "currencies": []
     },
     {
-      "title": "Forex Trading: CFDs on Major, Minor and Exotic Pairs - ThinkMarkets",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "India's forex reserves fall $1.17 billion to $700.87 billion as gold holdings decline - The Economic Times",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.969,
-      "currencies": []
-    },
-    {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "South Korea conducts rare forex intervention alongside Japan, source says - Reuters",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
+      "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8366,
+      "score": -0.942,
       "currencies": []
     },
     {
-      "title": "China\u2019s industrial profit growth slows to 3-month low in November as demand stays weak",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9702,
-      "currencies": []
-    },
-    {
-      "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9644,
-      "currencies": []
-    },
-    {
-      "title": "Japanese education minister resigns over fundraising scandal",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9277,
-      "currencies": []
-    },
-    {
-      "title": "Investors eye Fed minutes to close out volatile US stocks year",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.4628,
-      "currencies": []
-    },
-    {
-      "title": "Israel central bank chief to step down nearly two years early",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.5595,
-      "currencies": []
-    },
-    {
-      "title": "US probed Susquehanna\u2019s copper trades, closed case, document shows",
+      "title": "Why is Dolphin Drilling stock climbing today?",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Maybank Singapore cyber incident leads to unauthorised transfers",
+      "title": "Why is Sam Chun Dang Pharm stock rallying today?",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Why is Asaka Riken stock surging today?",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Why is Cyient DLM stock crashing today?",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9501,
+      "score": -0.8027,
+      "currencies": []
+    },
+    {
+      "title": "Why is Olectra Greentech stock rallying today?",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Why is Samsung Electronics stock sliding today?",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8979,
+      "currencies": []
+    },
+    {
+      "title": "Japan\u2019s education minister resigns amid fundraising scandal",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9193,
       "currencies": []
     }
   ],
