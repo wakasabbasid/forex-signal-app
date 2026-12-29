@@ -14,6 +14,30 @@
         "label": "neutral",
         "score": 0.0
       }
+    ],
+    "EUR/USD": [
+      {
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, USD/CAD, and Copper - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/CAD": [
+      {
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, USD/CAD, and Copper - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/CHF": [
+      {
+        "title": "What I Am Watching Today: EUR/USD, USD/CHF, USD/CAD, and Copper - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
     ]
   }
 }

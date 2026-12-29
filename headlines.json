@@ -15,27 +15,6 @@
       "currencies": []
     },
     {
-      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8393,
-      "currencies": []
-    },
-    {
-      "title": "NBE earmarks $840 million for third-quarter forex auctions - CapitalEthiopia",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger - investingLive",
       "source": "Google News",
       "label": "neutral",
@@ -46,7 +25,28 @@
       ]
     },
     {
-      "title": "News by CNBC TV18 on TradingView, 2026-12-29 \u2014 cnbctv:f7e8c905a094b:0 - TradingView",
+      "title": "Strategists downplay yen intervention risk despite weakness - The Japan Times",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.6791,
+      "currencies": []
+    },
+    {
+      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "NBE earmarks $840 million for third-quarter forex auctions - CapitalEthiopia",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -60,87 +60,94 @@
       "currencies": []
     },
     {
-      "title": "Grayscale\u2019s ETHE accounts for the entire $9.7 million outflow from US spot Ether ETFs - PrimeXBT",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Asia FX: Yen holds near five-month low as dollar firms amid geopolitical tensions - Investing.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9106,
-      "currencies": []
-    },
-    {
-      "title": "Forex Today: US launches attack on Cuba, Dollar preserves its strength - FXStreet",
+      "title": "Bitcoin Tops One Million Daily Transactions for the First Time - PrimeXBT",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.5231,
+      "score": 0.5426,
       "currencies": []
     },
     {
-      "title": "US Dollar Forecast: Are the US Strikes on Cuba a Non-Event? - Forex.com",
+      "title": "News by CNBC TV18 on TradingView, 2026-12-29 \u2014 cnbctv:f7e8c905a094b:0 - TradingView",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Telsey visits sporting goods stores ahead of Christmas holiday",
+      "title": "IMF Urges Currency Flexibility as RBI Mounts Rupee Defense - Bloomberg.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "What I Am Watching Today: EUR/USD, USD/CHF, USD/CAD, and Copper - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD",
+        "USD",
+        "CHF",
+        "USD",
+        "CAD"
+      ]
+    },
+    {
+      "title": "SEI Investments executive Sneha Shah sells $71,193 in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "SpaceX stock rating reiterated by TD Cowen after Starship Flight 16 success",
+      "title": "Factbox-Airlines suspend flights to Cuba following US military strikes",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9404,
+      "currencies": []
+    },
+    {
+      "title": "Evolus stock rises after FDA approves Evolysse Sculpt filler, BTIG and Stifel comment",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.8098,
+      "currencies": []
+    },
+    {
+      "title": "Jefferies cuts ABUS price target to $4.75 after court ruling",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.7516,
+      "currencies": []
+    },
+    {
+      "title": "US FDA issues third warning to Medline over manufacturing quality violations",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.946,
+      "currencies": []
+    },
+    {
+      "title": "For most Cubans, day-to-day survival remains the priority",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Oppenheimer reiterates Compass Pathways stock Outperform on FDA NDA acceptance",
+      "title": "Why is Cboe Global Markets stock climbing today?",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.949,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "ExxonMobil stock price target cut to $189 by TD Cowen on crack spreads",
+      "title": "Inuvo extends expiration dates for investor warrants in private placement",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9006,
-      "currencies": []
-    },
-    {
-      "title": "Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.969,
-      "currencies": []
-    },
-    {
-      "title": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8448,
-      "currencies": []
-    },
-    {
-      "title": "Jefferies comments as CXMT removed from US military list on technicality, not policy shift",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.6884,
-      "currencies": []
-    },
-    {
-      "title": "Chime Financial stock rating cut by Texas Capital on valuation reset",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8703,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],
