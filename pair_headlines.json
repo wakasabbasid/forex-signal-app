@@ -3,30 +3,16 @@
   "pairs": {
     "USD/JPY": [
       {
-        "title": "USD/JPY continues to test Tokyo's patience in thin holiday trading - investingLive",
+        "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger - investingLive",
         "source": "Google News",
-        "label": "bearish",
-        "score": -0.7541
-      },
-      {
-        "title": "PBOC sets USD/ CNY reference rate for today at 6.7002 (vs. estimate at 6.6821)",
-        "source": "ForexLive",
         "label": "neutral",
         "score": 0.0
       },
       {
-        "title": "PBOC is expected to set the USD/CNY reference rate at 6.6821 \u2013 Reuters estimate",
+        "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger",
         "source": "ForexLive",
         "label": "neutral",
         "score": 0.0
-      }
-    ],
-    "AUD/USD": [
-      {
-        "title": "AUD/USD challenges 0.6500 as US\u2013China chip tensions weigh on the Aussie - PrimeXBT",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.9197
       }
     ]
   }

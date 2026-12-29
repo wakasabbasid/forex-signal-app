@@ -1,7 +1,14 @@
 {
   "headlines": [
     {
-      "title": "US Dollar Forecast: Are the US Strikes on Cuba a Non-Event? - Forex.com",
+      "title": "Forex Today: Major currency pairs stabilize following Monday's choppy action - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8469,
+      "currencies": []
+    },
+    {
+      "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -15,54 +22,6 @@
       "currencies": []
     },
     {
-      "title": "Forex Today: US launches attack on Cuba, Dollar preserves its strength - FXStreet",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.5231,
-      "currencies": []
-    },
-    {
-      "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Crypto Analytics Platform altFINS Extends AI Chart Patterns to US Stocks and Forex - TradingView",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "USD/JPY continues to test Tokyo's patience in thin holiday trading - investingLive",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7541,
-      "currencies": [
-        "USD",
-        "JPY"
-      ]
-    },
-    {
-      "title": "Risk-sensitive currencies slide on chip worries; yen on intervention watch - Zawya",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8824,
-      "currencies": []
-    },
-    {
-      "title": "AUD/USD challenges 0.6500 as US\u2013China chip tensions weigh on the Aussie - PrimeXBT",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9197,
-      "currencies": [
-        "AUD",
-        "USD"
-      ]
-    },
-    {
       "title": "Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com",
       "source": "Google News",
       "label": "bearish",
@@ -70,80 +29,118 @@
       "currencies": []
     },
     {
-      "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite - Investing.com",
+      "title": "NBE earmarks $840 million for third-quarter forex auctions - CapitalEthiopia",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "IMF Urges Currency Flexibility as RBI Mounts Rupee Defense - Bloomberg.com",
+      "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger - investingLive",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "News by CNBC TV18 on TradingView, 2026-12-29 \u2014 cnbctv:f7e8c905a094b:0 - TradingView",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Forex Today: US Dollar extends rally ahead of US Consumer Confidence - FXStreet",
+      "title": "Dollar pauses after rally as investors take Cuba strike in stride - Zawya",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.5023,
+      "currencies": []
+    },
+    {
+      "title": "Grayscale\u2019s ETHE accounts for the entire $9.7 million outflow from US spot Ether ETFs - PrimeXBT",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Asia FX: Yen holds near five-month low as dollar firms amid geopolitical tensions - Investing.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9106,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US launches attack on Cuba, Dollar preserves its strength - FXStreet",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.8423,
+      "score": 0.5231,
       "currencies": []
     },
     {
-      "title": "Navan CEO Ariel Cohen sells $1.47 million in stock",
+      "title": "US Dollar Forecast: Are the US Strikes on Cuba a Non-Event? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Telsey visits sporting goods stores ahead of Christmas holiday",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Standard Chartered hit by second online banking outage in Asia this month",
+      "title": "SpaceX stock rating reiterated by TD Cowen after Starship Flight 16 success",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Oppenheimer reiterates Compass Pathways stock Outperform on FDA NDA acceptance",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9659,
+      "score": -0.949,
       "currencies": []
     },
     {
-      "title": "Gold edges higher amid geopolitical risks, but Fed hike bets cap upside",
+      "title": "ExxonMobil stock price target cut to $189 by TD Cowen on crack spreads",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.5396,
+      "score": -0.9006,
       "currencies": []
     },
     {
-      "title": "Oil edges up as Hormuz attacks stoke supply concern",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9035,
-      "currencies": []
-    },
-    {
-      "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+      "title": "Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9199,
+      "score": -0.969,
       "currencies": []
     },
     {
-      "title": "Cadiz CEO Susan P. Kennedy sells $102,549 in common stock",
+      "title": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.8448,
       "currencies": []
     },
     {
-      "title": "UK watchdog tells consumers not to share bank details with AI agents",
+      "title": "Jefferies comments as CXMT removed from US military list on technicality, not policy shift",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.6884,
       "currencies": []
     },
     {
-      "title": "NEXTDC rejects Goodman, Digital Realty plan over control concerns",
+      "title": "Chime Financial stock rating cut by Texas Capital on valuation reset",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.8703,
       "currencies": []
     }
   ],
