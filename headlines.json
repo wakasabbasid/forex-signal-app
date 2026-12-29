@@ -1,10 +1,24 @@
 {
   "headlines": [
     {
+      "title": "US Dollar Forecast: Are the US Strikes on Cuba a Non-Event? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: US launches attack on Cuba, Dollar preserves its strength - FXStreet",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.5231,
       "currencies": []
     },
     {
@@ -15,36 +29,10 @@
       "currencies": []
     },
     {
-      "title": "GBP/USD, GBP/AUD: Sterling Rally Faces a BoE Reality Check - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "GBP",
-        "USD",
-        "GBP",
-        "AUD"
-      ]
-    },
-    {
-      "title": "Forex Today: US launches attack on Cuba, Dollar preserves its strength - FXStreet",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.5231,
-      "currencies": []
-    },
-    {
       "title": "Crypto Analytics Platform altFINS Extends AI Chart Patterns to US Stocks and Forex - TradingView",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Risk-sensitive currencies slide on chip worries; yen on intervention watch - Zawya",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8824,
       "currencies": []
     },
     {
@@ -58,6 +46,13 @@
       ]
     },
     {
+      "title": "Risk-sensitive currencies slide on chip worries; yen on intervention watch - Zawya",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8824,
+      "currencies": []
+    },
+    {
       "title": "AUD/USD challenges 0.6500 as US\u2013China chip tensions weigh on the Aussie - PrimeXBT",
       "source": "Google News",
       "label": "bearish",
@@ -68,17 +63,14 @@
       ]
     },
     {
-      "title": "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets - Investing.com",
+      "title": "Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD",
-        "JPY"
-      ]
+      "label": "bearish",
+      "score": -0.8393,
+      "currencies": []
     },
     {
-      "title": "Sixteen FX brokers cleared to support Ghana\u2019s interbank forex in 2027 - Ghana Business News",
+      "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite - Investing.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -92,66 +84,66 @@
       "currencies": []
     },
     {
-      "title": "South Korea's foreign currency deposits hit record high for fifth month - The Star",
+      "title": "Forex Today: US Dollar extends rally ahead of US Consumer Confidence - FXStreet",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.9324,
+      "score": 0.8423,
       "currencies": []
     },
     {
-      "title": "Cuba strike market jitters likely to fade unless conflict widens, deVere CEO says",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.4466,
-      "currencies": []
-    },
-    {
-      "title": "Polymarket bets preceded Cuba strikes, report says",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.6432,
-      "currencies": []
-    },
-    {
-      "title": "US attack on Cuba pressures world stocks, lifts dollar",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9357,
-      "currencies": []
-    },
-    {
-      "title": "Coinbase says hackers exploited bug to steal corporate cash",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.6372,
-      "currencies": []
-    },
-    {
-      "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8366,
-      "currencies": []
-    },
-    {
-      "title": "Darden Restaurants officer sells $912,816 in common stock",
+      "title": "Navan CEO Ariel Cohen sells $1.47 million in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "US strikes, Cuban airspace bans raise fears of regional flight delays",
+      "title": "Standard Chartered hit by second online banking outage in Asia this month",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9469,
+      "score": -0.9659,
       "currencies": []
     },
     {
-      "title": "US FDA ends all COVID-19 medical device emergency use authorizations",
+      "title": "Gold edges higher amid geopolitical risks, but Fed hike bets cap upside",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9092,
+      "score": -0.5396,
+      "currencies": []
+    },
+    {
+      "title": "Oil edges up as Hormuz attacks stoke supply concern",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9035,
+      "currencies": []
+    },
+    {
+      "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9199,
+      "currencies": []
+    },
+    {
+      "title": "Cadiz CEO Susan P. Kennedy sells $102,549 in common stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "UK watchdog tells consumers not to share bank details with AI agents",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "NEXTDC rejects Goodman, Digital Realty plan over control concerns",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],

@@ -1,28 +1,6 @@
 {
   "run_id": 1,
   "pairs": {
-    "GBP/USD": [
-      {
-        "title": "GBP/USD, GBP/AUD: Sterling Rally Faces a BoE Reality Check - Forex.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "AUD/USD": [
-      {
-        "title": "GBP/USD, GBP/AUD: Sterling Rally Faces a BoE Reality Check - Forex.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "AUD/USD challenges 0.6500 as US\u2013China chip tensions weigh on the Aussie - PrimeXBT",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.9197
-      }
-    ],
     "USD/JPY": [
       {
         "title": "USD/JPY continues to test Tokyo's patience in thin holiday trading - investingLive",
@@ -31,16 +9,24 @@
         "score": -0.7541
       },
       {
-        "title": "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets - Investing.com",
-        "source": "Google News",
+        "title": "PBOC sets USD/ CNY reference rate for today at 6.7002 (vs. estimate at 6.6821)",
+        "source": "ForexLive",
         "label": "neutral",
         "score": 0.0
       },
       {
-        "title": "USD/JPY continues to test Tokyo's patience in thin holiday trading",
+        "title": "PBOC is expected to set the USD/CNY reference rate at 6.6821 \u2013 Reuters estimate",
         "source": "ForexLive",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "AUD/USD": [
+      {
+        "title": "AUD/USD challenges 0.6500 as US\u2013China chip tensions weigh on the Aussie - PrimeXBT",
+        "source": "Google News",
         "label": "bearish",
-        "score": -0.5014
+        "score": -0.9197
       }
     ]
   }
