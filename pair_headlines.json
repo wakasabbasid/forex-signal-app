@@ -23,24 +23,6 @@
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      },
-      {
-        "title": "USD/MXN Analysis: What Happened to the Super Peso? - Forex.com",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "Core & Main stock hits 52-week low at 36.98 USD",
-        "source": "Investing.com",
-        "label": "bearish",
-        "score": -0.952
-      },
-      {
-        "title": "Appian stock reaches 52-week high at 58.88 USD",
-        "source": "Investing.com",
-        "label": "bullish",
-        "score": 0.4847
       }
     ],
     "USD/CAD": [

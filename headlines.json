@@ -1,13 +1,6 @@
 {
   "headlines": [
     {
-      "title": "Forex Today: Major currency pairs stabilize following Monday's choppy action - FXStreet",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8469,
-      "currencies": []
-    },
-    {
       "title": "Currencies, Commodities, and Indices: Scenarios Heading Into 2027 - Forex.com",
       "source": "Google News",
       "label": "neutral",
@@ -15,10 +8,10 @@
       "currencies": []
     },
     {
-      "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
+      "title": "Forex Today: Major currency pairs stabilize following Monday's choppy action - FXStreet",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.8469,
       "currencies": []
     },
     {
@@ -26,34 +19,6 @@
       "source": "Google News",
       "label": "bearish",
       "score": -0.9457,
-      "currencies": []
-    },
-    {
-      "title": "Yen\u2019s sudden spike puts traders on alert for intervention - The Japan Times",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.4331,
-      "currencies": []
-    },
-    {
-      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Yen nears intervention levels as dollar heads for its strongest year in over a decade - PrimeXBT",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.5076,
-      "currencies": []
-    },
-    {
-      "title": "The US Dollar Picked Its Worst Month for a 21-Month High - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8068,
       "currencies": []
     },
     {
@@ -73,6 +38,48 @@
       ]
     },
     {
+      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Gold in 2026: From Record Highs to a Year of Weakness - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: King Dollar reigns as Fed signals more rate hikes - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.6075,
+      "currencies": []
+    },
+    {
+      "title": "The Dollar\u2019s New High Is Right Below Its 61.8% Retracement - FXEmpire",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7254,
+      "currencies": []
+    },
+    {
+      "title": "Top 10 Strongest Currencies in the World in 2026 - LiteFinance",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "The US Dollar Picked Its Worst Month for a 21-Month High - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8068,
+      "currencies": []
+    },
+    {
       "title": "Forex Today: US launches attack on Cuba, Dollar preserves its strength - FXStreet",
       "source": "Google News",
       "label": "bullish",
@@ -80,77 +87,66 @@
       "currencies": []
     },
     {
-      "title": "USD/MXN Analysis: What Happened to the Super Peso? - Forex.com",
+      "title": "FOMC Minutes Preview: How Many Fed Members Back a January Hike? - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
-      "title": "Forex Today: US Dollar Index holds near 22-month high ahead of FOMC Minutes - FXStreet",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8453,
       "currencies": []
     },
     {
-      "title": "SpaceX shares fall after report it used Anthropic\u2019s AI to train Grok",
+      "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.98%",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9394,
+      "score": -0.9685,
       "currencies": []
     },
     {
-      "title": "EHang stock rises after receiving first eVTOL operator cert abroad",
+      "title": "Universal Insurance CEO sells $2.24M in shares",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.7518,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Aptera Motors stock falls after $10M share offering at discount",
+      "title": "Blend Labs head Nima Ghamsari sells $23,271 in company stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "DexCom officer Sadie Stern sells $209,355 in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.7894,
+      "score": -0.9666,
       "currencies": []
     },
     {
-      "title": "Core & Main stock hits 52-week low at 36.98 USD",
+      "title": "Vitesse Energy CFO buys $131,700 in common stock",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.952,
-      "currencies": [
-        "USD"
-      ]
-    },
-    {
-      "title": "Greece stocks higher at close of trade; Athens General Composite up 0.07%",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9414,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Wall Street turns lower amid small moves as investors look ahead to Fed minutes",
+      "title": "Core Scientific officer sells $114,600 in company stock",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8696,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
+      "title": "Apnimed adopts excise tax gross-up plan and updates code of ethics",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9354,
-      "currencies": []
-    },
-    {
-      "title": "Ameris Bancorp stock hits 52-week low at $68.08",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9617,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],
