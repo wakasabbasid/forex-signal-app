@@ -7,12 +7,6 @@
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
-      },
-      {
-        "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger",
-        "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
       }
     ],
     "EUR/USD": [

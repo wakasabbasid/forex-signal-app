@@ -1,17 +1,17 @@
 {
   "headlines": [
     {
-      "title": "Forex Today: Major currency pairs stabilize following Monday's choppy action - FXStreet",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8469,
-      "currencies": []
-    },
-    {
       "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: Major currency pairs stabilize following Monday's choppy action - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8469,
       "currencies": []
     },
     {
@@ -25,14 +25,7 @@
       ]
     },
     {
-      "title": "Strategists downplay yen intervention risk despite weakness - The Japan Times",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6791,
-      "currencies": []
-    },
-    {
-      "title": "Forex Trading | Trade Forex | FX Trading | Currency Trading | FX Markets | FOREX.com Australia - Forex.com",
+      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -46,31 +39,31 @@
       "currencies": []
     },
     {
-      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
+      "title": "US Dollar Forecast: Are the US Strikes on Cuba a Non-Event? - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Dollar pauses after rally as investors take Cuba strike in stride - Zawya",
+      "title": "The Decline in Foreign Demand for US Treasuries - Forex Factory",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.5023,
+      "score": -0.9481,
       "currencies": []
     },
     {
-      "title": "Bitcoin Tops One Million Daily Transactions for the First Time - PrimeXBT",
+      "title": "Bitcoin supply aged six to 12 months fell by nearly 585,000 BTC in 30 days - PrimeXBT",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9738,
+      "currencies": []
+    },
+    {
+      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.5426,
-      "currencies": []
-    },
-    {
-      "title": "News by CNBC TV18 on TradingView, 2026-12-29 \u2014 cnbctv:f7e8c905a094b:0 - TradingView",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "score": 0.8977,
       "currencies": []
     },
     {
@@ -78,6 +71,13 @@
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Today: Euro and Pound hit fresh 2026 lows ahead of Fed minutes - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9287,
       "currencies": []
     },
     {
@@ -95,56 +95,56 @@
       ]
     },
     {
-      "title": "SEI Investments executive Sneha Shah sells $71,193 in stock",
+      "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8889,
+      "currencies": []
+    },
+    {
+      "title": "Dorman Products director Steven L. Berman sells $784,989 in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Factbox-Airlines suspend flights to Cuba following US military strikes",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9404,
-      "currencies": []
-    },
-    {
-      "title": "Evolus stock rises after FDA approves Evolysse Sculpt filler, BTIG and Stifel comment",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.8098,
-      "currencies": []
-    },
-    {
-      "title": "Jefferies cuts ABUS price target to $4.75 after court ruling",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7516,
-      "currencies": []
-    },
-    {
-      "title": "US FDA issues third warning to Medline over manufacturing quality violations",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.946,
-      "currencies": []
-    },
-    {
-      "title": "For most Cubans, day-to-day survival remains the priority",
+      "title": "Empire Petroleum director acquires $16,542 in stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Why is Cboe Global Markets stock climbing today?",
+      "title": "Nicholas S. Schorsch sells $3.64M of Global Net Lease stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Inuvo extends expiration dates for investor warrants in private placement",
+      "title": "Star Equity Holdings CEO sells $11,770 in preferred stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Pagaya Technologies CFO sells $8,496 in class A shares",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Oruka Therapeutics COO Laura Sandler sells $1.05M in stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Pagaya president Sanjiv Das sells $205,862 in company stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
