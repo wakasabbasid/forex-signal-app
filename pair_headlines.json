@@ -7,27 +7,31 @@
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
+      },
+      {
+        "title": "PBOC sets USD/ CNY reference rate for today at 6.6998 (vs. estimate at 6.6802)",
+        "source": "ForexLive",
+        "label": "neutral",
+        "score": 0.0
       }
     ],
     "EUR/USD": [
       {
-        "title": "What I Am Watching Today: EUR/USD, USD/CHF, USD/CAD, and Copper - FXEmpire",
+        "title": "US Dollar Price Forecast: DXY Presses 106.84 Before Fed Minutes; EUR/USD, GBP/USD Slide - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
       }
     ],
-    "USD/CAD": [
+    "GBP/USD": [
       {
-        "title": "What I Am Watching Today: EUR/USD, USD/CHF, USD/CAD, and Copper - FXEmpire",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "USD/CHF": [
-      {
-        "title": "What I Am Watching Today: EUR/USD, USD/CHF, USD/CAD, and Copper - FXEmpire",
+        "title": "US Dollar Price Forecast: DXY Presses 106.84 Before Fed Minutes; EUR/USD, GBP/USD Slide - FXEmpire",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0

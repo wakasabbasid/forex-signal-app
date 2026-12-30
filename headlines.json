@@ -15,16 +15,6 @@
       "currencies": []
     },
     {
-      "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger - investingLive",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD",
-        "JPY"
-      ]
-    },
-    {
       "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
       "source": "Google News",
       "label": "neutral",
@@ -32,10 +22,10 @@
       "currencies": []
     },
     {
-      "title": "NBE earmarks $840 million for third-quarter forex auctions - CapitalEthiopia",
+      "title": "India's Rupee Slips As A Stronger Dollar Weighs - Finimize",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9463,
       "currencies": []
     },
     {
@@ -46,17 +36,27 @@
       "currencies": []
     },
     {
-      "title": "The Decline in Foreign Demand for US Treasuries - Forex Factory",
+      "title": "Gold edges up to $3,565 after two-day slide as investors await Fed minutes - PrimeXBT",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.9481,
+      "label": "bullish",
+      "score": 0.7428,
       "currencies": []
     },
     {
-      "title": "Bitcoin supply aged six to 12 months fell by nearly 585,000 BTC in 30 days - PrimeXBT",
+      "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger - investingLive",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.9738,
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "Forex Today: US Dollar Index holds near 22-month high ahead of FOMC Minutes - FXStreet",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8453,
       "currencies": []
     },
     {
@@ -74,80 +74,81 @@
       "currencies": []
     },
     {
-      "title": "Forex Today: Euro and Pound hit fresh 2026 lows ahead of Fed minutes - FXStreet",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9287,
-      "currencies": []
-    },
-    {
-      "title": "What I Am Watching Today: EUR/USD, USD/CHF, USD/CAD, and Copper - FXEmpire",
+      "title": "US Dollar Price Forecast: DXY Presses 106.84 Before Fed Minutes; EUR/USD, GBP/USD Slide - FXEmpire",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
         "EUR",
         "USD",
-        "USD",
-        "CHF",
-        "USD",
-        "CAD"
+        "GBP",
+        "USD"
       ]
     },
     {
-      "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+      "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.8568,
+      "currencies": []
+    },
+    {
+      "title": "Oil falls more than 1% as investors shrug off recent attacks",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.8889,
+      "score": -0.859,
       "currencies": []
     },
     {
-      "title": "Dorman Products director Steven L. Berman sells $784,989 in stock",
+      "title": "Hochschild delays Monte do Carmo investment decision to H2 2027",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Empire Petroleum director acquires $16,542 in stock",
+      "title": "Reckitt to pay up to $425 million to settle major US baby formula claims",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.6032,
+      "currencies": []
+    },
+    {
+      "title": "Reckitt settles 80% of Mead Johnson NEC claims for $425M",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Nicholas S. Schorsch sells $3.64M of Global Net Lease stock",
+      "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Star Equity Holdings CEO sells $11,770 in preferred stock",
+      "title": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.6318,
       "currencies": []
     },
     {
-      "title": "Pagaya Technologies CFO sells $8,496 in class A shares",
+      "title": "South Korea blocks Naver\u2019s $11 billion takeover of crypto exchange operator",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Oruka Therapeutics COO Laura Sandler sells $1.05M in stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Pagaya president Sanjiv Das sells $205,862 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.7581,
       "currencies": []
     }
   ],
