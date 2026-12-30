@@ -1,6 +1,20 @@
 {
   "headlines": [
     {
+      "title": "Forex Today: Major currency pairs stabilize following Monday's choppy action - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8469,
+      "currencies": []
+    },
+    {
+      "title": "Currencies, Commodities, and Indices: Scenarios Heading Into 2027 - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Forex Technical Analysis \u2014 Live Buy & Sell Summary - FXEmpire",
       "source": "Google News",
       "label": "neutral",
@@ -8,10 +22,17 @@
       "currencies": []
     },
     {
-      "title": "Forex Today: Major currency pairs stabilize following Monday's choppy action - FXStreet",
+      "title": "Delayed IMF programme could undermine Ugandan shilling stability, central bank says - Reuters",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.8469,
+      "score": -0.9457,
+      "currencies": []
+    },
+    {
+      "title": "Yen\u2019s sudden spike puts traders on alert for intervention - The Japan Times",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.4331,
       "currencies": []
     },
     {
@@ -22,34 +43,49 @@
       "currencies": []
     },
     {
-      "title": "India's Rupee Slips As A Stronger Dollar Weighs - Finimize",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9463,
-      "currencies": []
-    },
-    {
-      "title": "US Dollar Forecast: Are the US Strikes on Cuba a Non-Event? - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Gold edges up to $3,565 after two-day slide as investors await Fed minutes - PrimeXBT",
+      "title": "Yen nears intervention levels as dollar heads for its strongest year in over a decade - PrimeXBT",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.7428,
+      "score": 0.5076,
       "currencies": []
     },
     {
-      "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger - investingLive",
+      "title": "The US Dollar Picked Its Worst Month for a 21-Month High - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8068,
+      "currencies": []
+    },
+    {
+      "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": [
         "USD",
-        "JPY"
+        "JPY",
+        "EUR",
+        "USD",
+        "USD",
+        "CAD",
+        "GBP",
+        "CHF"
+      ]
+    },
+    {
+      "title": "Forex Today: US launches attack on Cuba, Dollar preserves its strength - FXStreet",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.5231,
+      "currencies": []
+    },
+    {
+      "title": "USD/MXN Analysis: What Happened to the Super Peso? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "USD"
       ]
     },
     {
@@ -60,95 +96,61 @@
       "currencies": []
     },
     {
-      "title": "India draws a bumper $136 billion in forex inflows, bolstering rupee defence - Reuters",
-      "source": "Google News",
+      "title": "SpaceX shares fall after report it used Anthropic\u2019s AI to train Grok",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9394,
+      "currencies": []
+    },
+    {
+      "title": "EHang stock rises after receiving first eVTOL operator cert abroad",
+      "source": "Investing.com",
       "label": "bullish",
-      "score": 0.8977,
+      "score": 0.7518,
       "currencies": []
     },
     {
-      "title": "IMF Urges Currency Flexibility as RBI Mounts Rupee Defense - Bloomberg.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "title": "Aptera Motors stock falls after $10M share offering at discount",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.7894,
       "currencies": []
     },
     {
-      "title": "US Dollar Price Forecast: DXY Presses 106.84 Before Fed Minutes; EUR/USD, GBP/USD Slide - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "title": "Core & Main stock hits 52-week low at 36.98 USD",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.952,
       "currencies": [
-        "EUR",
-        "USD",
-        "GBP",
         "USD"
       ]
     },
     {
-      "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+      "title": "Greece stocks higher at close of trade; Athens General Composite up 0.07%",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.8568,
+      "score": 0.9414,
       "currencies": []
     },
     {
-      "title": "Oil falls more than 1% as investors shrug off recent attacks",
+      "title": "Wall Street turns lower amid small moves as investors look ahead to Fed minutes",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.859,
+      "score": -0.8696,
       "currencies": []
     },
     {
-      "title": "Hochschild delays Monte do Carmo investment decision to H2 2027",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Reckitt to pay up to $425 million to settle major US baby formula claims",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.6032,
-      "currencies": []
-    },
-    {
-      "title": "Reckitt settles 80% of Mead Johnson NEC claims for $425M",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.6318,
-      "currencies": []
-    },
-    {
-      "title": "South Korea blocks Naver\u2019s $11 billion takeover of crypto exchange operator",
+      "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.7581,
+      "score": -0.9354,
+      "currencies": []
+    },
+    {
+      "title": "Ameris Bancorp stock hits 52-week low at $68.08",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9617,
       "currencies": []
     }
   ],

@@ -1,29 +1,9 @@
 {
   "run_id": 1,
   "pairs": {
-    "USD/JPY": [
-      {
-        "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger - investingLive",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "PBOC sets USD/ CNY reference rate for today at 6.6998 (vs. estimate at 6.6802)",
-        "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
     "EUR/USD": [
       {
-        "title": "US Dollar Price Forecast: DXY Presses 106.84 Before Fed Minutes; EUR/USD, GBP/USD Slide - FXEmpire",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "EUR/USD forecast: Currency Pair of the Week | November 23, 2026 - Forex.com",
+        "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
@@ -31,7 +11,49 @@
     ],
     "GBP/USD": [
       {
-        "title": "US Dollar Price Forecast: DXY Presses 106.84 Before Fed Minutes; EUR/USD, GBP/USD Slide - FXEmpire",
+        "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/JPY": [
+      {
+        "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "USD/MXN Analysis: What Happened to the Super Peso? - Forex.com",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      },
+      {
+        "title": "Core & Main stock hits 52-week low at 36.98 USD",
+        "source": "Investing.com",
+        "label": "bearish",
+        "score": -0.952
+      },
+      {
+        "title": "Appian stock reaches 52-week high at 58.88 USD",
+        "source": "Investing.com",
+        "label": "bullish",
+        "score": 0.4847
+      }
+    ],
+    "USD/CAD": [
+      {
+        "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "USD/CHF": [
+      {
+        "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
         "source": "Google News",
         "label": "neutral",
         "score": 0.0
