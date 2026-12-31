@@ -1,6 +1,13 @@
 {
   "headlines": [
     {
+      "title": "Official exchange rates on selected date | Bank of Russia - \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u0411\u0430\u043d\u043a \u0420\u043e\u0441\u0441\u0438\u0438",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "SNB Sells 13 Million Francs in Foreign Currency in Q3 2026 - Global Banking & Finance Review",
       "source": "Google News",
       "label": "neutral",
@@ -22,61 +29,40 @@
       "currencies": []
     },
     {
-      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "title": "Dollar heads for best year since 2015 - Reuters",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "US Dollar Price Forecast: DXY Tests 107.09 as EUR/USD, GBP/USD Slide After Fed Minutes - FXEmpire",
+      "title": "Analysis-Dollar may wrong-foot bears again in 2027, investors say - Yahoo Finance",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.9485,
+      "score": -0.7103,
+      "currencies": []
+    },
+    {
+      "title": "Breaking down the dollar\u2019s future as the world\u2019s leading currency - Investing.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "What I Am Watching Today: EUR/USD, USD/ZAR, USD/MXN, and Copper - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": [
         "EUR",
         "USD",
-        "GBP",
+        "USD",
         "USD"
       ]
     },
     {
       "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention - Investing.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6073,
-      "currencies": []
-    },
-    {
-      "title": "Rupee falls 14 paise to 93.85 against US dollar amid crude oil surge - The New Indian Express",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.8593,
-      "currencies": []
-    },
-    {
-      "title": "Gold in 2026: From Record Highs to a Year of Weakness - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Forex Today: King Dollar reigns as Fed signals more rate hikes - FXStreet",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6075,
-      "currencies": []
-    },
-    {
-      "title": "Top 10 Strongest Currencies in the World in 2026 - LiteFinance",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -90,59 +76,75 @@
       "currencies": []
     },
     {
-      "title": "Trump hits refined copper imports with 15% import tariff",
-      "source": "Investing.com",
+      "title": "Silver (XAG) Forecast: Silver Rally Defies Stronger Dollar and Higher Yields - FXEmpire",
+      "source": "Google News",
       "label": "bullish",
-      "score": 0.6422,
+      "score": 0.8481,
       "currencies": []
     },
     {
-      "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.5541,
+      "title": "Forex Today: King Dollar reigns as Fed signals more rate hikes - FXStreet",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.6075,
       "currencies": []
     },
     {
-      "title": "Reaction to US imposing import tariffs on refined copper",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "European stocks set for fourth straight annual gain",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.4825,
-      "currencies": []
-    },
-    {
-      "title": "Why is Rubrik stock surging today?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Why is Cloudflare stock rallying today?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Why is Palo Alto Networks stock climbing today?",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Sterling today: Pound heads for worst year since 2022 as dollar dominates",
+      "title": "US sugar consumers worry about higher prices from proposed tariff increase",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9665,
+      "score": -0.9328,
+      "currencies": []
+    },
+    {
+      "title": "Fed injects $20.5B in repo facility ahead of year-end",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "China passes financial sector law to tighten oversight, protect investors",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.7354,
+      "currencies": []
+    },
+    {
+      "title": "GordonMD buys $199,205 in Pyxis Oncology stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Hackers breached Datadog system and accessed partner data, The Information reports",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.7513,
+      "currencies": []
+    },
+    {
+      "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8711,
+      "currencies": []
+    },
+    {
+      "title": "Buckle stock hits 52-week low at 37.85 USD",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9505,
+      "currencies": [
+        "USD"
+      ]
+    },
+    {
+      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     }
   ],

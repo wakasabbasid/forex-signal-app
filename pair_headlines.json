@@ -3,10 +3,10 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "US Dollar Price Forecast: DXY Tests 107.09 as EUR/USD, GBP/USD Slide After Fed Minutes - FXEmpire",
+        "title": "What I Am Watching Today: EUR/USD, USD/ZAR, USD/MXN, and Copper - FXEmpire",
         "source": "Google News",
-        "label": "bearish",
-        "score": -0.9485
+        "label": "neutral",
+        "score": 0.0
       },
       {
         "title": "Chart of the day: EUR/USD just can't catch a break as 1.0500 looms",
@@ -15,20 +15,12 @@
         "score": -0.9298
       }
     ],
-    "GBP/USD": [
-      {
-        "title": "US Dollar Price Forecast: DXY Tests 107.09 as EUR/USD, GBP/USD Slide After Fed Minutes - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.9485
-      }
-    ],
     "USD/JPY": [
       {
-        "title": "PBOC sets USD/ CNY reference rate for today at 6.6988 (vs. estimate at 6.6659)",
-        "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
+        "title": "Buckle stock hits 52-week low at 37.85 USD",
+        "source": "Investing.com",
+        "label": "bearish",
+        "score": -0.9505
       }
     ]
   }

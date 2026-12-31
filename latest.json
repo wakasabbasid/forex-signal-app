@@ -3,25 +3,19 @@
   "engine": "finbert",
   "headline_count": 46,
   "source_count": 4,
-  "created_at": "2026-12-31T10:21:30.899395+00:00",
+  "created_at": "2026-12-31T18:30:41.019423+00:00",
   "signals": [
     {
-      "pair": "GBP/USD",
+      "pair": "USD/JPY",
       "signal": "SELL",
-      "avg_score": -0.9485,
+      "avg_score": -0.9505,
       "headline_count": 1
     },
     {
       "pair": "EUR/USD",
       "signal": "SELL",
-      "avg_score": -0.9392,
+      "avg_score": -0.4649,
       "headline_count": 2
-    },
-    {
-      "pair": "USD/JPY",
-      "signal": "HOLD",
-      "avg_score": 0.0,
-      "headline_count": 1
     }
   ]
 }
