@@ -15,10 +15,24 @@
       "currencies": []
     },
     {
+      "title": "Forex Market Live Trading Charts - CoinCodex",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Delayed IMF programme could undermine Ugandan shilling stability, central bank says - Reuters",
       "source": "Google News",
       "label": "bearish",
       "score": -0.9457,
+      "currencies": []
+    },
+    {
+      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -38,13 +52,6 @@
       ]
     },
     {
-      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "Gold in 2026: From Record Highs to a Year of Weakness - Forex.com",
       "source": "Google News",
       "label": "neutral",
@@ -59,13 +66,6 @@
       "currencies": []
     },
     {
-      "title": "The Dollar\u2019s New High Is Right Below Its 61.8% Retracement - FXEmpire",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7254,
-      "currencies": []
-    },
-    {
       "title": "Top 10 Strongest Currencies in the World in 2026 - LiteFinance",
       "source": "Google News",
       "label": "neutral",
@@ -73,10 +73,10 @@
       "currencies": []
     },
     {
-      "title": "The US Dollar Picked Its Worst Month for a 21-Month High - Forex.com",
+      "title": "Gold Bears Have Had Four Months. Now Comes January - Forex.com",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.8068,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -94,56 +94,56 @@
       "currencies": []
     },
     {
-      "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.98%",
+      "title": "China\u2019s factory sector extends contraction in December, PMI shows",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9685,
+      "score": -0.9665,
       "currencies": []
     },
     {
-      "title": "Universal Insurance CEO sells $2.24M in shares",
+      "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.6892,
       "currencies": []
     },
     {
-      "title": "Blend Labs head Nima Ghamsari sells $23,271 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "DexCom officer Sadie Stern sells $209,355 in stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%",
+      "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drops",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9666,
+      "score": -0.9429,
       "currencies": []
     },
     {
-      "title": "Vitesse Energy CFO buys $131,700 in common stock",
+      "title": "China factory activity remains in contraction for 3rd straight month in Dec",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9697,
+      "currencies": []
+    },
+    {
+      "title": "Major owner sells $5.9M of Optimum Communications stock",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Core Scientific officer sells $114,600 in company stock",
+      "title": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Apnimed adopts excise tax gross-up plan and updates code of ethics",
+      "title": "Freenome CEO Aaron Elliott sells $137k in company stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "After weeks of speculation, NSA identifies vulnerable\u00a0cryptographic algorithms",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
