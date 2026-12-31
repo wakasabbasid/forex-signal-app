@@ -1,6 +1,13 @@
 {
   "headlines": [
     {
+      "title": "SNB Sells 13 Million Francs in Foreign Currency in Q3 2026 - Global Banking & Finance Review",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Currencies, Commodities, and Indices: Scenarios Heading Into 2027 - Forex.com",
       "source": "Google News",
       "label": "neutral",
@@ -22,11 +29,16 @@
       "currencies": []
     },
     {
-      "title": "Delayed IMF programme could undermine Ugandan shilling stability, central bank says - Reuters",
+      "title": "US Dollar Price Forecast: DXY Tests 107.09 as EUR/USD, GBP/USD Slide After Fed Minutes - FXEmpire",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.9457,
-      "currencies": []
+      "score": -0.9485,
+      "currencies": [
+        "EUR",
+        "USD",
+        "GBP",
+        "USD"
+      ]
     },
     {
       "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
@@ -36,20 +48,18 @@
       "currencies": []
     },
     {
-      "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
+      "title": "Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention - Investing.com",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "USD",
-        "JPY",
-        "EUR",
-        "USD",
-        "USD",
-        "CAD",
-        "GBP",
-        "CHF"
-      ]
+      "label": "bearish",
+      "score": -0.6073,
+      "currencies": []
+    },
+    {
+      "title": "Rupee falls 14 paise to 93.85 against US dollar amid crude oil surge - The New Indian Express",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.8593,
+      "currencies": []
     },
     {
       "title": "Gold in 2026: From Record Highs to a Year of Weakness - Forex.com",
@@ -73,20 +83,6 @@
       "currencies": []
     },
     {
-      "title": "Gold Bears Have Had Four Months. Now Comes January - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Forex Today: US launches attack on Cuba, Dollar preserves its strength - FXStreet",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.5231,
-      "currencies": []
-    },
-    {
       "title": "FOMC Minutes Preview: How Many Fed Members Back a January Hike? - Forex.com",
       "source": "Google News",
       "label": "neutral",
@@ -94,59 +90,59 @@
       "currencies": []
     },
     {
-      "title": "China\u2019s factory sector extends contraction in December, PMI shows",
+      "title": "Trump hits refined copper imports with 15% import tariff",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.6422,
+      "currencies": []
+    },
+    {
+      "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.5541,
+      "currencies": []
+    },
+    {
+      "title": "Reaction to US imposing import tariffs on refined copper",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "European stocks set for fourth straight annual gain",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.4825,
+      "currencies": []
+    },
+    {
+      "title": "Why is Rubrik stock surging today?",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Why is Cloudflare stock rallying today?",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Why is Palo Alto Networks stock climbing today?",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Sterling today: Pound heads for worst year since 2022 as dollar dominates",
       "source": "Investing.com",
       "label": "bearish",
       "score": -0.9665,
-      "currencies": []
-    },
-    {
-      "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.6892,
-      "currencies": []
-    },
-    {
-      "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drops",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9429,
-      "currencies": []
-    },
-    {
-      "title": "China factory activity remains in contraction for 3rd straight month in Dec",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9697,
-      "currencies": []
-    },
-    {
-      "title": "Major owner sells $5.9M of Optimum Communications stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Freenome CEO Aaron Elliott sells $137k in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "After weeks of speculation, NSA identifies vulnerable\u00a0cryptographic algorithms",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
       "currencies": []
     }
   ],

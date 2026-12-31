@@ -3,52 +3,30 @@
   "pairs": {
     "EUR/USD": [
       {
-        "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
+        "title": "US Dollar Price Forecast: DXY Tests 107.09 as EUR/USD, GBP/USD Slide After Fed Minutes - FXEmpire",
         "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
+        "label": "bearish",
+        "score": -0.9485
+      },
+      {
+        "title": "Chart of the day: EUR/USD just can't catch a break as 1.0500 looms",
+        "source": "ForexLive",
+        "label": "bearish",
+        "score": -0.9298
       }
     ],
     "GBP/USD": [
       {
-        "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
+        "title": "US Dollar Price Forecast: DXY Tests 107.09 as EUR/USD, GBP/USD Slide After Fed Minutes - FXEmpire",
         "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
+        "label": "bearish",
+        "score": -0.9485
       }
     ],
     "USD/JPY": [
       {
-        "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
         "title": "PBOC sets USD/ CNY reference rate for today at 6.6988 (vs. estimate at 6.6659)",
         "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
-      },
-      {
-        "title": "PBOC is expected to set the USD/CNY reference rate at 6.6659 \u2013 Reuters estimate",
-        "source": "ForexLive",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "USD/CAD": [
-      {
-        "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "USD/CHF": [
-      {
-        "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF - FXEmpire",
-        "source": "Google News",
         "label": "neutral",
         "score": 0.0
       }
