@@ -1,6 +1,13 @@
 {
   "headlines": [
     {
+      "title": "Currencies, Commodities, and Indices: Scenarios Heading Into 2027 - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "SNB Sells 13 Million Francs in Foreign Currency in Q3 2026 - Global Banking & Finance Review",
       "source": "Google News",
       "label": "neutral",
@@ -8,10 +15,10 @@
       "currencies": []
     },
     {
-      "title": "Currencies, Commodities, and Indices: Scenarios Heading Into 2027 - Forex.com",
+      "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
       "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.4772,
       "currencies": []
     },
     {
@@ -22,13 +29,6 @@
       "currencies": []
     },
     {
-      "title": "Dollar posts best year in a decade - Reuters",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.7868,
-      "currencies": []
-    },
-    {
       "title": "Breaking down the dollar\u2019s future as the world\u2019s leading currency - Investing.com",
       "source": "Google News",
       "label": "neutral",
@@ -36,10 +36,45 @@
       "currencies": []
     },
     {
-      "title": "Analysis-Dollar may wrong-foot bears again in 2027, investors say - Yahoo Finance",
+      "title": "Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar - FXEmpire",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.9406,
+      "currencies": []
+    },
+    {
+      "title": "Rupee opens weaker at 93.50 as dollar strength, crude oil rally keep pressure on currency - TradingView",
       "source": "Google News",
       "label": "bearish",
-      "score": -0.7103,
+      "score": -0.9596,
+      "currencies": []
+    },
+    {
+      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Rupee Slips As Oil Prices And Dollar Climb - Finimize",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.9413,
+      "currencies": []
+    },
+    {
+      "title": "Dollar posts best year in a decade - Reuters",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7868,
+      "currencies": []
+    },
+    {
+      "title": "FOMC Minutes Preview: How Many Fed Members Back a January Hike? - Forex.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -53,102 +88,59 @@
       ]
     },
     {
-      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "NBE sets $20,000 minimum quotation for forex market makers - CapitalEthiopia",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "EUR/USD Outlook: Euro Closes 2026 at Fresh Lows - Forex.com",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.7972,
-      "currencies": [
-        "EUR",
-        "USD"
-      ]
-    },
-    {
-      "title": "Coinbase gives users until Dec. 31 to add Bitcoin costs, but keeps them off IRS forms - PrimeXBT",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "What I Am Watching Today: EUR/USD, USD/ZAR, USD/MXN, and Copper - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": [
-        "EUR",
-        "USD",
-        "USD",
-        "USD"
-      ]
-    },
-    {
-      "title": "Norfolk Southern reaches $165 million settlements tied to 2023 Ohio train derailment",
+      "title": "China vows countermeasures over US law banning Chinese cars",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9067,
+      "score": -0.8471,
       "currencies": []
     },
     {
-      "title": "Atlantic American extends deadline for financial statement delivery under credit agreement",
+      "title": "NIO says Dec EV deliveries fall 26%",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bearish",
+      "score": -0.9739,
       "currencies": []
     },
     {
-      "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
+      "title": "Li Auto December deliveries fall 6%",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.6853,
+      "label": "bearish",
+      "score": -0.9747,
       "currencies": []
     },
     {
-      "title": "Endra Life Sciences amends merger agreement, extends closing deadline",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Beta Technologies CEO Kyle Clark sells $669,831 in company stock",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Saba Capital buys $16,668 in BNY Mellon Strategic Municipals",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "US raises tariff on Canadian autos, intensifying trade war",
+      "title": "XPENG says Dec deliveries jump 61%",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.8069,
+      "score": 0.9149,
       "currencies": []
     },
     {
-      "title": "New Providence Acquisition Corp. III shareholders approve auditor and re-elect directors",
+      "title": "Anthropic says Claude \u2018unintentionally\u2019 sent user data to third party",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.7895,
+      "currencies": []
+    },
+    {
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "SailPoint director James Hagan sells $378,450 in common stock",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9039,
       "currencies": []
     }
   ],
