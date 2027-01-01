@@ -1,24 +1,29 @@
 {
   "headlines": [
     {
+      "title": "India RBI receives $166.88 billion under concessional forex swap schemes - Reuters",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 - Yahoo Finance",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.5009,
+      "currencies": [
+        "EUR",
+        "USD",
+        "USD",
+        "JPY"
+      ]
+    },
+    {
       "title": "Currencies, Commodities, and Indices: Scenarios Heading Into 2027 - Forex.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "SNB Sells 13 Million Francs in Foreign Currency in Q3 2026 - Global Banking & Finance Review",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.4772,
       "currencies": []
     },
     {
@@ -29,97 +34,83 @@
       "currencies": []
     },
     {
-      "title": "Breaking down the dollar\u2019s future as the world\u2019s leading currency - Investing.com",
+      "title": "Banks mobilise $166.88 billion in forex inflows through RBI swap facility, FCNR(B) deposits account for bulk - TradingView",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar - FXEmpire",
+      "title": "RBI's cheaper forex swaps help India Inc raise $33.9 billion overseas - The Economic Times",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.9406,
+      "score": 0.7926,
       "currencies": []
     },
     {
-      "title": "Rupee opens weaker at 93.50 as dollar strength, crude oil rally keep pressure on currency - TradingView",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.9596,
-      "currencies": []
-    },
-    {
-      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
+      "title": "The US dollar was the runaway winner in the FX market in 2026 - investingLive",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Rupee Slips As Oil Prices And Dollar Climb - Finimize",
+      "title": "SNB sells small amount of foreign currency in third quarter - Reuters",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.9413,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Dollar posts best year in a decade - Reuters",
+      "title": "RBI swap scheme draws $166.88 bn in forex inflows, FCNR(B) deposits contribute 80% - The Indian Express",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "India's forex kitty jumps USD 1.56 billion to USD 702.43 billion - Deccan Herald",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.7868,
-      "currencies": []
-    },
-    {
-      "title": "FOMC Minutes Preview: How Many Fed Members Back a January Hike? - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "The Aussie Is About to Flip: Why I\u2019m Short AUD/NZD to 1.1650 - FXEmpire",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "score": 0.8459,
       "currencies": [
-        "AUD",
-        "NZD"
+        "USD",
+        "USD"
       ]
     },
     {
-      "title": "China vows countermeasures over US law banning Chinese cars",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8471,
+      "title": "India's Forex Reserves Jump to $702.43 Billion - Rediff MoneyWiz",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "NIO says Dec EV deliveries fall 26%",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9739,
+      "title": "India's forex reserves rise $1.56 billion to $702.43 billion: RBI data - Business Standard",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7625,
       "currencies": []
     },
     {
-      "title": "Li Auto December deliveries fall 6%",
+      "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9747,
+      "score": -0.9658,
       "currencies": []
     },
     {
-      "title": "XPENG says Dec deliveries jump 61%",
+      "title": "Nvidia sale by Cleo Fields tops reported stock transactions",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.9149,
-      "currencies": []
-    },
-    {
-      "title": "Anthropic says Claude \u2018unintentionally\u2019 sent user data to third party",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7895,
+      "score": 0.4748,
       "currencies": []
     },
     {
@@ -130,17 +121,31 @@
       "currencies": []
     },
     {
-      "title": "SailPoint director James Hagan sells $378,450 in common stock",
+      "title": "Thursday insider buys and sells: Energy, biotech, and more",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says",
+      "title": "Stifel reiterates Buy on Glaukos stock after Epioxa physician panel",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Binance Wallet suspends crypto relay services after security incident",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9039,
+      "score": -0.9142,
       "currencies": []
     }
   ],

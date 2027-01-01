@@ -1,28 +1,26 @@
 {
   "run_id": 1,
   "pairs": {
-    "AUD/USD": [
-      {
-        "title": "The Aussie Is About to Flip: Why I\u2019m Short AUD/NZD to 1.1650 - FXEmpire",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
-    "NZD/USD": [
-      {
-        "title": "The Aussie Is About to Flip: Why I\u2019m Short AUD/NZD to 1.1650 - FXEmpire",
-        "source": "Google News",
-        "label": "neutral",
-        "score": 0.0
-      }
-    ],
     "EUR/USD": [
       {
-        "title": "Chart of the day: EUR/USD just can't catch a break as 1.0500 looms",
-        "source": "ForexLive",
+        "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 - Yahoo Finance",
+        "source": "Google News",
         "label": "bearish",
-        "score": -0.9298
+        "score": -0.5009
+      }
+    ],
+    "USD/JPY": [
+      {
+        "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 - Yahoo Finance",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.5009
+      },
+      {
+        "title": "India's forex kitty jumps USD 1.56 billion to USD 702.43 billion - Deccan Herald",
+        "source": "Google News",
+        "label": "bullish",
+        "score": 0.8459
       }
     ]
   }
