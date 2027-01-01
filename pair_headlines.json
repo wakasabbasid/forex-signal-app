@@ -1,7 +1,29 @@
 {
   "run_id": 1,
   "pairs": {
+    "AUD/USD": [
+      {
+        "title": "The Aussie Is About to Flip: Why I\u2019m Short AUD/NZD to 1.1650 - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
+    "NZD/USD": [
+      {
+        "title": "The Aussie Is About to Flip: Why I\u2019m Short AUD/NZD to 1.1650 - FXEmpire",
+        "source": "Google News",
+        "label": "neutral",
+        "score": 0.0
+      }
+    ],
     "EUR/USD": [
+      {
+        "title": "EUR/USD Outlook: Euro Closes 2026 at Fresh Lows - Forex.com",
+        "source": "Google News",
+        "label": "bearish",
+        "score": -0.7972
+      },
       {
         "title": "What I Am Watching Today: EUR/USD, USD/ZAR, USD/MXN, and Copper - FXEmpire",
         "source": "Google News",
@@ -13,14 +35,6 @@
         "source": "ForexLive",
         "label": "bearish",
         "score": -0.9298
-      }
-    ],
-    "USD/JPY": [
-      {
-        "title": "Buckle stock hits 52-week low at 37.85 USD",
-        "source": "Investing.com",
-        "label": "bearish",
-        "score": -0.9505
       }
     ]
   }

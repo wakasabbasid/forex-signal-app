@@ -1,13 +1,6 @@
 {
   "headlines": [
     {
-      "title": "Official exchange rates on selected date | Bank of Russia - \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u0411\u0430\u043d\u043a \u0420\u043e\u0441\u0441\u0438\u0438",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "SNB Sells 13 Million Francs in Foreign Currency in Q3 2026 - Global Banking & Finance Review",
       "source": "Google News",
       "label": "neutral",
@@ -29,7 +22,14 @@
       "currencies": []
     },
     {
-      "title": "Dollar heads for best year since 2015 - Reuters",
+      "title": "Dollar posts best year in a decade - Reuters",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7868,
+      "currencies": []
+    },
+    {
+      "title": "Breaking down the dollar\u2019s future as the world\u2019s leading currency - Investing.com",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -43,7 +43,41 @@
       "currencies": []
     },
     {
-      "title": "Breaking down the dollar\u2019s future as the world\u2019s leading currency - Investing.com",
+      "title": "The Aussie Is About to Flip: Why I\u2019m Short AUD/NZD to 1.1650 - FXEmpire",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": [
+        "AUD",
+        "NZD"
+      ]
+    },
+    {
+      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "NBE sets $20,000 minimum quotation for forex market makers - CapitalEthiopia",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "EUR/USD Outlook: Euro Closes 2026 at Fresh Lows - Forex.com",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.7972,
+      "currencies": [
+        "EUR",
+        "USD"
+      ]
+    },
+    {
+      "title": "Coinbase gives users until Dec. 31 to add Bitcoin costs, but keeps them off IRS forms - PrimeXBT",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -62,86 +96,56 @@
       ]
     },
     {
-      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "FOMC Minutes Preview: How Many Fed Members Back a January Hike? - Forex.com",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Silver (XAG) Forecast: Silver Rally Defies Stronger Dollar and Higher Yields - FXEmpire",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8481,
-      "currencies": []
-    },
-    {
-      "title": "Forex Today: King Dollar reigns as Fed signals more rate hikes - FXStreet",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.6075,
-      "currencies": []
-    },
-    {
-      "title": "US sugar consumers worry about higher prices from proposed tariff increase",
+      "title": "Norfolk Southern reaches $165 million settlements tied to 2023 Ohio train derailment",
       "source": "Investing.com",
       "label": "bearish",
-      "score": -0.9328,
+      "score": -0.9067,
       "currencies": []
     },
     {
-      "title": "Fed injects $20.5B in repo facility ahead of year-end",
+      "title": "Atlantic American extends deadline for financial statement delivery under credit agreement",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "China passes financial sector law to tighten oversight, protect investors",
+      "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.7354,
+      "score": 0.6853,
       "currencies": []
     },
     {
-      "title": "GordonMD buys $199,205 in Pyxis Oncology stock",
+      "title": "Endra Life Sciences amends merger agreement, extends closing deadline",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Hackers breached Datadog system and accessed partner data, The Information reports",
+      "title": "Beta Technologies CEO Kyle Clark sells $669,831 in company stock",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.7513,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+      "title": "Saba Capital buys $16,668 in BNY Mellon Strategic Municipals",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.8711,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Buckle stock hits 52-week low at 37.85 USD",
+      "title": "US raises tariff on Canadian autos, intensifying trade war",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9505,
-      "currencies": [
-        "USD"
-      ]
+      "label": "bullish",
+      "score": 0.8069,
+      "currencies": []
     },
     {
-      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "title": "New Providence Acquisition Corp. III shareholders approve auditor and re-elect directors",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
