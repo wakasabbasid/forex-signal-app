@@ -3,20 +3,20 @@
     {
       "id": 1,
       "engine": "finbert",
-      "headline_count": 46,
+      "headline_count": 45,
       "source_count": 4,
-      "created_at": "2027-01-01T16:29:22.283122+00:00",
+      "created_at": "2027-01-01T22:37:13.218680+00:00",
       "signals": [
         {
           "pair": "EUR/USD",
           "signal": "SELL",
-          "avg_score": -0.5009,
-          "headline_count": 1
+          "avg_score": -0.4844,
+          "headline_count": 2
         },
         {
           "pair": "USD/JPY",
-          "signal": "BUY",
-          "avg_score": 0.1725,
+          "signal": "SELL",
+          "avg_score": -0.4844,
           "headline_count": 2
         }
       ]

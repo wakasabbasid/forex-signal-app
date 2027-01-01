@@ -8,18 +8,6 @@
       "currencies": []
     },
     {
-      "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 - Yahoo Finance",
-      "source": "Google News",
-      "label": "bearish",
-      "score": -0.5009,
-      "currencies": [
-        "EUR",
-        "USD",
-        "USD",
-        "JPY"
-      ]
-    },
-    {
       "title": "Currencies, Commodities, and Indices: Scenarios Heading Into 2027 - Forex.com",
       "source": "Google News",
       "label": "neutral",
@@ -34,6 +22,30 @@
       "currencies": []
     },
     {
+      "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 - Yahoo Finance",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.5009,
+      "currencies": [
+        "EUR",
+        "USD",
+        "USD",
+        "JPY"
+      ]
+    },
+    {
+      "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 - FXEmpire",
+      "source": "Google News",
+      "label": "bearish",
+      "score": -0.468,
+      "currencies": [
+        "EUR",
+        "USD",
+        "USD",
+        "JPY"
+      ]
+    },
+    {
       "title": "Banks mobilise $166.88 billion in forex inflows through RBI swap facility, FCNR(B) deposits account for bulk - TradingView",
       "source": "Google News",
       "label": "neutral",
@@ -41,17 +53,10 @@
       "currencies": []
     },
     {
-      "title": "RBI's cheaper forex swaps help India Inc raise $33.9 billion overseas - The Economic Times",
+      "title": "India's forex reserves rise $1.56 billion to $702.43 billion as of December 25 - The Economic Times",
       "source": "Google News",
       "label": "bullish",
-      "score": 0.7926,
-      "currencies": []
-    },
-    {
-      "title": "The US dollar was the runaway winner in the FX market in 2026 - investingLive",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
+      "score": 0.8744,
       "currencies": []
     },
     {
@@ -62,6 +67,27 @@
       "currencies": []
     },
     {
+      "title": "The US dollar was the runaway winner in the FX market in 2026 - investingLive",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "India's Forex Reserves Rise $1.56 Billion To $702.43 Billion In Week Ended December 25 - NDTV Profit",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.9274,
+      "currencies": []
+    },
+    {
+      "title": "RBI forex swap collections swell to $167 billion - The Times of India",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.8797,
+      "currencies": []
+    },
+    {
       "title": "RBI swap scheme draws $166.88 bn in forex inflows, FCNR(B) deposits contribute 80% - The Indian Express",
       "source": "Google News",
       "label": "neutral",
@@ -69,38 +95,7 @@
       "currencies": []
     },
     {
-      "title": "India's forex kitty jumps USD 1.56 billion to USD 702.43 billion - Deccan Herald",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8459,
-      "currencies": [
-        "USD",
-        "USD"
-      ]
-    },
-    {
-      "title": "India's Forex Reserves Jump to $702.43 Billion - Rediff MoneyWiz",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "India's forex reserves rise $1.56 billion to $702.43 billion: RBI data - Business Standard",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.7625,
-      "currencies": []
-    },
-    {
-      "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9658,
-      "currencies": []
-    },
-    {
-      "title": "Nvidia sale by Cleo Fields tops reported stock transactions",
+      "title": "Citi\u2019s top U.S. multi-industry and engineering and construction stock picks",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
@@ -114,38 +109,45 @@
       "currencies": []
     },
     {
-      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Thursday insider buys and sells: Energy, biotech, and more",
+      "title": "Manufacturing PMI and Fed\u2019s Barr among economic events due Monday",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Stifel reiterates Buy on Glaukos stock after Epioxa physician panel",
+      "title": "TechCreate Group names Susan Lim as financial controller",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
+      "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
       "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
+      "label": "bullish",
+      "score": 0.5252,
       "currencies": []
     },
     {
-      "title": "Binance Wallet suspends crypto relay services after security incident",
+      "title": "BYD ends 2026 as Brazil\u2019s fourth-largest automaker, nearly doubling market share",
       "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9142,
+      "label": "bullish",
+      "score": 0.9057,
+      "currencies": []
+    },
+    {
+      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.8675,
       "currencies": []
     }
   ],
