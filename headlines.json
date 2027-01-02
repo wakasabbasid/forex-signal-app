@@ -1,7 +1,7 @@
 {
   "headlines": [
     {
-      "title": "SNB sells small amount of foreign currency in third quarter - Reuters",
+      "title": "India RBI receives $166.88 billion under concessional forex swap schemes - Reuters",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -34,23 +34,18 @@
       ]
     },
     {
-      "title": "Banks mobilise $166.88 billion in forex inflows through RBI swap facility, FCNR(B) deposits account for bulk - TradingView",
+      "title": "SNB sells small amount of foreign currency in third quarter - Reuters",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 - FXEmpire",
+      "title": "Banks mobilise $166.88 billion in forex inflows through RBI swap facility, FCNR(B) deposits account for bulk - TradingView",
       "source": "Google News",
-      "label": "bearish",
-      "score": -0.468,
-      "currencies": [
-        "EUR",
-        "USD",
-        "USD",
-        "JPY"
-      ]
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
     },
     {
       "title": "India's forex reserves rise $1.56 billion to $702.43 billion as of December 25 - The Economic Times",
@@ -60,45 +55,59 @@
       "currencies": []
     },
     {
-      "title": "RBI forex swap collections swell to $167 billion - The Times of India",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.8797,
-      "currencies": []
-    },
-    {
-      "title": "India's Forex Reserves Rise $1.56 Billion To $702.43 Billion In Week Ended December 25 - NDTV Profit",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.9274,
-      "currencies": []
-    },
-    {
-      "title": "RBI swap scheme draws $166.88 bn in forex inflows, FCNR(B) deposits contribute 80% - The Indian Express",
+      "title": "The US dollar was the runaway winner in the FX market in 2026 - investingLive",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Breaking down the dollar\u2019s future as the world\u2019s leading currency - Investing.com",
+      "title": "What Is Forex Trading? A 2026 Beginner's Guide - LiteFinance",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
       "currencies": []
     },
     {
-      "title": "Dollar posts best year in a decade - Reuters",
+      "title": "FOMC Minutes Preview: How Many Fed Members Back a January Hike? - Forex.com",
       "source": "Google News",
-      "label": "bullish",
-      "score": 0.7868,
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
-      "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+      "title": "RBI's cheaper forex swaps help India Inc raise $33.9 billion overseas - The Economic Times",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7926,
+      "currencies": []
+    },
+    {
+      "title": "India's forex reserves rebound by $1.56 billion to $702.43 billion despite fall in gold holdings - TradingView",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.745,
+      "currencies": []
+    },
+    {
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
       "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9444,
+      "label": "bearish",
+      "score": -0.9209,
+      "currencies": []
+    },
+    {
+      "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.8559,
+      "currencies": []
+    },
+    {
+      "title": "US restricts China\u2019s access to AI chips following Nvidia scandal",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -109,17 +118,10 @@
       "currencies": []
     },
     {
-      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
-      "source": "Investing.com",
-      "label": "bearish",
-      "score": -0.9492,
-      "currencies": []
-    },
-    {
-      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
       "source": "Investing.com",
       "label": "bullish",
-      "score": 0.4748,
+      "score": 0.9444,
       "currencies": []
     },
     {
@@ -138,13 +140,6 @@
     },
     {
       "title": "Manufacturing PMI and Fed\u2019s Barr among economic events due Monday",
-      "source": "Investing.com",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "TechCreate Group names Susan Lim as financial controller",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,

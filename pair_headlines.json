@@ -7,12 +7,6 @@
         "source": "Google News",
         "label": "bearish",
         "score": -0.5009
-      },
-      {
-        "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.468
       }
     ],
     "USD/JPY": [
@@ -21,12 +15,6 @@
         "source": "Google News",
         "label": "bearish",
         "score": -0.5009
-      },
-      {
-        "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 - FXEmpire",
-        "source": "Google News",
-        "label": "bearish",
-        "score": -0.468
       }
     ]
   }
