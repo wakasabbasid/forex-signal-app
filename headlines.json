@@ -1,7 +1,7 @@
 {
   "headlines": [
     {
-      "title": "India RBI receives $166.88 billion under concessional forex swap schemes - Reuters",
+      "title": "SNB sells small amount of foreign currency in third quarter - Reuters",
       "source": "Google News",
       "label": "neutral",
       "score": 0.0,
@@ -34,6 +34,13 @@
       ]
     },
     {
+      "title": "Banks mobilise $166.88 billion in forex inflows through RBI swap facility, FCNR(B) deposits account for bulk - TradingView",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
       "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 - FXEmpire",
       "source": "Google News",
       "label": "bearish",
@@ -46,38 +53,10 @@
       ]
     },
     {
-      "title": "Banks mobilise $166.88 billion in forex inflows through RBI swap facility, FCNR(B) deposits account for bulk - TradingView",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
       "title": "India's forex reserves rise $1.56 billion to $702.43 billion as of December 25 - The Economic Times",
       "source": "Google News",
       "label": "bullish",
       "score": 0.8744,
-      "currencies": []
-    },
-    {
-      "title": "SNB sells small amount of foreign currency in third quarter - Reuters",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "The US dollar was the runaway winner in the FX market in 2026 - investingLive",
-      "source": "Google News",
-      "label": "neutral",
-      "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "India's Forex Reserves Rise $1.56 Billion To $702.43 Billion In Week Ended December 25 - NDTV Profit",
-      "source": "Google News",
-      "label": "bullish",
-      "score": 0.9274,
       "currencies": []
     },
     {
@@ -88,6 +67,13 @@
       "currencies": []
     },
     {
+      "title": "India's Forex Reserves Rise $1.56 Billion To $702.43 Billion In Week Ended December 25 - NDTV Profit",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.9274,
+      "currencies": []
+    },
+    {
       "title": "RBI swap scheme draws $166.88 bn in forex inflows, FCNR(B) deposits contribute 80% - The Indian Express",
       "source": "Google News",
       "label": "neutral",
@@ -95,10 +81,38 @@
       "currencies": []
     },
     {
-      "title": "Citi\u2019s top U.S. multi-industry and engineering and construction stock picks",
+      "title": "Breaking down the dollar\u2019s future as the world\u2019s leading currency - Investing.com",
+      "source": "Google News",
+      "label": "neutral",
+      "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Dollar posts best year in a decade - Reuters",
+      "source": "Google News",
+      "label": "bullish",
+      "score": 0.7868,
+      "currencies": []
+    },
+    {
+      "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+      "source": "Investing.com",
+      "label": "bullish",
+      "score": 0.9444,
+      "currencies": []
+    },
+    {
+      "title": "JetBlue flight lands in Florida with nose gear up",
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
+      "currencies": []
+    },
+    {
+      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "source": "Investing.com",
+      "label": "bearish",
+      "score": -0.9492,
       "currencies": []
     },
     {
@@ -106,6 +120,13 @@
       "source": "Investing.com",
       "label": "bullish",
       "score": 0.4748,
+      "currencies": []
+    },
+    {
+      "title": "Citi\u2019s top U.S. multi-industry and engineering and construction stock picks",
+      "source": "Investing.com",
+      "label": "neutral",
+      "score": 0.0,
       "currencies": []
     },
     {
@@ -127,27 +148,6 @@
       "source": "Investing.com",
       "label": "neutral",
       "score": 0.0,
-      "currencies": []
-    },
-    {
-      "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.5252,
-      "currencies": []
-    },
-    {
-      "title": "BYD ends 2026 as Brazil\u2019s fourth-largest automaker, nearly doubling market share",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.9057,
-      "currencies": []
-    },
-    {
-      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
-      "source": "Investing.com",
-      "label": "bullish",
-      "score": 0.8675,
       "currencies": []
     }
   ],
